@@ -23,7 +23,8 @@ const VideoPath = z.string().regex(/^\/video\/[a-z0-9-]+\.mp4$/);
 const ImageRef = z.strictObject({ src: AssetPath, alt: L, video: VideoPath.optional() });
 
 const SiteSchema = z.strictObject({
-  meta: z.strictObject({ siteUrl: z.url(), title: L, description: L, ogImage: L }),
+  // gtm: contenedor de Google Tag Manager (opcional)
+  meta: z.strictObject({ siteUrl: z.url(), title: L, description: L, ogImage: L, gtm: z.string().regex(/^GTM-[A-Z0-9]+$/).optional() }),
   person: z.strictObject({
     fullName: z.string().min(1),
     displayName: TitleParts,
@@ -104,6 +105,19 @@ const SiteSchema = z.strictObject({
   }),
   carousel: z.strictObject({ label: L, prev: L, next: L }),
   footer: z.strictObject({ privacy: L, rights: L }),
+  // Banner de cookies (solo se muestra si hay contenedor de GTM en meta.gtm)
+  cookies: z.strictObject({
+    title: L,
+    text: L,
+    policy: L,
+    accept: L,
+    reject: L,
+    configure: L,
+    save: L,
+    necessary: z.strictObject({ label: L, text: L }),
+    analytics: z.strictObject({ label: L, text: L }),
+    footerLink: L,
+  }),
   notFound: z.strictObject({ title: LTitle, text: L, button: L }),
 });
 

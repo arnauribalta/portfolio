@@ -1,6 +1,7 @@
 {
   "meta": {
     "siteUrl": "https://arnauribaltamarot.com",
+    "gtm": "GTM-KC9FQSZ9",
     "title": {
       "es": "Arnau Ribalta Marot · Marketing, negocio e IA aplicada",
       "ca": "Arnau Ribalta Marot · Màrqueting, negoci i IA aplicada",
@@ -737,6 +738,72 @@
       "es": "© {year} Arnau Ribalta Marot · Oliana, Lleida",
       "ca": "© {year} Arnau Ribalta Marot · Oliana, Lleida",
       "en": "© {year} Arnau Ribalta Marot · Oliana, Lleida"
+    }
+  },
+  "cookies": {
+    "title": {
+      "es": "Cookies",
+      "ca": "Galetes",
+      "en": "Cookies"
+    },
+    "text": {
+      "es": "Uso cookies de analítica (Google Analytics, a través de Google Tag Manager) para saber cuántas personas visitan la web y cómo navegan por ella. Solo se activan si las aceptas y puedes cambiar tu elección cuando quieras desde «Configurar cookies», al pie de la página.",
+      "ca": "Faig servir galetes d'analítica (Google Analytics, a través de Google Tag Manager) per saber quantes persones visiten el web i com hi naveguen. Només s'activen si les acceptes i pots canviar la teva elecció quan vulguis des de «Configurar galetes», al peu de la pàgina.",
+      "en": "I use analytics cookies (Google Analytics, via Google Tag Manager) to see how many people visit the site and how they browse it. They're only switched on if you accept them, and you can change your choice at any time from “Cookie settings” at the bottom of the page."
+    },
+    "policy": {
+      "es": "Política de cookies",
+      "ca": "Política de galetes",
+      "en": "Cookie policy"
+    },
+    "accept": {
+      "es": "Aceptar",
+      "ca": "Acceptar",
+      "en": "Accept"
+    },
+    "reject": {
+      "es": "Rechazar",
+      "ca": "Rebutjar",
+      "en": "Reject"
+    },
+    "configure": {
+      "es": "Configurar",
+      "ca": "Configurar",
+      "en": "Settings"
+    },
+    "save": {
+      "es": "Guardar mi elección",
+      "ca": "Desar la meva elecció",
+      "en": "Save my choice"
+    },
+    "necessary": {
+      "label": {
+        "es": "Necesarias",
+        "ca": "Necessàries",
+        "en": "Necessary"
+      },
+      "text": {
+        "es": "Guardan tu elección sobre las cookies en tu navegador. Siempre activas.",
+        "ca": "Desen la teva elecció sobre les galetes al navegador. Sempre actives.",
+        "en": "Remember your cookie choice in your browser. Always on."
+      }
+    },
+    "analytics": {
+      "label": {
+        "es": "Analítica",
+        "ca": "Analítica",
+        "en": "Analytics"
+      },
+      "text": {
+        "es": "Google Analytics: páginas vistas, tiempo en la web, dispositivo y procedencia aproximada de las visitas.",
+        "ca": "Google Analytics: pàgines vistes, temps al web, dispositiu i procedència aproximada de les visites.",
+        "en": "Google Analytics: pages viewed, time on site, device and approximate location of visits."
+      }
+    },
+    "footerLink": {
+      "es": "Configurar cookies",
+      "ca": "Configurar galetes",
+      "en": "Cookie settings"
     }
   },
   "notFound": {

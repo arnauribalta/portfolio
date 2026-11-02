@@ -6,6 +6,7 @@ import "@fontsource/montserrat/500-italic.css";
 import "@fontsource/montserrat/600.css";
 import "../styles/global.css";
 import playfairLatin700 from "@fontsource/playfair-display/files/playfair-display-latin-700-normal.woff2?url";
+import CookieBanner from "../components/CookieBanner.astro";
 import { site } from "../lib/content";
 import { LANGS, LANG_META, t, type Lang } from "../lib/i18n";
 
@@ -51,6 +52,33 @@ const jsonLdText = jsonLd ? JSON.stringify(jsonLd).replace(/</g, "\\u003c") : un
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script is:inline>document.documentElement.classList.replace("no-js", "js");</script>
+    {
+      site.meta.gtm && (
+        <script is:inline define:vars={{ gtmId: site.meta.gtm }}>
+          // Google Tag Manager con Consent Mode: todo denegado hasta que se acepten las cookies.
+          // Si ya se aceptaron (clave «cookie-consent», ver src/scripts/cookies.ts), se aplica antes de cargar GTM.
+          window.dataLayer = window.dataLayer || [];
+          window.gtag = function () { dataLayer.push(arguments); };
+          gtag("consent", "default", {
+            ad_storage: "denied",
+            ad_user_data: "denied",
+            ad_personalization: "denied",
+            analytics_storage: "denied",
+            wait_for_update: 500,
+          });
+          gtag("set", "ads_data_redaction", true);
+          try {
+            const c = JSON.parse(localStorage.getItem("cookie-consent") || "null");
+            if (c && c.v === 1 && c.analytics && Date.now() - c.ts < 31536000000) gtag("consent", "update", { analytics_storage: "granted" });
+          } catch (e) {}
+          dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+          const s = document.createElement("script");
+          s.async = true;
+          s.src = "https://www.googletagmanager.com/gtm.js?id=" + gtmId;
+          document.head.appendChild(s);
+        </script>
+      )
+    }
     <title>{title}</title>
     <meta name="description" content={description} />
     {noindex ? <meta name="robots" content="noindex" /> : <link rel="canonical" href={canonical} />}
@@ -87,6 +115,7 @@ const jsonLdText = jsonLd ? JSON.stringify(jsonLd).replace(/</g, "\\u003c") : un
   <body>
     <a class="skip-link" href="#main">{t(site.nav.skip, lang)}</a>
     <slot />
+    {site.meta.gtm && <CookieBanner lang={lang} />}
     <script>
       import "../scripts/reveal";
       import "../scripts/tilt";

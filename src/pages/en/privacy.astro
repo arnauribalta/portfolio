@@ -1,28 +1,79 @@
 ---
-// Privacy policy template: Arnau must review it.
+// Privacy and cookie policy: Arnau should review it.
 import LegalView from "../../components/views/LegalView.astro";
 ---
 
 <LegalView
   lang="en"
   title={["Privacy", "policy"]}
-  description="How I handle the data you send through the contact form on arnauribaltamarot.com."
+  description="How I handle your data on arnauribaltamarot.com: contact form, analytics and cookies."
 >
   <ul>
     <li><strong>Controller:</strong> Arnau Ribalta Marot · arnauribalta.contact@gmail.com.</li>
-    <li><strong>Data I process:</strong> what you send through the contact form (name, email, reason and message).</li>
-    <li><strong>Purpose:</strong> only to reply to your message. I don't use it for anything else or share it with third parties.</li>
-    <li><strong>Legal basis:</strong> your consent, given by ticking the box on the form.</li>
     <li>
-      <strong>Providers:</strong> Formspree, Inc. (USA) handles form submissions and Vercel Inc. hosts the site; both act as data
-      processors. Vercel may log technical access data (such as IP addresses) for security.
+      <strong>Data I process:</strong> what you send through the contact form (name, email, reason and message) and, if you accept
+      analytics cookies, browsing data: pages you visit, time on site, device and browser, the site or link you came from and your
+      approximate location (country and city). Google Analytics doesn't store your IP address.
     </li>
-    <li><strong>Retention:</strong> as long as needed to handle your message, and no longer than one year.</li>
+    <li>
+      <strong>Purpose:</strong> form data, only to reply to your message; analytics data, to understand how many people visit the site,
+      how they use it and what I can improve. I don't use it for advertising or share it with third parties.
+    </li>
+    <li>
+      <strong>Legal basis:</strong> your consent, given by ticking the box on the form and by accepting analytics cookies. You can
+      withdraw it at any time, without affecting any processing carried out before.
+    </li>
+    <li>
+      <strong>Providers:</strong> Formspree, Inc. (USA) handles form submissions, Vercel Inc. hosts the site and Google Ireland Limited
+      provides Google Tag Manager and Google Analytics; all act as data processors. Vercel may log technical access data (such as IP
+      addresses) for security. Some data may be processed in the USA; Google LLC participates in the EU-U.S. Data Privacy Framework.
+    </li>
+    <li>
+      <strong>Retention:</strong> messages, as long as needed to handle them and no longer than one year; analytics data, no longer than
+      14 months.
+    </li>
     <li>
       <strong>Your rights:</strong> you can request access, rectification, erasure, objection, restriction or portability by
       emailing me. If you think your request wasn't handled properly, you can complain to the Spanish Data Protection Agency
       (aepd.es).
     </li>
-    <li><strong>Cookies:</strong> this site doesn't use cookies.</li>
   </ul>
+
+  <h2 id="cookies">Cookie policy</h2>
+  <p>
+    Cookies are small files a website stores in your browser. This site only uses analytics cookies, from Google Analytics, and only
+    if you accept them in the cookie notice. If you reject them, Google Tag Manager loads without storing any cookies.
+  </p>
+  <div class="legal-table">
+    <table>
+      <thead>
+        <tr><th>Name</th><th>Provider</th><th>Purpose</th><th>Duration</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>cookie-consent</code></td>
+          <td>This site</td>
+          <td>Stores your cookie choice (your browser's local storage, not a cookie). Necessary.</td>
+          <td>12 months</td>
+        </tr>
+        <tr>
+          <td><code>_ga</code></td>
+          <td>Google Analytics</td>
+          <td>Distinguishes visitors. Analytics, only with your consent.</td>
+          <td>2 years</td>
+        </tr>
+        <tr>
+          <td><code>_ga_*</code></td>
+          <td>Google Analytics</td>
+          <td>Keeps the session state. Analytics, only with your consent.</td>
+          <td>2 years</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    You can change or withdraw your consent at any time from “Cookie settings” at the bottom of every page. When you withdraw it, any
+    analytics cookies already stored are deleted. You can also block or delete cookies in your browser settings.
+  </p>
+  <button type="button" class="btn-cta legal-button" data-cookie-settings>Cookie settings</button>
 </LegalView>

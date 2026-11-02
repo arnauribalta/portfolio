@@ -15,7 +15,16 @@ const year = String(new Date().getFullYear());
 
 <footer class:list={["footer", { "footer--seamless": seamless }]}>
   <div class="container footer__inner">
-    <a class="footer__privacy" href={routePath({ name: "privacy" }, lang)}>{t(site.footer.privacy, lang)}</a>
+    <div class="footer__legal">
+      <a class="footer__privacy" href={routePath({ name: "privacy" }, lang)}>{t(site.footer.privacy, lang)}</a>
+      {
+        site.meta.gtm && (
+          <button type="button" class="footer__privacy footer__cookies" data-cookie-settings>
+            {t(site.cookies.footerLink, lang)}
+          </button>
+        )
+      }
+    </div>
     <SocialLinks />
     <p class="footer__rights">{t(site.footer.rights, lang).replace("{year}", year)}</p>
   </div>
@@ -52,6 +61,20 @@ const year = String(new Date().getFullYear());
 
   .footer__privacy:hover {
     color: var(--text-strong);
+  }
+
+  .footer__legal {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 4px 20px;
+  }
+
+  .footer__cookies {
+    border: 0;
+    background: none;
+    text-decoration: underline;
+    cursor: pointer;
   }
 
   .footer__rights {

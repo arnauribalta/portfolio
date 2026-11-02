@@ -10,6 +10,7 @@ Web personal que hace de CV: arnauribaltamarot.com. Astro estático, trilingüe 
 - `visible: false` oculta un elemento en toda la web. Un proyecto tiene tarjeta y página solo si `visible` y `mostrarDetalle` son `true`.
 - Imágenes en `src/assets/` (rutas relativas a esa carpeta en los JSON). Si falta una imagen, la web usa un placeholder: el build nunca debe fallar por eso.
 - Diseño: tokens en `src/styles/global.css` (estética de adriansaenz.com: oscuro, Playfair Display + Montserrat, títulos en dos tonos, tiles que se invierten al pasar el ratón). No añadas colores ni fuentes nuevas.
+- Analítica: Google Tag Manager (`meta.gtm` en `site.json`) solo con consentimiento. Consent Mode lo deniega todo por defecto y el banner de cookies (`CookieBanner.astro`, `src/scripts/cookies.ts`) concede la analítica. Si se añaden etiquetas nuevas en GTM (por ejemplo, de publicidad), hay que ampliar el banner y la tabla de cookies de las páginas de privacidad.
 - Antes de cada commit: `npm run build` sin errores (incluye `astro check`). Commits en español con Conventional Commits.
 - Servidor local: `npm run dev` → http://localhost:3001
 

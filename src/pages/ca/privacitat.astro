@@ -1,28 +1,80 @@
 ---
-// Plantilla de política de privacitat: l'Arnau l'ha de revisar.
+// Política de privacitat i de galetes: l'Arnau l'ha de revisar.
 import LegalView from "../../components/views/LegalView.astro";
 ---
 
 <LegalView
   lang="ca"
   title={["Política", "de privacitat"]}
-  description="Com tracto les dades que envies amb el formulari de contacte d'arnauribaltamarot.com."
+  description="Com tracto les teves dades a arnauribaltamarot.com: formulari de contacte, analítica i galetes."
 >
   <ul>
     <li><strong>Responsable:</strong> Arnau Ribalta Marot · arnauribalta.contact@gmail.com.</li>
-    <li><strong>Quines dades tracto:</strong> les que m'envies amb el formulari de contacte (nom, correu electrònic, motiu i missatge).</li>
-    <li><strong>Per a què:</strong> només per respondre el teu missatge. No les faig servir per a res més ni les cedeixo a tercers.</li>
-    <li><strong>Base legal:</strong> el teu consentiment, en marcar la casella del formulari.</li>
     <li>
-      <strong>Proveïdors:</strong> Formspree, Inc. (EUA) gestiona l'enviament del formulari i Vercel Inc. allotja el web; tots dos
-      actuen com a encarregats del tractament. Vercel pot registrar dades tècniques d'accés (com la IP) per seguretat.
+      <strong>Quines dades tracto:</strong> les que m'envies amb el formulari de contacte (nom, correu electrònic, motiu i missatge) i,
+      si acceptes les galetes d'analítica, dades de navegació: pàgines que visites, temps al web, dispositiu i navegador, el web o
+      l'enllaç des del qual arribes i la teva ubicació aproximada (país i ciutat). Google Analytics no desa la teva adreça IP.
     </li>
-    <li><strong>Conservació:</strong> el temps necessari per atendre el teu missatge i, com a màxim, un any.</li>
+    <li>
+      <strong>Per a què:</strong> les del formulari, només per respondre el teu missatge; les d'analítica, per saber quantes persones
+      visiten el web, com el fan servir i què puc millorar. No les faig servir per a publicitat ni les cedeixo a tercers.
+    </li>
+    <li>
+      <strong>Base legal:</strong> el teu consentiment, en marcar la casella del formulari i en acceptar les galetes d'analítica. Pots
+      retirar-lo quan vulguis, sense que afecti el que s'hagi tractat abans.
+    </li>
+    <li>
+      <strong>Proveïdors:</strong> Formspree, Inc. (EUA) gestiona l'enviament del formulari, Vercel Inc. allotja el web i Google
+      Ireland Limited presta Google Tag Manager i Google Analytics; tots actuen com a encarregats del tractament. Vercel pot registrar
+      dades tècniques d'accés (com la IP) per seguretat. Algunes dades es poden tractar als EUA; Google LLC està adherida al Marc de
+      Privacitat de Dades UE-EUA.
+    </li>
+    <li>
+      <strong>Conservació:</strong> els missatges, el temps necessari per atendre'ls i, com a màxim, un any; les dades d'analítica, com
+      a màxim 14 mesos.
+    </li>
     <li>
       <strong>Els teus drets:</strong> pots demanar l'accés, la rectificació, la supressió, l'oposició, la limitació o la portabilitat
       escrivint al meu correu. Si creus que no he atès bé la teva sol·licitud, pots reclamar davant l'Agència Espanyola de Protecció
       de Dades (aepd.es).
     </li>
-    <li><strong>Galetes:</strong> aquest web no utilitza galetes.</li>
   </ul>
+
+  <h2 id="cookies">Política de galetes</h2>
+  <p>
+    Les galetes són petits arxius que el web desa al teu navegador. Aquí només s'utilitzen galetes d'analítica, de Google Analytics,
+    i només si les acceptes a l'avís de galetes. Si les rebutges, Google Tag Manager es carrega sense desar cap galeta.
+  </p>
+  <div class="legal-table">
+    <table>
+      <thead>
+        <tr><th>Nom</th><th>Proveïdor</th><th>Finalitat</th><th>Durada</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>cookie-consent</code></td>
+          <td>Aquest web</td>
+          <td>Desa la teva elecció sobre les galetes (emmagatzematge local del navegador, no és una galeta). Necessària.</td>
+          <td>12 mesos</td>
+        </tr>
+        <tr>
+          <td><code>_ga</code></td>
+          <td>Google Analytics</td>
+          <td>Distingir els visitants. Analítica, només amb el teu consentiment.</td>
+          <td>2 anys</td>
+        </tr>
+        <tr>
+          <td><code>_ga_*</code></td>
+          <td>Google Analytics</td>
+          <td>Mantenir l'estat de la sessió. Analítica, només amb el teu consentiment.</td>
+          <td>2 anys</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+  <p>
+    Pots canviar o retirar el teu consentiment quan vulguis des de «Configurar galetes», al peu de cada pàgina. En retirar-lo,
+    s'esborren les galetes d'analítica desades. També pots bloquejar o esborrar les galetes des de la configuració del teu navegador.
+  </p>
+  <button type="button" class="btn-cta legal-button" data-cookie-settings>Configurar galetes</button>
 </LegalView>
