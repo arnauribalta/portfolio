@@ -1,6 +1,6 @@
 ---
 import SocialLinks from "./SocialLinks.astro";
-import { site } from "../lib/content";
+import { hasAnalytics, site } from "../lib/content";
 import { routePath, t, type Lang } from "../lib/i18n";
 
 interface Props {
@@ -18,7 +18,7 @@ const year = String(new Date().getFullYear());
     <div class="footer__legal">
       <a class="footer__privacy" href={routePath({ name: "privacy" }, lang)}>{t(site.footer.privacy, lang)}</a>
       {
-        site.meta.gtm && (
+        hasAnalytics && (
           <button type="button" class="footer__privacy footer__cookies" data-cookie-settings>
             {t(site.cookies.footerLink, lang)}
           </button>

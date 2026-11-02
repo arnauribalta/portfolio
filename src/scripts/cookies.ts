@@ -6,7 +6,8 @@ const MAX_AGE = 365 * 24 * 60 * 60 * 1000;
 
 type Choice = { v: number; analytics: boolean; ts: number };
 type Gtag = (...args: unknown[]) => void;
-type ConsentWindow = Window & { gtag?: Gtag; dataLayer?: unknown[] };
+// gtag, loadAnalytics y disableAnalytics los define el script de analítica de BaseLayout
+type ConsentWindow = Window & { gtag?: Gtag; dataLayer?: unknown[]; loadAnalytics?: () => void; disableAnalytics?: () => void };
 
 const w = window as ConsentWindow;
 
@@ -46,7 +47,12 @@ function clearAnalyticsCookies() {
 function apply(analytics: boolean) {
   w.gtag?.("consent", "update", { analytics_storage: analytics ? "granted" : "denied" });
   w.dataLayer?.push({ event: "cookie_consent_update", analytics_consent: analytics ? "granted" : "denied" });
-  if (!analytics) clearAnalyticsCookies();
+  if (analytics) {
+    w.loadAnalytics?.();
+  } else {
+    w.disableAnalytics?.();
+    clearAnalyticsCookies();
+  }
 }
 
 const banner = document.querySelector<HTMLElement>("[data-cookie-banner]");

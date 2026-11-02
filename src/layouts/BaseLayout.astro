@@ -7,7 +7,7 @@ import "@fontsource/montserrat/600.css";
 import "../styles/global.css";
 import playfairLatin700 from "@fontsource/playfair-display/files/playfair-display-latin-700-normal.woff2?url";
 import CookieBanner from "../components/CookieBanner.astro";
-import { site } from "../lib/content";
+import { hasAnalytics, site } from "../lib/content";
 import { LANGS, LANG_META, t, type Lang } from "../lib/i18n";
 
 interface Props {
@@ -53,10 +53,11 @@ const jsonLdText = jsonLd ? JSON.stringify(jsonLd).replace(/</g, "\\u003c") : un
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <script is:inline>document.documentElement.classList.replace("no-js", "js");</script>
     {
-      site.meta.gtm && (
-        <script is:inline define:vars={{ gtmId: site.meta.gtm }}>
-          // Google Tag Manager con Consent Mode: todo denegado hasta que se acepten las cookies.
-          // Si ya se aceptaron (clave «cookie-consent», ver src/scripts/cookies.ts), se aplica antes de cargar GTM.
+      hasAnalytics && (
+        <script is:inline define:vars={{ gtmId: site.meta.gtm ?? "", ga4Id: site.meta.ga4 ?? "" }}>
+          // Analítica con consentimiento: Consent Mode lo deniega todo por defecto. Google Analytics 4
+          // no se carga hasta que se aceptan las cookies; GTM se carga siempre, sin guardar cookies.
+          // La elección vive en «cookie-consent» (ver src/scripts/cookies.ts) y se aplica antes de cargar nada.
           window.dataLayer = window.dataLayer || [];
           window.gtag = function () { dataLayer.push(arguments); };
           gtag("consent", "default", {
@@ -67,15 +68,35 @@ const jsonLdText = jsonLd ? JSON.stringify(jsonLd).replace(/</g, "\\u003c") : un
             wait_for_update: 500,
           });
           gtag("set", "ads_data_redaction", true);
+          window.loadAnalytics = function () {
+            if (!ga4Id) return;
+            window["ga-disable-" + ga4Id] = false;
+            if (window.__ga4Loaded) return;
+            window.__ga4Loaded = true;
+            gtag("js", new Date());
+            gtag("config", ga4Id);
+            const g = document.createElement("script");
+            g.async = true;
+            g.src = "https://www.googletagmanager.com/gtag/js?id=" + ga4Id;
+            document.head.appendChild(g);
+          };
+          window.disableAnalytics = function () {
+            if (ga4Id) window["ga-disable-" + ga4Id] = true;
+          };
           try {
             const c = JSON.parse(localStorage.getItem("cookie-consent") || "null");
-            if (c && c.v === 1 && c.analytics && Date.now() - c.ts < 31536000000) gtag("consent", "update", { analytics_storage: "granted" });
+            if (c && c.v === 1 && c.analytics && Date.now() - c.ts < 31536000000) {
+              gtag("consent", "update", { analytics_storage: "granted" });
+              window.loadAnalytics();
+            }
           } catch (e) {}
-          dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
-          const s = document.createElement("script");
-          s.async = true;
-          s.src = "https://www.googletagmanager.com/gtm.js?id=" + gtmId;
-          document.head.appendChild(s);
+          if (gtmId) {
+            dataLayer.push({ "gtm.start": Date.now(), event: "gtm.js" });
+            const s = document.createElement("script");
+            s.async = true;
+            s.src = "https://www.googletagmanager.com/gtm.js?id=" + gtmId;
+            document.head.appendChild(s);
+          }
         </script>
       )
     }
@@ -115,7 +136,7 @@ const jsonLdText = jsonLd ? JSON.stringify(jsonLd).replace(/</g, "\\u003c") : un
   <body>
     <a class="skip-link" href="#main">{t(site.nav.skip, lang)}</a>
     <slot />
-    {site.meta.gtm && <CookieBanner lang={lang} />}
+    {hasAnalytics && <CookieBanner lang={lang} />}
     <script>
       import "../scripts/reveal";
       import "../scripts/tilt";

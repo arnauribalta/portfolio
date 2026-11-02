@@ -2,6 +2,7 @@
   "meta": {
     "siteUrl": "https://arnauribaltamarot.com",
     "gtm": "GTM-KC9FQSZ9",
+    "ga4": "G-5HSWEVTZ7F",
     "title": {
       "es": "Arnau Ribalta Marot · Marketing, negocio e IA aplicada",
       "ca": "Arnau Ribalta Marot · Màrqueting, negoci i IA aplicada",
@@ -747,9 +748,9 @@
       "en": "Cookies"
     },
     "text": {
-      "es": "Uso cookies de analítica (Google Analytics, a través de Google Tag Manager) para saber cuántas personas visitan la web y cómo navegan por ella. Solo se activan si las aceptas y puedes cambiar tu elección cuando quieras desde «Configurar cookies», al pie de la página.",
-      "ca": "Faig servir galetes d'analítica (Google Analytics, a través de Google Tag Manager) per saber quantes persones visiten el web i com hi naveguen. Només s'activen si les acceptes i pots canviar la teva elecció quan vulguis des de «Configurar galetes», al peu de la pàgina.",
-      "en": "I use analytics cookies (Google Analytics, via Google Tag Manager) to see how many people visit the site and how they browse it. They're only switched on if you accept them, and you can change your choice at any time from “Cookie settings” at the bottom of the page."
+      "es": "Uso cookies de Google Analytics para saber cuántas personas visitan la web y cómo navegan por ella. Solo se activan si las aceptas y puedes cambiar tu elección cuando quieras desde «Configurar cookies», al pie de la página.",
+      "ca": "Faig servir galetes de Google Analytics per saber quantes persones visiten el web i com hi naveguen. Només s'activen si les acceptes i pots canviar la teva elecció quan vulguis des de «Configurar galetes», al peu de la pàgina.",
+      "en": "I use Google Analytics cookies to see how many people visit the site and how they browse it. They're only switched on if you accept them, and you can change your choice at any time from “Cookie settings” at the bottom of the page."
     },
     "policy": {
       "es": "Política de cookies",

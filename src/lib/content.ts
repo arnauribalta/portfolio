@@ -23,8 +23,15 @@ const VideoPath = z.string().regex(/^\/video\/[a-z0-9-]+\.mp4$/);
 const ImageRef = z.strictObject({ src: AssetPath, alt: L, video: VideoPath.optional() });
 
 const SiteSchema = z.strictObject({
-  // gtm: contenedor de Google Tag Manager (opcional)
-  meta: z.strictObject({ siteUrl: z.url(), title: L, description: L, ogImage: L, gtm: z.string().regex(/^GTM-[A-Z0-9]+$/).optional() }),
+  // gtm: contenedor de Google Tag Manager; ga4: ID de medición de Google Analytics 4 (ambos opcionales)
+  meta: z.strictObject({
+    siteUrl: z.url(),
+    title: L,
+    description: L,
+    ogImage: L,
+    gtm: z.string().regex(/^GTM-[A-Z0-9]+$/).optional(),
+    ga4: z.string().regex(/^G-[A-Z0-9]+$/).optional(),
+  }),
   person: z.strictObject({
     fullName: z.string().min(1),
     displayName: TitleParts,
@@ -105,7 +112,7 @@ const SiteSchema = z.strictObject({
   }),
   carousel: z.strictObject({ label: L, prev: L, next: L }),
   footer: z.strictObject({ privacy: L, rights: L }),
-  // Banner de cookies (solo se muestra si hay contenedor de GTM en meta.gtm)
+  // Banner de cookies (solo se muestra si hay analítica: meta.gtm o meta.ga4)
   cookies: z.strictObject({
     title: L,
     text: L,
@@ -224,6 +231,8 @@ function load<T extends z.ZodType>(schema: T, data: unknown, file: string): z.in
 }
 
 export const site = load(SiteSchema, siteJson, "site.json");
+/** Hay analítica configurada: se cargan los scripts de Google y el banner de cookies */
+export const hasAnalytics = Boolean(site.meta.gtm || site.meta.ga4);
 const experience = load(ExperienceSchema, experienceJson, "experience.json");
 const projects = load(z.array(ProjectSchema), projectsJson, "projects.json");
 export const education = load(EducationSchema, educationJson, "education.json");
