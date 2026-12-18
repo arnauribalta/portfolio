@@ -7,6 +7,7 @@ import experienceJson from "../data/experience.json";
 import projectsJson from "../data/projects.json";
 import educationJson from "../data/education.json";
 import skillsJson from "../data/skills.json";
+import servicesJson from "../data/services.json";
 
 // ───────────── Esquemas
 
@@ -33,6 +34,9 @@ const SiteSchema = z.strictObject({
     ga4: z.string().regex(/^G-[A-Z0-9]+$/).optional(),
   }),
   person: z.strictObject({
+    // businessDescription: qué se ofrece y dónde (datos estructurados del negocio)
+    businessDescription: L,
+    postalCode: z.string().regex(/^\d{5}$/),
     fullName: z.string().min(1),
     displayName: TitleParts,
     jobTitle: L,
@@ -76,6 +80,19 @@ const SiteSchema = z.strictObject({
     ),
   }),
   projects: z.strictObject({ intro: L, cta: L }),
+  // Sección «Servicios» de la home y textos fijos de las páginas de servicio y de zona
+  services: z.strictObject({
+    intro: L,
+    cta: L,
+    zonesTitle: L,
+    labels: z.strictObject({ service: L, zone: L }),
+    includesTitle: L,
+    servicesTitle: L,
+    projectsTitle: L,
+    relatedTitle: L,
+    back: L,
+    ctaButton: L,
+  }),
   skills: z.strictObject({ intro: L, stackTitle: L, languagesTitle: L }),
   education: z.strictObject({ intro: L, othersTitle: L, academicTitle: L, pdfCta: L }),
   contact: z.strictObject({
@@ -201,6 +218,26 @@ const SkillsSchema = z.strictObject({
   idiomas: z.array(z.strictObject({ idioma: L, nivel: L })),
 });
 
+const LSlug = z.strictObject({ es: Slug, ca: Slug, en: Slug });
+/** Página de servicio o de zona. Las zonas llevan `area` (datos estructurados) y no usan `incluye`. */
+const ServicePageSchema = z.strictObject({
+  id: Slug,
+  orden: z.number(),
+  visible: z.boolean(),
+  area: z.strictObject({ tipo: z.enum(["AdministrativeArea", "Country"]), nombre: z.string().min(1) }).optional(),
+  slug: LSlug,
+  nombre: L,
+  resumenCorto: L,
+  metaTitle: L,
+  descripcion: L,
+  titulo: LTitle,
+  entradilla: L,
+  bloques: z.array(z.strictObject({ titulo: L, texto: L })),
+  incluye: z.array(L),
+  proyectos: z.array(Slug),
+});
+const ServicesSchema = z.strictObject({ servicios: z.array(ServicePageSchema), zonas: z.array(ServicePageSchema) });
+
 // ───────────── Validación
 
 /** Cualquier objeto con una clave de idioma debe tener las tres (es, ca, en). */
@@ -238,16 +275,26 @@ const projects = load(z.array(ProjectSchema), projectsJson, "projects.json");
 export const education = load(EducationSchema, educationJson, "education.json");
 export const skills = load(SkillsSchema, skillsJson, "skills.json");
 
+const servicePages = load(ServicesSchema, servicesJson, "services.json");
+
 const slugs = projects.map((p) => p.slug);
 const duplicated = slugs.filter((slug, i) => slugs.indexOf(slug) !== i);
 if (duplicated.length) {
   throw new Error(`src/data/projects.json: slug repetido (${duplicated.join(", ")})`);
 }
 
+for (const page of [...servicePages.servicios, ...servicePages.zonas]) {
+  const unknown = page.proyectos.filter((slug) => !slugs.includes(slug));
+  if (unknown.length) {
+    throw new Error(`src/data/services.json: "${page.id}" enlaza proyectos que no existen (${unknown.join(", ")})`);
+  }
+}
+
 // ───────────── Tipos y helpers
 
 export type Site = z.infer<typeof SiteSchema>;
 export type Project = z.infer<typeof ProjectSchema>;
+export type ServicePage = z.infer<typeof ServicePageSchema>;
 export type ExperienceEntry = z.infer<typeof ExperienceSchema>[number];
 export type ImageRefData = z.infer<typeof ImageRef>;
 
@@ -260,6 +307,21 @@ export function getProjects(): Project[] {
 
 export function getProject(slug: string | null | undefined): Project | undefined {
   return slug ? getProjects().find((p) => p.slug === slug) : undefined;
+}
+
+/** Páginas de servicio visibles, por `orden`. */
+export function getServices(): ServicePage[] {
+  return servicePages.servicios.filter((s) => s.visible).sort(byOrder);
+}
+
+/** Páginas de zona visibles, por `orden`. */
+export function getZones(): ServicePage[] {
+  return servicePages.zonas.filter((z) => z.visible).sort(byOrder);
+}
+
+/** Servicios que citan un proyecto como caso. */
+export function getServicesForProject(slug: string): ServicePage[] {
+  return getServices().filter((s) => s.proyectos.includes(slug));
 }
 
 /** Entradas visibles de la trayectoria, por `orden`. */

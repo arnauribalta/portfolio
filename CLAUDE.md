@@ -20,8 +20,16 @@ Web personal que hace de CV: arnauribaltamarot.com. Astro estático, trilingüe 
 | `/` | `/ca/` | `/en/` |
 | `/proyectos/<slug>/` | `/ca/projectes/<slug>/` | `/en/projects/<slug>/` |
 | `/privacidad/` | `/ca/privacitat/` | `/en/privacy/` |
+| `/servicios/<slug>/` | `/ca/serveis/<slug>/` | `/en/services/<slug>/` |
+| `/zonas/<slug>/` | `/ca/zones/<slug>/` | `/en/areas/<slug>/` |
 
 Las equivalencias están en `src/lib/i18n.ts`. Los textos legales están en las propias páginas de privacidad.
+
+## Servicios y zonas (SEO local)
+- Las páginas de servicio y de zona viven en `src/data/services.json` (`servicios` y `zonas`). Cada una tiene un `id` fijo y un `slug` por idioma; `metaTitle`, `descripcion` y `titulo` (H1) llevan el servicio y la zona que se quiere posicionar.
+- `proyectos` enlaza los casos reales: la página del servicio los muestra y cada proyecto enlaza de vuelta a sus servicios.
+- Las zonas llevan `area`, que alimenta `areaServed` en los datos estructurados de la home (`Person` + `ProfessionalService`, en `HomeView.astro`).
+- No crees una página por cada combinación servicio × zona ni inventes clientes o casos en una zona: solo lo que ya consta en los proyectos y la trayectoria.
 
 ## Añadir un proyecto
 1. Añade un objeto a `src/data/projects.json` con la misma forma que los demás (slug en kebab-case, `orden`, textos en es/ca/en).

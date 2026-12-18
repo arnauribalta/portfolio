@@ -1,6 +1,6 @@
 ---
 import SocialLinks from "./SocialLinks.astro";
-import { hasAnalytics, site } from "../lib/content";
+import { getServices, getZones, hasAnalytics, site } from "../lib/content";
 import { routePath, t, type Lang } from "../lib/i18n";
 
 interface Props {
@@ -11,10 +11,29 @@ interface Props {
 
 const { lang, seamless = false } = Astro.props;
 const year = String(new Date().getFullYear());
+const pages = [
+  ...getServices().map((page) => ({ page, kind: "service" as const })),
+  ...getZones().map((page) => ({ page, kind: "zone" as const })),
+];
 ---
 
 <footer class:list={["footer", { "footer--seamless": seamless }]}>
   <div class="container footer__inner">
+    {
+      pages.length > 0 && (
+        <nav class="footer__pages" aria-label={t(site.services.servicesTitle, lang)}>
+          <ul role="list">
+            {pages.map(({ page, kind }) => (
+              <li>
+                <a class="footer__privacy" href={routePath({ name: kind, id: page.id }, lang)}>
+                  {t(page.nombre, lang)}
+                </a>
+              </li>
+            ))}
+          </ul>
+        </nav>
+      )
+    }
     <div class="footer__legal">
       <a class="footer__privacy" href={routePath({ name: "privacy" }, lang)}>{t(site.footer.privacy, lang)}</a>
       {
@@ -37,7 +56,10 @@ const year = String(new Date().getFullYear());
     background: var(--bg-0);
   }
 
+  /* En la home hay scroll-snap: el final del pie es un punto de parada propio.
+     Sin él, al soltar el scroll el navegador vuelve al inicio de «Contacto» y tapa el pie. */
   .footer--seamless {
+    scroll-snap-align: end;
     min-height: var(--footer-h);
     border-top: 0;
     background: var(--bg-1);
@@ -61,6 +83,13 @@ const year = String(new Date().getFullYear());
 
   .footer__privacy:hover {
     color: var(--text-strong);
+  }
+
+  .footer__pages ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 0 16px;
   }
 
   .footer__legal {

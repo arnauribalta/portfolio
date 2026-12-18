@@ -1,0 +1,950 @@
+{
+  "servicios": [
+    {
+      "id": "diseno-web",
+      "orden": 1,
+      "visible": true,
+      "slug": {
+        "es": "diseno-web",
+        "ca": "disseny-web",
+        "en": "web-design"
+      },
+      "nombre": {
+        "es": "Diseño web",
+        "ca": "Disseny web",
+        "en": "Web design"
+      },
+      "resumenCorto": {
+        "es": "Webs rápidas y fáciles de encontrar en Google, en catalán, castellano e inglés.",
+        "ca": "Webs ràpides i fàcils de trobar a Google, en català, castellà i anglès.",
+        "en": "Fast websites that are easy to find on Google, in Catalan, Spanish and English."
+      },
+      "metaTitle": {
+        "es": "Diseño web en el Pirineo y Lleida · Arnau Ribalta",
+        "ca": "Disseny web al Pirineu i Lleida · Arnau Ribalta",
+        "en": "Web design in the Pyrenees and Lleida · Arnau Ribalta"
+      },
+      "descripcion": {
+        "es": "Diseño y desarrollo de páginas web para empresas del Alt Urgell, la Cerdanya, Lleida y Andorra: rápidas, pensadas para Google y en varios idiomas. Desde Oliana.",
+        "ca": "Disseny i desenvolupament de pàgines web per a empreses de l'Alt Urgell, la Cerdanya, Lleida i Andorra: ràpides, pensades per a Google i en diversos idiomes. Des d'Oliana.",
+        "en": "Website design and development for businesses in Alt Urgell, La Cerdanya, Lleida and Andorra: fast, built for Google and multilingual. Based in Oliana."
+      },
+      "titulo": {
+        "es": [
+          "Diseño de páginas web",
+          "para empresas del Pirineo"
+        ],
+        "ca": [
+          "Disseny de pàgines web",
+          "per a empreses del Pirineu"
+        ],
+        "en": [
+          "Web design",
+          "for businesses in the Pyrenees"
+        ]
+      },
+      "entradilla": {
+        "es": "Hago webs para negocios del Alt Urgell, la Cerdanya, Lleida y Andorra. Las diseño y las programo yo mismo, desde Oliana, para que carguen rápido, se entiendan a la primera y Google las encuentre cuando alguien busca lo que ofreces en tu zona.",
+        "ca": "Faig webs per a negocis de l'Alt Urgell, la Cerdanya, Lleida i Andorra. Les dissenyo i les programo jo mateix, des d'Oliana, perquè carreguin ràpid, s'entenguin a la primera i Google les trobi quan algú busca el que ofereixes a la teva zona.",
+        "en": "I build websites for businesses in Alt Urgell, La Cerdanya, Lleida and Andorra. I design and code them myself, from Oliana, so they load fast, make sense at first glance and show up on Google when someone searches for what you offer in your area."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "Una web que trabaja para el negocio",
+            "ca": "Un web que treballa per al negoci",
+            "en": "A website that works for the business"
+          },
+          "texto": {
+            "es": "Una web sirve si trae contactos, reservas o ventas. Por eso empiezo por lo que necesita tu cliente —qué busca, qué dudas tiene, cómo te contacta— y construyo la web alrededor de eso, no de una plantilla. Vengo del marketing y he cofundado tres negocios: sé lo que cuesta conseguir un cliente.",
+            "ca": "Un web serveix si porta contactes, reserves o vendes. Per això començo pel que necessita el teu client —què busca, quins dubtes té, com et contacta— i construeixo el web al voltant d'això, no d'una plantilla. Vinc del màrqueting i he cofundat tres negocis: sé què costa aconseguir un client.",
+            "en": "A website earns its keep when it brings enquiries, bookings or sales. So I start from what your customer needs—what they search for, what they're unsure about, how they get in touch—and build the site around that, not around a template. I come from marketing and have co-founded three businesses: I know what it takes to win a customer."
+          }
+        },
+        {
+          "titulo": {
+            "es": "En catalán, castellano y los idiomas de tus clientes",
+            "ca": "En català, castellà i els idiomes dels teus clients",
+            "en": "In Catalan, Spanish and your customers' languages"
+          },
+          "texto": {
+            "es": "En el Pirineo se vende en más de un idioma. Esta misma web está hecha en catalán, castellano e inglés, y la carta digital de **GastroVision AI**, que también desarrollé, se traduce a hasta diez idiomas. Cada versión tiene sus propias direcciones y etiquetas para que Google muestre a cada persona la suya.",
+            "ca": "Al Pirineu es ven en més d'un idioma. Aquest mateix web està fet en català, castellà i anglès, i la carta digital de **GastroVision AI**, que també vaig desenvolupar, es tradueix a fins a deu idiomes. Cada versió té les seves pròpies adreces i etiquetes perquè Google mostri a cada persona la seva.",
+            "en": "In the Pyrenees you sell in more than one language. This very site is built in Catalan, Spanish and English, and the **GastroVision AI** digital menu, which I also developed, is translated into up to ten languages. Each version has its own URLs and tags so Google shows each visitor the right one."
+          }
+        }
+      ],
+      "incluye": [
+        {
+          "es": "Diseño a medida, adaptado al móvil",
+          "ca": "Disseny a mida, adaptat al mòbil",
+          "en": "Custom, mobile-friendly design"
+        },
+        {
+          "es": "Estructura y textos pensados para Google (SEO local)",
+          "ca": "Estructura i textos pensats per a Google (SEO local)",
+          "en": "Structure and copy built for Google (local SEO)"
+        },
+        {
+          "es": "Versiones en varios idiomas",
+          "ca": "Versions en diversos idiomes",
+          "en": "Multilingual versions"
+        },
+        {
+          "es": "Formulario de contacto y analítica con consentimiento de cookies",
+          "ca": "Formulari de contacte i analítica amb consentiment de galetes",
+          "en": "Contact form and analytics with cookie consent"
+        },
+        {
+          "es": "Datos estructurados para que Google entienda tu negocio",
+          "ca": "Dades estructurades perquè Google entengui el teu negoci",
+          "en": "Structured data so Google understands your business"
+        },
+        {
+          "es": "Puesta en marcha en tu dominio",
+          "ca": "Posada en marxa al teu domini",
+          "en": "Launch on your own domain"
+        }
+      ],
+      "proyectos": [
+        "gastrovision-ai",
+        "ribalta-obra-ia"
+      ]
+    },
+    {
+      "id": "automatizacion-ia",
+      "orden": 2,
+      "visible": true,
+      "slug": {
+        "es": "automatizacion-ia",
+        "ca": "automatitzacio-ia",
+        "en": "ai-automation"
+      },
+      "nombre": {
+        "es": "Automatizaciones con IA",
+        "ca": "Automatitzacions amb IA",
+        "en": "AI automation"
+      },
+      "resumenCorto": {
+        "es": "Herramientas a medida y chatbots que quitan horas de trabajo repetitivo.",
+        "ca": "Eines a mida i xatbots que treuen hores de feina repetitiva.",
+        "en": "Custom tools and chatbots that take hours of repetitive work off your plate."
+      },
+      "metaTitle": {
+        "es": "Automatizaciones con IA para pymes · Lleida y Pirineo",
+        "ca": "Automatitzacions amb IA per a pimes · Lleida i Pirineu",
+        "en": "AI automation for small businesses · Lleida and Pyrenees"
+      },
+      "descripcion": {
+        "es": "Automatizaciones, chatbots y herramientas a medida con inteligencia artificial para pymes de Lleida, el Pirineo y Andorra. Con casos reales en construcción y restauración.",
+        "ca": "Automatitzacions, xatbots i eines a mida amb intel·ligència artificial per a pimes de Lleida, el Pirineu i Andorra. Amb casos reals en construcció i restauració.",
+        "en": "AI automation, chatbots and custom tools for small businesses in Lleida, the Pyrenees and Andorra. With real cases in construction and hospitality."
+      },
+      "titulo": {
+        "es": [
+          "Automatizaciones con IA",
+          "para pymes"
+        ],
+        "ca": [
+          "Automatitzacions amb IA",
+          "per a pimes"
+        ],
+        "en": [
+          "AI automation",
+          "for small businesses"
+        ]
+      },
+      "entradilla": {
+        "es": "Construyo herramientas con inteligencia artificial que hacen el trabajo repetitivo de una empresa: leer documentos, preparar presupuestos, responder a clientes o traducir contenidos. Trabajo desde Oliana para pymes del Pirineo, Lleida y Andorra.",
+        "ca": "Construeixo eines amb intel·ligència artificial que fan la feina repetitiva d'una empresa: llegir documents, preparar pressupostos, respondre a clients o traduir continguts. Treballo des d'Oliana per a pimes del Pirineu, Lleida i Andorra.",
+        "en": "I build AI-powered tools that take on a company's repetitive work: reading documents, preparing quotes, answering customers or translating content. I work from Oliana for small businesses in the Pyrenees, Lleida and Andorra."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "Casos reales, no demos",
+            "ca": "Casos reals, no demos",
+            "en": "Real cases, not demos"
+          },
+          "texto": {
+            "es": "Para **Ribalta i Fills**, constructora del Alt Urgell, desarrollé una plataforma que lee mediciones en PDF o Excel y prepara el presupuesto valorado: de 4–7 horas a 1,5 horas por presupuesto. Con **GastroVision AI**, un restaurante sube la foto de su carta y obtiene una carta digital traducida a hasta diez idiomas. Y en AO2 Solutions, la empresa que cofundé en Oliana, trabajé dos años con pequeñas empresas de la zona en chatbots de atención al cliente y automatización de tareas.",
+            "ca": "Per a **Ribalta i Fills**, constructora de l'Alt Urgell, vaig desenvolupar una plataforma que llegeix amidaments en PDF o Excel i prepara el pressupost valorat: de 4–7 hores a 1,5 hores per pressupost. Amb **GastroVision AI**, un restaurant puja la foto de la seva carta i obté una carta digital traduïda a fins a deu idiomes. I a AO2 Solutions, l'empresa que vaig cofundar a Oliana, vaig treballar dos anys amb petites empreses de la zona en xatbots d'atenció al client i automatització de tasques.",
+            "en": "For **Ribalta i Fills**, a construction company in Alt Urgell, I built a platform that reads bills of quantities in PDF or Excel and prepares the priced quote: from 4–7 hours down to 1.5 hours per quote. With **GastroVision AI**, a restaurant uploads a photo of its menu and gets a digital menu translated into up to ten languages. And at AO2 Solutions, the company I co-founded in Oliana, I spent two years working with local small businesses on customer-service chatbots and task automation."
+          }
+        },
+        {
+          "titulo": {
+            "es": "Primero el proceso, después la tecnología",
+            "ca": "Primer el procés, després la tecnologia",
+            "en": "Process first, technology second"
+          },
+          "texto": {
+            "es": "Antes de escribir una línea de código me siento con quien hace el trabajo para entender cómo se hace hoy y dónde se pierde el tiempo. De ahí sale una propuesta concreta: qué se automatiza, qué sigue haciendo una persona y cómo se mide si ha valido la pena.",
+            "ca": "Abans d'escriure una línia de codi m'assec amb qui fa la feina per entendre com es fa avui i on es perd el temps. D'aquí en surt una proposta concreta: què s'automatitza, què continua fent una persona i com es mesura si ha valgut la pena.",
+            "en": "Before writing a line of code I sit down with the people doing the work to understand how it's done today and where the time goes. That leads to a concrete proposal: what gets automated, what a person keeps doing, and how we measure whether it was worth it."
+          }
+        }
+      ],
+      "incluye": [
+        {
+          "es": "Análisis del proceso y propuesta",
+          "ca": "Anàlisi del procés i proposta",
+          "en": "Process analysis and proposal"
+        },
+        {
+          "es": "Herramientas internas a medida (presupuestos, documentos, datos)",
+          "ca": "Eines internes a mida (pressupostos, documents, dades)",
+          "en": "Custom internal tools (quotes, documents, data)"
+        },
+        {
+          "es": "Chatbots de atención al cliente, 24/7 y en varios idiomas",
+          "ca": "Xatbots d'atenció al client, 24/7 i en diversos idiomes",
+          "en": "Customer-service chatbots, 24/7 and multilingual"
+        },
+        {
+          "es": "Lectura y extracción de datos de PDF y Excel",
+          "ca": "Lectura i extracció de dades de PDF i Excel",
+          "en": "Reading and extracting data from PDF and Excel"
+        },
+        {
+          "es": "Paneles para seguir los datos del negocio",
+          "ca": "Panells per seguir les dades del negoci",
+          "en": "Dashboards to track business data"
+        },
+        {
+          "es": "Puesta en producción y mejoras a partir del uso del equipo",
+          "ca": "Posada en producció i millores a partir de l'ús de l'equip",
+          "en": "Production launch and improvements driven by how the team uses it"
+        }
+      ],
+      "proyectos": [
+        "ribalta-obra-ia",
+        "gastrovision-ai",
+        "ao2-solutions"
+      ]
+    },
+    {
+      "id": "redes-sociales",
+      "orden": 3,
+      "visible": true,
+      "slug": {
+        "es": "redes-sociales",
+        "ca": "xarxes-socials",
+        "en": "social-media"
+      },
+      "nombre": {
+        "es": "Redes sociales",
+        "ca": "Xarxes socials",
+        "en": "Social media"
+      },
+      "resumenCorto": {
+        "es": "Estrategia y contenido para que tu negocio se vea donde están tus clientes.",
+        "ca": "Estratègia i contingut perquè el teu negoci es vegi on són els teus clients.",
+        "en": "Strategy and content so your business is seen where your customers are."
+      },
+      "metaTitle": {
+        "es": "Gestión de redes sociales en el Pirineo · Arnau Ribalta",
+        "ca": "Gestió de xarxes socials al Pirineu · Arnau Ribalta",
+        "en": "Social media management in the Pyrenees · Arnau Ribalta"
+      },
+      "descripcion": {
+        "es": "Estrategia, contenido y gestión de redes sociales para negocios del Alt Urgell, la Cerdanya, Lleida y Andorra. Con experiencia en negocios propios.",
+        "ca": "Estratègia, contingut i gestió de xarxes socials per a negocis de l'Alt Urgell, la Cerdanya, Lleida i Andorra. Amb experiència en negocis propis.",
+        "en": "Social media strategy, content and management for businesses in Alt Urgell, La Cerdanya, Lleida and Andorra. With hands-on experience in my own businesses."
+      },
+      "titulo": {
+        "es": [
+          "Gestión de redes sociales",
+          "para negocios del Pirineo"
+        ],
+        "ca": [
+          "Gestió de xarxes socials",
+          "per a negocis del Pirineu"
+        ],
+        "en": [
+          "Social media management",
+          "for businesses in the Pyrenees"
+        ]
+      },
+      "entradilla": {
+        "es": "Llevo la estrategia y el contenido de redes sociales de negocios locales: qué contar, a quién y con qué frecuencia para que las redes traigan clientes y no solo «me gusta».",
+        "ca": "Porto l'estratègia i el contingut de xarxes socials de negocis locals: què explicar, a qui i amb quina freqüència perquè les xarxes portin clients i no només «m'agrada».",
+        "en": "I handle social media strategy and content for local businesses: what to say, to whom and how often, so social brings in customers and not just likes."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "Lo he hecho en mis propios negocios",
+            "ca": "Ho he fet als meus propis negocis",
+            "en": "I've done it in my own businesses"
+          },
+          "texto": {
+            "es": "Diseñé la estrategia de redes de **Pádel Noguera**, el club de pádel que cofundé en Balaguer, para captar y fidelizar jugadores. En AO2 Solutions ofrecíamos la gestión de redes a pequeñas empresas del Pirineo, y para el lanzamiento de **GastroVision AI** preparé los carruseles de Instagram y los guiones de los anuncios.",
+            "ca": "Vaig dissenyar l'estratègia de xarxes de **Pádel Noguera**, el club de pàdel que vaig cofundar a Balaguer, per captar i fidelitzar jugadors. A AO2 Solutions oferíem la gestió de xarxes a petites empreses del Pirineu, i per al llançament de **GastroVision AI** vaig preparar els carrusels d'Instagram i els guions dels anuncis.",
+            "en": "I designed the social strategy for **Pádel Noguera**, the padel club I co-founded in Balaguer, to attract and retain players. At AO2 Solutions we offered social media management to small businesses in the Pyrenees, and for the **GastroVision AI** launch I prepared the Instagram carousels and the ad scripts."
+          }
+        },
+        {
+          "titulo": {
+            "es": "Contenido con un plan detrás",
+            "ca": "Contingut amb un pla al darrere",
+            "en": "Content with a plan behind it"
+          },
+          "texto": {
+            "es": "Estudio Marketing y Comunicación y trabajo las redes como una parte del plan de marketing: objetivos, público, calendario y medición. Cada publicación tiene un porqué.",
+            "ca": "Estudio Màrqueting i Comunicació i treballo les xarxes com una part del pla de màrqueting: objectius, públic, calendari i mesura. Cada publicació té un perquè.",
+            "en": "I study Marketing and Communication and treat social media as one part of the marketing plan: goals, audience, calendar and measurement. Every post has a reason."
+          }
+        }
+      ],
+      "incluye": [
+        {
+          "es": "Estrategia y calendario de contenidos",
+          "ca": "Estratègia i calendari de continguts",
+          "en": "Content strategy and calendar"
+        },
+        {
+          "es": "Diseño de publicaciones y carruseles",
+          "ca": "Disseny de publicacions i carrusels",
+          "en": "Post and carousel design"
+        },
+        {
+          "es": "Textos en catalán y castellano",
+          "ca": "Textos en català i castellà",
+          "en": "Copy in Catalan and Spanish"
+        },
+        {
+          "es": "Coordinación con las campañas de anuncios",
+          "ca": "Coordinació amb les campanyes d'anuncis",
+          "en": "Coordination with ad campaigns"
+        },
+        {
+          "es": "Seguimiento de resultados",
+          "ca": "Seguiment de resultats",
+          "en": "Results tracking"
+        }
+      ],
+      "proyectos": [
+        "padel-noguera",
+        "ao2-solutions",
+        "gastrovision-ai"
+      ]
+    },
+    {
+      "id": "publicidad-online",
+      "orden": 4,
+      "visible": true,
+      "slug": {
+        "es": "publicidad-online",
+        "ca": "publicitat-online",
+        "en": "online-advertising"
+      },
+      "nombre": {
+        "es": "Anuncios online",
+        "ca": "Anuncis online",
+        "en": "Online ads"
+      },
+      "resumenCorto": {
+        "es": "Campañas en Google y redes sociales para llegar a quien ya busca lo que vendes.",
+        "ca": "Campanyes a Google i xarxes socials per arribar a qui ja busca el que vens.",
+        "en": "Google and social campaigns to reach people already looking for what you sell."
+      },
+      "metaTitle": {
+        "es": "Anuncios en Google y redes · Lleida y Pirineo · Arnau Ribalta",
+        "ca": "Anuncis a Google i xarxes · Lleida i Pirineu · Arnau Ribalta",
+        "en": "Google and social ads · Lleida and Pyrenees · Arnau Ribalta"
+      },
+      "descripcion": {
+        "es": "Campañas de anuncios en Google Ads y redes sociales para empresas de Lleida, el Pirineo y Andorra: segmentación local, textos y medición.",
+        "ca": "Campanyes d'anuncis a Google Ads i xarxes socials per a empreses de Lleida, el Pirineu i Andorra: segmentació local, textos i mesura.",
+        "en": "Google Ads and social media ad campaigns for businesses in Lleida, the Pyrenees and Andorra: local targeting, copy and measurement."
+      },
+      "titulo": {
+        "es": [
+          "Campañas de anuncios",
+          "en Google y redes sociales"
+        ],
+        "ca": [
+          "Campanyes d'anuncis",
+          "a Google i xarxes socials"
+        ],
+        "en": [
+          "Ad campaigns",
+          "on Google and social media"
+        ]
+      },
+      "entradilla": {
+        "es": "Preparo y gestiono campañas de anuncios para negocios locales: en Google, para aparecer cuando alguien busca lo que ofreces en tu zona, y en redes sociales, para darte a conocer a quien todavía no te busca.",
+        "ca": "Preparo i gestiono campanyes d'anuncis per a negocis locals: a Google, per aparèixer quan algú busca el que ofereixes a la teva zona, i a xarxes socials, per donar-te a conèixer a qui encara no et busca.",
+        "en": "I set up and run ad campaigns for local businesses: on Google, to show up when someone searches for what you offer in your area, and on social media, to reach people who aren't looking for you yet."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "Anuncios donde están tus clientes",
+            "ca": "Anuncis on són els teus clients",
+            "en": "Ads where your customers are"
+          },
+          "texto": {
+            "es": "Un negocio local no necesita llegar a todo el mundo: necesita llegar a quien está cerca o va a venir. Trabajo con Google Ads (Search y Demand Gen) y con anuncios en redes sociales, limitando las campañas a las zonas y los idiomas que te interesan.",
+            "ca": "Un negoci local no necessita arribar a tothom: necessita arribar a qui és a prop o hi vindrà. Treballo amb Google Ads (Search i Demand Gen) i amb anuncis a xarxes socials, limitant les campanyes a les zones i els idiomes que t'interessen.",
+            "en": "A local business doesn't need to reach everyone: it needs to reach people who are nearby or about to visit. I work with Google Ads (Search and Demand Gen) and social media ads, limiting campaigns to the areas and languages that matter to you."
+          }
+        },
+        {
+          "titulo": {
+            "es": "Anuncio, página y medición",
+            "ca": "Anunci, pàgina i mesura",
+            "en": "Ad, page and measurement"
+          },
+          "texto": {
+            "es": "Un anuncio solo funciona si la página a la que lleva convence. Por eso reviso también la página de destino y mido qué llega de cada campaña: llamadas, formularios o reservas. Para **GastroVision AI** preparé los guiones de los anuncios de Meta junto con la landing y los mensajes de prospección.",
+            "ca": "Un anunci només funciona si la pàgina on porta convenç. Per això reviso també la pàgina de destinació i mesuro què arriba de cada campanya: trucades, formularis o reserves. Per a **GastroVision AI** vaig preparar els guions dels anuncis de Meta juntament amb la landing i els missatges de prospecció.",
+            "en": "An ad only works if the page it leads to is convincing. So I also review the landing page and measure what each campaign brings in: calls, forms or bookings. For **GastroVision AI** I prepared the Meta ad scripts together with the landing page and the outreach messages."
+          }
+        }
+      ],
+      "incluye": [
+        {
+          "es": "Campañas de búsqueda en Google Ads",
+          "ca": "Campanyes de cerca a Google Ads",
+          "en": "Google Ads search campaigns"
+        },
+        {
+          "es": "Anuncios en Instagram y Facebook",
+          "ca": "Anuncis a Instagram i Facebook",
+          "en": "Instagram and Facebook ads"
+        },
+        {
+          "es": "Segmentación por zona e idioma",
+          "ca": "Segmentació per zona i idioma",
+          "en": "Targeting by area and language"
+        },
+        {
+          "es": "Textos y creatividades de los anuncios",
+          "ca": "Textos i creativitats dels anuncis",
+          "en": "Ad copy and creatives"
+        },
+        {
+          "es": "Revisión de la página de destino",
+          "ca": "Revisió de la pàgina de destinació",
+          "en": "Landing page review"
+        },
+        {
+          "es": "Medición de contactos y resultados",
+          "ca": "Mesura de contactes i resultats",
+          "en": "Lead and results measurement"
+        }
+      ],
+      "proyectos": [
+        "gastrovision-ai"
+      ]
+    }
+  ],
+  "zonas": [
+    {
+      "id": "catalunya",
+      "orden": 1,
+      "visible": true,
+      "area": {
+        "tipo": "AdministrativeArea",
+        "nombre": "Catalunya"
+      },
+      "slug": {
+        "es": "cataluna",
+        "ca": "catalunya",
+        "en": "catalonia"
+      },
+      "nombre": {
+        "es": "Cataluña",
+        "ca": "Catalunya",
+        "en": "Catalonia"
+      },
+      "resumenCorto": {
+        "es": "Pymes y negocios de toda Cataluña, a distancia desde el Pirineo.",
+        "ca": "Pimes i negocis de tot Catalunya, a distància des del Pirineu.",
+        "en": "Small businesses across Catalonia, remotely from the Pyrenees."
+      },
+      "metaTitle": {
+        "es": "Webs, IA y marketing digital en Cataluña · Arnau Ribalta",
+        "ca": "Webs, IA i màrqueting digital a Catalunya · Arnau Ribalta",
+        "en": "Websites, AI and digital marketing in Catalonia · Arnau Ribalta"
+      },
+      "descripcion": {
+        "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para pymes de toda Cataluña. En catalán, castellano e inglés, con casos reales en el Alt Urgell y Lleida.",
+        "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a pimes de tot Catalunya. En català, castellà i anglès, amb casos reals a l'Alt Urgell i Lleida.",
+        "en": "Web design, AI automation, social media and ads for small businesses across Catalonia. In Catalan, Spanish and English, with real cases in Alt Urgell and Lleida."
+      },
+      "titulo": {
+        "es": [
+          "Webs, automatizaciones y marketing",
+          "en Cataluña"
+        ],
+        "ca": [
+          "Webs, automatitzacions i màrqueting",
+          "a Catalunya"
+        ],
+        "en": [
+          "Websites, automation and marketing",
+          "in Catalonia"
+        ]
+      },
+      "entradilla": {
+        "es": "Actualmente me muevo entre Oliana, en el Alt Urgell, y Vic, en Osona, y trabajo para pymes y negocios de toda Cataluña. Una web, una automatización o una campaña de anuncios se pueden hacer igual de bien a distancia, y trabajo en catalán, castellano e inglés.",
+        "ca": "Actualment em moc entre Oliana, a l'Alt Urgell, i Vic, a Osona, i treballo per a pimes i negocis de tot Catalunya. Un web, una automatització o una campanya d'anuncis es poden fer igual de bé a distància, i treballo en català, castellà i anglès.",
+        "en": "I currently split my time between Oliana, in Alt Urgell, and Vic, in Osona, and work for small businesses across Catalonia. A website, an automation or an ad campaign can be done just as well remotely, and I work in Catalan, Spanish and English."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "Casos reales, no promesas",
+            "ca": "Casos reals, no promeses",
+            "en": "Real cases, not promises"
+          },
+          "texto": {
+            "es": "Para **Ribalta i Fills**, constructora del Alt Urgell, desarrollé la plataforma con la que hoy prepara presupuestos y planifica obras. En Balaguer fundé con dos socios **Pádel Noguera**, un club indoor con cinco pistas. Y creé **GastroVision AI**, que convierte la foto de una carta en una carta digital con QR en hasta diez idiomas.",
+            "ca": "Per a **Ribalta i Fills**, constructora de l'Alt Urgell, vaig desenvolupar la plataforma amb què avui prepara pressupostos i planifica obres. A Balaguer vaig fundar amb dos socis **Pádel Noguera**, un club indoor amb cinc pistes. I vaig crear **GastroVision AI**, que converteix la foto d'una carta en una carta digital amb QR en fins a deu idiomes.",
+            "en": "For **Ribalta i Fills**, a contractor in Alt Urgell, I built the platform it now uses to prepare quotes and plan works. In Balaguer I founded **Pádel Noguera** with two partners, an indoor club with five courts. And I created **GastroVision AI**, which turns a photo of a menu into a QR digital menu in up to ten languages."
+          }
+        },
+        {
+          "titulo": {
+            "es": "Más cerca en el Pirineo, Lleida y Osona",
+            "ca": "Més a prop al Pirineu, Lleida i Osona",
+            "en": "Closer in the Pyrenees, Lleida and Osona"
+          },
+          "texto": {
+            "es": "Atiendo proyectos de cualquier punto de Cataluña. Las zonas que mejor conozco tienen página propia: el Alt Urgell, la Cerdanya, Andorra, Lleida y Osona.",
+            "ca": "Atenc projectes de qualsevol punt de Catalunya. Les zones que conec millor tenen pàgina pròpia: l'Alt Urgell, la Cerdanya, Andorra, Lleida i Osona.",
+            "en": "I take on projects from anywhere in Catalonia. The areas I know best have their own page: Alt Urgell, La Cerdanya, Andorra, Lleida and Osona."
+          }
+        }
+      ],
+      "incluye": [],
+      "proyectos": [
+        "ribalta-obra-ia",
+        "padel-noguera",
+        "gastrovision-ai"
+      ]
+    },
+    {
+      "id": "alt-urgell",
+      "orden": 2,
+      "visible": true,
+      "area": {
+        "tipo": "AdministrativeArea",
+        "nombre": "Alt Urgell"
+      },
+      "slug": {
+        "es": "alt-urgell",
+        "ca": "alt-urgell",
+        "en": "alt-urgell"
+      },
+      "nombre": {
+        "es": "Alt Urgell",
+        "ca": "Alt Urgell",
+        "en": "Alt Urgell"
+      },
+      "resumenCorto": {
+        "es": "La Seu d'Urgell, Oliana, Organyà y el resto de la comarca.",
+        "ca": "La Seu d'Urgell, Oliana, Organyà i la resta de la comarca.",
+        "en": "La Seu d'Urgell, Oliana, Organyà and the rest of the county."
+      },
+      "metaTitle": {
+        "es": "Webs y marketing digital en La Seu d'Urgell y el Alt Urgell",
+        "ca": "Webs i màrqueting digital a la Seu d'Urgell i l'Alt Urgell",
+        "en": "Websites and digital marketing in La Seu d'Urgell and Alt Urgell"
+      },
+      "descripcion": {
+        "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para empresas de La Seu d'Urgell, Oliana y el resto del Alt Urgell. De la comarca, para la comarca.",
+        "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a empreses de la Seu d'Urgell, Oliana i la resta de l'Alt Urgell. De la comarca, per a la comarca.",
+        "en": "Web design, AI automation, social media and ads for businesses in La Seu d'Urgell, Oliana and the rest of Alt Urgell. Local, for locals."
+      },
+      "titulo": {
+        "es": [
+          "Marketing digital y webs",
+          "en el Alt Urgell"
+        ],
+        "ca": [
+          "Màrqueting digital i webs",
+          "a l'Alt Urgell"
+        ],
+        "en": [
+          "Digital marketing and websites",
+          "in Alt Urgell"
+        ]
+      },
+      "entradilla": {
+        "es": "Soy de Oliana y trabajo desde aquí. Ayudo a empresas de La Seu d'Urgell, Organyà, Oliana y el resto del Alt Urgell a tener una web que se encuentre en Google, a automatizar trabajo con IA y a moverse en redes sociales.",
+        "ca": "Soc d'Oliana i treballo des d'aquí. Ajudo empreses de la Seu d'Urgell, Organyà, Oliana i la resta de l'Alt Urgell a tenir un web que es trobi a Google, a automatitzar feina amb IA i a moure's a les xarxes socials.",
+        "en": "I'm from Oliana and I work from here. I help businesses in La Seu d'Urgell, Organyà, Oliana and the rest of Alt Urgell get a website that can be found on Google, automate work with AI and make social media work for them."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "De la comarca",
+            "ca": "De la comarca",
+            "en": "From the area"
+          },
+          "texto": {
+            "es": "Conozco el Alt Urgell porque he trabajado en él: en la constructora familiar, **Ribalta i Fills**; llevando el bar de las piscinas de Oliana durante dos veranos; y con AO2 Solutions, la empresa que cofundé en Oliana con el lema «Tecnologia des del Pirineu», con la que trabajamos para clientes como Organyapark o Cal Palau.",
+            "ca": "Conec l'Alt Urgell perquè hi he treballat: a la constructora familiar, **Ribalta i Fills**; portant el bar de les piscines d'Oliana durant dos estius; i amb AO2 Solutions, l'empresa que vaig cofundar a Oliana amb el lema «Tecnologia des del Pirineu», amb la qual vam treballar per a clients com Organyapark o Cal Palau.",
+            "en": "I know Alt Urgell because I've worked in it: at the family construction company, **Ribalta i Fills**; running the Oliana pool bar for two summers; and with AO2 Solutions, the company I co-founded in Oliana under the motto “Tecnologia des del Pirineu” (technology from the Pyrenees), working for clients such as Organyapark and Cal Palau."
+          }
+        },
+        {
+          "titulo": {
+            "es": "Proyectos hechos aquí",
+            "ca": "Projectes fets aquí",
+            "en": "Projects built here"
+          },
+          "texto": {
+            "es": "La plataforma de presupuestos y obra de Ribalta i Fills está en producción en Oliana. Y para la Bassella Race 2025 lanzamos AO2 Tracker, una app para que el público siguiera a los corredores en tiempo real.",
+            "ca": "La plataforma de pressupostos i obra de Ribalta i Fills està en producció a Oliana. I per a la Bassella Race 2025 vam llançar AO2 Tracker, una app perquè el públic seguís els corredors en temps real.",
+            "en": "The Ribalta i Fills budgeting and site-planning platform is in production in Oliana. And for the Bassella Race 2025 we launched AO2 Tracker, an app that let spectators follow the riders in real time."
+          }
+        }
+      ],
+      "incluye": [],
+      "proyectos": [
+        "ribalta-obra-ia",
+        "ao2-solutions"
+      ]
+    },
+    {
+      "id": "cerdanya",
+      "orden": 3,
+      "visible": true,
+      "area": {
+        "tipo": "AdministrativeArea",
+        "nombre": "Cerdanya"
+      },
+      "slug": {
+        "es": "cerdanya",
+        "ca": "cerdanya",
+        "en": "cerdanya"
+      },
+      "nombre": {
+        "es": "Cerdanya",
+        "ca": "Cerdanya",
+        "en": "La Cerdanya"
+      },
+      "resumenCorto": {
+        "es": "Puigcerdà, Bellver y los negocios turísticos de la comarca.",
+        "ca": "Puigcerdà, Bellver i els negocis turístics de la comarca.",
+        "en": "Puigcerdà, Bellver and the county's tourism businesses."
+      },
+      "metaTitle": {
+        "es": "Webs y marketing digital en Puigcerdà y la Cerdanya",
+        "ca": "Webs i màrqueting digital a Puigcerdà i la Cerdanya",
+        "en": "Websites and digital marketing in Puigcerdà and La Cerdanya"
+      },
+      "descripcion": {
+        "es": "Diseño web, cartas digitales, redes sociales y anuncios para restaurantes, alojamientos y comercios de Puigcerdà y la Cerdanya. Desde el Alt Urgell, la comarca vecina.",
+        "ca": "Disseny web, cartes digitals, xarxes socials i anuncis per a restaurants, allotjaments i comerços de Puigcerdà i la Cerdanya. Des de l'Alt Urgell, la comarca veïna.",
+        "en": "Web design, digital menus, social media and ads for restaurants, accommodation and shops in Puigcerdà and La Cerdanya. From Alt Urgell, the neighbouring county."
+      },
+      "titulo": {
+        "es": [
+          "Marketing digital y webs",
+          "en la Cerdanya"
+        ],
+        "ca": [
+          "Màrqueting digital i webs",
+          "a la Cerdanya"
+        ],
+        "en": [
+          "Digital marketing and websites",
+          "in La Cerdanya"
+        ]
+      },
+      "entradilla": {
+        "es": "Trabajo desde Oliana, en el Alt Urgell, la comarca vecina. Ayudo a restaurantes, alojamientos y comercios de Puigcerdà, Bellver y el resto de la Cerdanya a que los encuentre quien viene de fuera y quien vive aquí todo el año.",
+        "ca": "Treballo des d'Oliana, a l'Alt Urgell, la comarca veïna. Ajudo restaurants, allotjaments i comerços de Puigcerdà, Bellver i la resta de la Cerdanya perquè els trobi qui ve de fora i qui hi viu tot l'any.",
+        "en": "I work from Oliana, in Alt Urgell, the neighbouring county. I help restaurants, accommodation and shops in Puigcerdà, Bellver and the rest of La Cerdanya get found by visitors and year-round residents alike."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "Pensado para una comarca turística",
+            "ca": "Pensat per a una comarca turística",
+            "en": "Built for a tourist destination"
+          },
+          "texto": {
+            "es": "En la Cerdanya el cliente llega de Barcelona, de Francia o de más lejos, y busca desde el móvil. Eso pide webs rápidas y en varios idiomas, fichas claras en Google y campañas limitadas a las fechas y las zonas que interesan.",
+            "ca": "A la Cerdanya el client arriba de Barcelona, de França o de més lluny, i busca des del mòbil. Això demana webs ràpides i en diversos idiomes, fitxes clares a Google i campanyes limitades a les dates i les zones que interessen.",
+            "en": "In La Cerdanya customers come from Barcelona, France or further afield, and they search on their phones. That calls for fast, multilingual websites, clear Google listings and campaigns limited to the dates and areas that matter."
+          }
+        },
+        {
+          "titulo": {
+            "es": "Cartas digitales en diez idiomas",
+            "ca": "Cartes digitals en deu idiomes",
+            "en": "Digital menus in ten languages"
+          },
+          "texto": {
+            "es": "Desarrollé **GastroVision AI** pensando en restaurantes, bares y hoteles de zonas turísticas: el restaurante sube una foto de su carta y obtiene una carta digital con QR, traducida a hasta diez idiomas.",
+            "ca": "Vaig desenvolupar **GastroVision AI** pensant en restaurants, bars i hotels de zones turístiques: el restaurant puja una foto de la seva carta i obté una carta digital amb QR, traduïda a fins a deu idiomes.",
+            "en": "I built **GastroVision AI** with restaurants, bars and hotels in tourist areas in mind: the restaurant uploads a photo of its menu and gets a QR digital menu translated into up to ten languages."
+          }
+        }
+      ],
+      "incluye": [],
+      "proyectos": [
+        "gastrovision-ai"
+      ]
+    },
+    {
+      "id": "andorra",
+      "orden": 4,
+      "visible": true,
+      "area": {
+        "tipo": "Country",
+        "nombre": "Andorra"
+      },
+      "slug": {
+        "es": "andorra",
+        "ca": "andorra",
+        "en": "andorra"
+      },
+      "nombre": {
+        "es": "Andorra",
+        "ca": "Andorra",
+        "en": "Andorra"
+      },
+      "resumenCorto": {
+        "es": "Empresas y comercios del Principado, al lado del Alt Urgell.",
+        "ca": "Empreses i comerços del Principat, al costat de l'Alt Urgell.",
+        "en": "Businesses and shops in the Principality, next door to Alt Urgell."
+      },
+      "metaTitle": {
+        "es": "Webs, IA y marketing digital para empresas de Andorra",
+        "ca": "Webs, IA i màrqueting digital per a empreses d'Andorra",
+        "en": "Websites, AI and digital marketing for businesses in Andorra"
+      },
+      "descripcion": {
+        "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para empresas de Andorra. En catalán, castellano e inglés, desde el Alt Urgell.",
+        "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a empreses d'Andorra. En català, castellà i anglès, des de l'Alt Urgell.",
+        "en": "Web design, AI automation, social media and ads for businesses in Andorra. In Catalan, Spanish and English, from Alt Urgell."
+      },
+      "titulo": {
+        "es": [
+          "Webs y marketing digital",
+          "para empresas de Andorra"
+        ],
+        "ca": [
+          "Webs i màrqueting digital",
+          "per a empreses d'Andorra"
+        ],
+        "en": [
+          "Websites and digital marketing",
+          "for businesses in Andorra"
+        ]
+      },
+      "entradilla": {
+        "es": "Trabajo desde Oliana, en el Alt Urgell, la comarca que limita con Andorra. Hago webs, automatizaciones con IA, redes sociales y campañas de anuncios para empresas del Principado, en catalán, castellano e inglés.",
+        "ca": "Treballo des d'Oliana, a l'Alt Urgell, la comarca que limita amb Andorra. Faig webs, automatitzacions amb IA, xarxes socials i campanyes d'anuncis per a empreses del Principat, en català, castellà i anglès.",
+        "en": "I work from Oliana, in Alt Urgell, the county that borders Andorra. I build websites, AI automations, social media and ad campaigns for businesses in the Principality, in Catalan, Spanish and English."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "Varios idiomas, un solo mensaje",
+            "ca": "Diversos idiomes, un sol missatge",
+            "en": "Several languages, one message"
+          },
+          "texto": {
+            "es": "En Andorra se atiende en catalán, castellano, francés e inglés. Preparo webs y contenidos con una versión por idioma, y herramientas con IA que traducen y responden a cada cliente en el suyo: la carta digital de **GastroVision AI**, por ejemplo, se traduce a hasta diez idiomas.",
+            "ca": "A Andorra s'atén en català, castellà, francès i anglès. Preparo webs i continguts amb una versió per idioma, i eines amb IA que tradueixen i responen a cada client en el seu: la carta digital de **GastroVision AI**, per exemple, es tradueix a fins a deu idiomes.",
+            "en": "In Andorra you serve customers in Catalan, Spanish, French and English. I prepare websites and content with one version per language, and AI tools that translate and reply to each customer in theirs: the **GastroVision AI** digital menu, for example, is translated into up to ten languages."
+          }
+        },
+        {
+          "titulo": {
+            "es": "Un mercado que ya he estudiado",
+            "ca": "Un mercat que ja he estudiat",
+            "en": "A market I've already studied"
+          },
+          "texto": {
+            "es": "Con AO2 Solutions diseñé la salida al mercado de un servicio para pymes del Alt Urgell, la Cerdanya y Andorra. Es el mismo territorio en el que trabajo hoy.",
+            "ca": "Amb AO2 Solutions vaig dissenyar la sortida al mercat d'un servei per a pimes de l'Alt Urgell, la Cerdanya i Andorra. És el mateix territori on treballo avui.",
+            "en": "At AO2 Solutions I designed the go-to-market for a service aimed at small businesses in Alt Urgell, La Cerdanya and Andorra. It's the same territory I work in today."
+          }
+        }
+      ],
+      "incluye": [],
+      "proyectos": [
+        "gastrovision-ai",
+        "ao2-solutions"
+      ]
+    },
+    {
+      "id": "lleida",
+      "orden": 5,
+      "visible": true,
+      "area": {
+        "tipo": "AdministrativeArea",
+        "nombre": "Lleida"
+      },
+      "slug": {
+        "es": "lleida",
+        "ca": "lleida",
+        "en": "lleida"
+      },
+      "nombre": {
+        "es": "Lleida",
+        "ca": "Lleida",
+        "en": "Lleida"
+      },
+      "resumenCorto": {
+        "es": "Lleida, Balaguer y el resto de la provincia.",
+        "ca": "Lleida, Balaguer i la resta de la província.",
+        "en": "Lleida, Balaguer and the rest of the province."
+      },
+      "metaTitle": {
+        "es": "Webs, IA y marketing digital en Lleida · Arnau Ribalta",
+        "ca": "Webs, IA i màrqueting digital a Lleida · Arnau Ribalta",
+        "en": "Websites, AI and digital marketing in Lleida · Arnau Ribalta"
+      },
+      "descripcion": {
+        "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para pymes de Lleida, Balaguer y el resto de la provincia. Con casos reales en la zona.",
+        "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a pimes de Lleida, Balaguer i la resta de la província. Amb casos reals a la zona.",
+        "en": "Web design, AI automation, social media and ads for small businesses in Lleida, Balaguer and the rest of the province. With real local cases."
+      },
+      "titulo": {
+        "es": [
+          "Webs, automatizaciones y marketing",
+          "en Lleida"
+        ],
+        "ca": [
+          "Webs, automatitzacions i màrqueting",
+          "a Lleida"
+        ],
+        "en": [
+          "Websites, automation and marketing",
+          "in Lleida"
+        ]
+      },
+      "entradilla": {
+        "es": "Ayudo a pymes de Lleida, Balaguer y el resto de la provincia a vender más y a trabajar mejor con una buena web, automatizaciones con IA, redes sociales y campañas de anuncios.",
+        "ca": "Ajudo pimes de Lleida, Balaguer i la resta de la província a vendre més i a treballar millor amb un bon web, automatitzacions amb IA, xarxes socials i campanyes d'anuncis.",
+        "en": "I help small businesses in Lleida, Balaguer and the rest of the province sell more and work better with a good website, AI automation, social media and ad campaigns."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "Un negocio propio en Balaguer",
+            "ca": "Un negoci propi a Balaguer",
+            "en": "A business of my own in Balaguer"
+          },
+          "texto": {
+            "es": "En 2024 fundé con dos socios **Pádel Noguera**, un club indoor con cinco pistas en Balaguer. Participé en el modelo de negocio, el estudio del mercado local y la estrategia de redes sociales. Sé lo que es abrir un negocio en la provincia y tener que llenarlo.",
+            "ca": "El 2024 vaig fundar amb dos socis **Pádel Noguera**, un club indoor amb cinc pistes a Balaguer. Vaig participar en el model de negoci, l'estudi del mercat local i l'estratègia de xarxes socials. Sé què és obrir un negoci a la província i haver-lo d'omplir.",
+            "en": "In 2024 I founded **Pádel Noguera** with two partners: an indoor club with five courts in Balaguer. I worked on the business model, the local market study and the social media strategy. I know what it means to open a business in the province and have to fill it."
+          }
+        },
+        {
+          "titulo": {
+            "es": "IA aplicada a empresas de aquí",
+            "ca": "IA aplicada a empreses d'aquí",
+            "en": "AI applied to local companies"
+          },
+          "texto": {
+            "es": "Para **Ribalta i Fills**, constructora de obra pública y civil del Alt Urgell, desarrollé la plataforma con la que hoy prepara presupuestos y planifica obras. Es el tipo de herramienta que puede ahorrar horas en cualquier pyme con mucho papel y mucho Excel.",
+            "ca": "Per a **Ribalta i Fills**, constructora d'obra pública i civil de l'Alt Urgell, vaig desenvolupar la plataforma amb què avui prepara pressupostos i planifica obres. És el tipus d'eina que pot estalviar hores a qualsevol pime amb molt paper i molt Excel.",
+            "en": "For **Ribalta i Fills**, a public and civil works contractor in Alt Urgell, I built the platform it now uses to prepare quotes and plan works. It's the kind of tool that can save hours in any small business with a lot of paperwork and a lot of Excel."
+          }
+        }
+      ],
+      "incluye": [],
+      "proyectos": [
+        "padel-noguera",
+        "ribalta-obra-ia"
+      ]
+    },
+    {
+      "id": "osona",
+      "orden": 6,
+      "visible": true,
+      "area": {
+        "tipo": "AdministrativeArea",
+        "nombre": "Osona"
+      },
+      "slug": {
+        "es": "osona",
+        "ca": "osona",
+        "en": "osona"
+      },
+      "nombre": {
+        "es": "Osona",
+        "ca": "Osona",
+        "en": "Osona"
+      },
+      "resumenCorto": {
+        "es": "Vic, Manlleu, Torelló y el resto de la comarca.",
+        "ca": "Vic, Manlleu, Torelló i la resta de la comarca.",
+        "en": "Vic, Manlleu, Torelló and the rest of the county."
+      },
+      "metaTitle": {
+        "es": "Webs, IA y marketing digital en Vic y Osona · Arnau Ribalta",
+        "ca": "Webs, IA i màrqueting digital a Vic i Osona · Arnau Ribalta",
+        "en": "Websites, AI and digital marketing in Vic and Osona · Arnau Ribalta"
+      },
+      "descripcion": {
+        "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para pymes y comercios de Vic, Manlleu, Torelló y el resto de Osona. Me muevo entre Oliana y Vic.",
+        "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a pimes i comerços de Vic, Manlleu, Torelló i la resta d'Osona. Em moc entre Oliana i Vic.",
+        "en": "Web design, AI automation, social media and ads for small businesses and shops in Vic, Manlleu, Torelló and the rest of Osona. Based between Oliana and Vic."
+      },
+      "titulo": {
+        "es": [
+          "Webs, automatizaciones y marketing",
+          "en Osona"
+        ],
+        "ca": [
+          "Webs, automatitzacions i màrqueting",
+          "a Osona"
+        ],
+        "en": [
+          "Websites, automation and marketing",
+          "in Osona"
+        ]
+      },
+      "entradilla": {
+        "es": "Ayudo a pymes y comercios de Vic, Manlleu, Torelló y el resto de Osona a vender más y a trabajar mejor con una buena web, automatizaciones con IA, redes sociales y campañas de anuncios. Actualmente me muevo entre Oliana y Vic, así que nos podemos ver en persona.",
+        "ca": "Ajudo pimes i comerços de Vic, Manlleu, Torelló i la resta d'Osona a vendre més i a treballar millor amb un bon web, automatitzacions amb IA, xarxes socials i campanyes d'anuncis. Actualment em moc entre Oliana i Vic, així que ens podem veure en persona.",
+        "en": "I help small businesses and shops in Vic, Manlleu, Torelló and the rest of Osona sell more and work better with a good website, AI automation, social media and ad campaigns. I currently split my time between Oliana and Vic, so we can meet in person."
+      },
+      "bloques": [
+        {
+          "titulo": {
+            "es": "IA aplicada al día a día de una pyme",
+            "ca": "IA aplicada al dia a dia d'una pime",
+            "en": "AI applied to a small business's daily work"
+          },
+          "texto": {
+            "es": "Para **Ribalta i Fills**, constructora del Alt Urgell, desarrollé la plataforma con la que hoy prepara presupuestos y planifica obras. Es el tipo de herramienta que puede ahorrar horas en cualquier empresa de Osona con mucho papel y mucho Excel.",
+            "ca": "Per a **Ribalta i Fills**, constructora de l'Alt Urgell, vaig desenvolupar la plataforma amb què avui prepara pressupostos i planifica obres. És el tipus d'eina que pot estalviar hores a qualsevol empresa d'Osona amb molt paper i molt Excel.",
+            "en": "For **Ribalta i Fills**, a contractor in Alt Urgell, I built the platform it now uses to prepare quotes and plan works. It's the kind of tool that can save hours in any Osona company with a lot of paperwork and a lot of Excel."
+          }
+        },
+        {
+          "titulo": {
+            "es": "Para restaurantes y comercios",
+            "ca": "Per a restaurants i comerços",
+            "en": "For restaurants and shops"
+          },
+          "texto": {
+            "es": "Creé **GastroVision AI** para restaurantes, bares y hoteles: el local sube una foto de su carta y obtiene una carta digital con QR, traducida a hasta diez idiomas. Y con webs rápidas, redes sociales y anuncios limitados a la comarca, un comercio llega a quien lo busca cerca.",
+            "ca": "Vaig crear **GastroVision AI** per a restaurants, bars i hotels: el local puja una foto de la seva carta i obté una carta digital amb QR, traduïda a fins a deu idiomes. I amb webs ràpids, xarxes socials i anuncis limitats a la comarca, un comerç arriba a qui el busca a prop.",
+            "en": "I created **GastroVision AI** for restaurants, bars and hotels: the venue uploads a photo of its menu and gets a QR digital menu translated into up to ten languages. And with fast websites, social media and ads limited to the county, a shop reaches the people searching nearby."
+          }
+        }
+      ],
+      "incluye": [],
+      "proyectos": [
+        "ribalta-obra-ia",
+        "gastrovision-ai"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,12 @@
+---
+import type { GetStaticPaths } from "astro";
+import ServiceView from "../../../components/views/ServiceView.astro";
+import { getServices, type ServicePage } from "../../../lib/content";
+
+export const getStaticPaths = (() =>
+  getServices().map((page) => ({ params: { slug: page.slug.ca }, props: { page } }))) satisfies GetStaticPaths;
+
+const { page } = Astro.props as { page: ServicePage };
+---
+
+<ServiceView lang="ca" kind="service" page={page} />

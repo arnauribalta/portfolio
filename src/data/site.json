@@ -4,14 +4,14 @@
     "gtm": "GTM-KC9FQSZ9",
     "ga4": "G-5HSWEVTZ7F",
     "title": {
-      "es": "Arnau Ribalta Marot · Marketing, negocio e IA aplicada",
-      "ca": "Arnau Ribalta Marot · Màrqueting, negoci i IA aplicada",
-      "en": "Arnau Ribalta Marot · Marketing, business and applied AI"
+      "es": "Arnau Ribalta Marot · Webs, IA y marketing en el Pirineo y Lleida",
+      "ca": "Arnau Ribalta Marot · Webs, IA i màrqueting al Pirineu i Lleida",
+      "en": "Arnau Ribalta Marot · Websites, AI and marketing in the Pyrenees"
     },
     "description": {
-      "es": "Estudiante de Marketing y Comunicación que construye producto con IA para empresas reales: una plataforma de presupuestos y obra para una constructora, un SaaS para restaurantes y análisis de ecommerce en Amazon.",
-      "ca": "Estudiant de Màrqueting i Comunicació que construeix producte amb IA per a empreses reals: una plataforma de pressupostos i obra per a una constructora, un SaaS per a restaurants i anàlisi d'ecommerce a Amazon.",
-      "en": "Marketing and Communication student who builds AI products for real companies: a budgeting and site-planning platform for a construction firm, a SaaS for restaurants and ecommerce analytics on Amazon."
+      "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para empresas del Alt Urgell, la Cerdanya, Lleida y Andorra. Desde Oliana, con proyectos reales en producción.",
+      "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a empreses de l'Alt Urgell, la Cerdanya, Lleida i Andorra. Des d'Oliana, amb projectes reals en producció.",
+      "en": "Web design, AI automation, social media and ads for businesses in Alt Urgell, La Cerdanya, Lleida and Andorra. Based in Oliana, with real projects in production."
     },
     "ogImage": {
       "es": "/og/og-es.png",
@@ -26,15 +26,21 @@
       "Ribalta Marot."
     ],
     "jobTitle": {
-      "es": "Estudiante de Marketing y Comunicación y emprendedor",
-      "ca": "Estudiant de Màrqueting i Comunicació i emprenedor",
-      "en": "Marketing and Communication student and entrepreneur"
+      "es": "Consultor de marketing digital e IA aplicada",
+      "ca": "Consultor de màrqueting digital i IA aplicada",
+      "en": "Digital marketing and applied AI consultant"
+    },
+    "businessDescription": {
+      "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para empresas del Pirineo, Lleida y Andorra.",
+      "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a empreses del Pirineu, Lleida i Andorra.",
+      "en": "Web design, AI automation, social media and ads for businesses in the Pyrenees, Lleida and Andorra."
     },
     "location": {
       "es": "Oliana, Lleida",
       "ca": "Oliana, Lleida",
       "en": "Oliana, Lleida (Spain)"
     },
+    "postalCode": "25790",
     "email": "arnauribalta.contact@gmail.com",
     "phone": {
       "value": "+34 628 06 91 71",
@@ -73,7 +79,12 @@
     ],
     "knowsAbout": [
       "Marketing digital",
+      "Diseño web",
+      "SEO local",
+      "Redes sociales",
+      "Google Ads",
       "Inteligencia artificial aplicada",
+      "Chatbots y automatizaciones",
       "Desarrollo de producto",
       "Presupuestos de obra",
       "Amazon Vendor Central"
@@ -81,6 +92,14 @@
   },
   "nav": {
     "items": [
+      {
+        "id": "servicios",
+        "label": {
+          "es": "Servicios",
+          "ca": "Serveis",
+          "en": "Services"
+        }
+      },
       {
         "id": "trayectoria",
         "label": {
@@ -168,6 +187,25 @@
         "en": [
           "About",
           "me"
+        ]
+      }
+    },
+    {
+      "id": "servicios",
+      "dot": {
+        "es": "Servicios",
+        "ca": "Serveis",
+        "en": "Services"
+      },
+      "title": {
+        "es": [
+          "Servicios"
+        ],
+        "ca": [
+          "Serveis"
+        ],
+        "en": [
+          "Services"
         ]
       }
     },
@@ -272,9 +310,9 @@
   ],
   "hero": {
     "subtitle": {
-      "es": "Emprendedor • Marketing • IA aplicada",
-      "ca": "Emprenedor • Màrqueting • IA aplicada",
-      "en": "Entrepreneur • Marketing • Applied AI"
+      "es": "Webs • IA aplicada • Marketing digital",
+      "ca": "Webs • IA aplicada • Màrqueting digital",
+      "en": "Websites • Applied AI • Digital marketing"
     },
     "status": {
       "visible": true,
@@ -290,7 +328,7 @@
       "en": "Scroll"
     },
     "portrait": {
-      "src": "img/arnau/hero.png",
+      "src": "img/arnau/hero-retrato.jpg",
       "alt": {
         "es": "Retrato de Arnau Ribalta Marot",
         "ca": "Retrat de l'Arnau Ribalta Marot",
@@ -478,6 +516,65 @@
       "en": "View project"
     }
   },
+  "services": {
+    "intro": {
+      "es": "Trabajo desde Oliana para empresas del Alt Urgell, la Cerdanya, Lleida y Andorra. Cada servicio tiene su página, con casos reales.",
+      "ca": "Treballo des d'Oliana per a empreses de l'Alt Urgell, la Cerdanya, Lleida i Andorra. Cada servei té la seva pàgina, amb casos reals.",
+      "en": "I work from Oliana for businesses in Alt Urgell, La Cerdanya, Lleida and Andorra. Each service has its own page, with real cases."
+    },
+    "cta": {
+      "es": "Ver servicio",
+      "ca": "Veure el servei",
+      "en": "View service"
+    },
+    "zonesTitle": {
+      "es": "Zonas donde trabajo",
+      "ca": "Zones on treballo",
+      "en": "Areas I work in"
+    },
+    "labels": {
+      "service": {
+        "es": "Servicio",
+        "ca": "Servei",
+        "en": "Service"
+      },
+      "zone": {
+        "es": "Zona",
+        "ca": "Zona",
+        "en": "Area"
+      }
+    },
+    "includesTitle": {
+      "es": "Qué incluye",
+      "ca": "Què inclou",
+      "en": "What's included"
+    },
+    "servicesTitle": {
+      "es": "Servicios",
+      "ca": "Serveis",
+      "en": "Services"
+    },
+    "projectsTitle": {
+      "es": "Proyectos relacionados",
+      "ca": "Projectes relacionats",
+      "en": "Related projects"
+    },
+    "relatedTitle": {
+      "es": "Servicios relacionados",
+      "ca": "Serveis relacionats",
+      "en": "Related services"
+    },
+    "back": {
+      "es": "Servicios",
+      "ca": "Serveis",
+      "en": "Services"
+    },
+    "ctaButton": {
+      "es": "Pide presupuesto",
+      "ca": "Demana pressupost",
+      "en": "Ask for a quote"
+    }
+  },
   "skills": {
     "intro": {
       "es": "Lo que sé hacer, con proyectos que lo demuestran.",
@@ -519,9 +616,9 @@
   },
   "contact": {
     "intro": {
-      "es": "¿Tienes una oferta, un proyecto o una idea? Escríbeme y hablamos.",
-      "ca": "Tens una oferta, un projecte o una idea? Escriu-me i en parlem.",
-      "en": "Got a role, a project or an idea? Write to me and let's talk."
+      "es": "¿Necesitas una web, una automatización o ayuda con tu marketing? ¿Tienes una oferta o una idea? Escríbeme y hablamos.",
+      "ca": "Necessites un web, una automatització o ajuda amb el teu màrqueting? Tens una oferta o una idea? Escriu-me i en parlem.",
+      "en": "Need a website, an automation or help with your marketing? Got a role or an idea? Write to me and let's talk."
     },
     "endpoint": "https://formspree.io/f/xgopzaeo",
     "subject": {
@@ -557,6 +654,11 @@
       }
     },
     "reasons": [
+      {
+        "es": "Quiero un presupuesto",
+        "ca": "Vull un pressupost",
+        "en": "I'd like a quote"
+      },
       {
         "es": "Oferta de empleo o prácticas",
         "ca": "Oferta de feina o pràctiques",

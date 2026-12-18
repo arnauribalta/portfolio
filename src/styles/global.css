@@ -380,7 +380,7 @@ ol[role="list"] {
 }
 
 :root {
-  --footer-h: 190px;
+  --footer-h: 250px;
 }
 
 @media (min-width: 1024px) {
@@ -397,6 +397,7 @@ ol[role="list"] {
 
 #inicio       { background: radial-gradient(circle at 0% 0%, var(--bg-1) 0%, var(--bg-0) 54%); }
 #sobre-mi     { background: linear-gradient(1deg,   var(--bg-1) 0%, var(--bg-0) 65%); }
+#servicios    { background: linear-gradient(183deg, var(--bg-1) 0%, var(--bg-0) 100%); }
 #trayectoria  { background: linear-gradient(178deg, var(--bg-1) 0%, var(--bg-0) 100%); }
 #proyectos    { background: linear-gradient(1deg,   var(--bg-1) 0%, var(--bg-0) 100%); }
 #competencias { background: linear-gradient(178deg, var(--bg-1) 0%, var(--bg-0) 100%); }

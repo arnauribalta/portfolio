@@ -4,6 +4,7 @@
   "installCommand": "npm install",
   "buildCommand": "npm run build",
   "outputDirectory": "dist",
+  "trailingSlash": true,
   "redirects": [
     {
       "source": "/DOCUMENT CAS PRÀCTIC 1. AMETLLER Roger Mas, Ada Moreno, Arnau Ribalta, Natalia Romero, Bruna Solà, Sergi Vicens \\(2\\).pdf",

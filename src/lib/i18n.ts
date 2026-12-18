@@ -1,4 +1,5 @@
 // Idiomas, rutas equivalentes entre idiomas y helpers de traducción.
+import servicesJson from "../data/services.json";
 
 export const LANGS = ["es", "ca", "en"] as const;
 export type Lang = (typeof LANGS)[number];
@@ -15,9 +16,29 @@ const PREFIX: Record<Lang, string> = { es: "", ca: "/ca", en: "/en" };
 const SEGMENT = {
   project: { es: "proyectos", ca: "projectes", en: "projects" },
   privacy: { es: "privacidad", ca: "privacitat", en: "privacy" },
+  service: { es: "servicios", ca: "serveis", en: "services" },
+  zone: { es: "zonas", ca: "zones", en: "areas" },
 } as const;
 
-export type Route = { name: "home" } | { name: "project"; slug: string } | { name: "privacy" };
+export type Route =
+  | { name: "home" }
+  | { name: "project"; slug: string }
+  | { name: "privacy" }
+  | { name: "service"; id: string }
+  | { name: "zone"; id: string };
+
+// Las páginas de servicio y de zona tienen un slug por idioma (src/data/services.json)
+type PageSlugs = { id: string; slug: Record<Lang, string> }[];
+const PAGES: Record<"service" | "zone", PageSlugs> = {
+  service: servicesJson.servicios,
+  zone: servicesJson.zonas,
+};
+
+function pageSlug(kind: "service" | "zone", id: string, lang: Lang): string {
+  const page = PAGES[kind].find((p) => p.id === id);
+  if (!page) throw new Error(`src/data/services.json: no existe "${id}"`);
+  return page.slug[lang];
+}
 
 /** Ruta de una página en un idioma. Siempre con barra final (formato de salida de Astro). */
 export function routePath(route: Route, lang: Lang): string {
@@ -29,6 +50,9 @@ export function routePath(route: Route, lang: Lang): string {
       return `${base}/${SEGMENT.project[lang]}/${route.slug}/`;
     case "privacy":
       return `${base}/${SEGMENT.privacy[lang]}/`;
+    case "service":
+    case "zone":
+      return `${base}/${SEGMENT[route.name][lang]}/${pageSlug(route.name, route.id, lang)}/`;
   }
 }
 
@@ -41,6 +65,12 @@ export function parsePath(path: string): { lang: Lang; route: Route } | null {
   if (parts.length === 1 && parts[0] === SEGMENT.privacy[lang]) return { lang, route: { name: "privacy" } };
   if (parts.length === 2 && parts[0] === SEGMENT.project[lang]) {
     return { lang, route: { name: "project", slug: parts[1] } };
+  }
+  for (const kind of ["service", "zone"] as const) {
+    if (parts.length === 2 && parts[0] === SEGMENT[kind][lang]) {
+      const page = PAGES[kind].find((p) => p.slug[lang] === parts[1]);
+      if (page) return { lang, route: { name: kind, id: page.id } };
+    }
   }
   return null;
 }

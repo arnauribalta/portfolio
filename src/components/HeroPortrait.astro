@@ -1,5 +1,7 @@
 ---
-// Retrato en B/N con halo circular y fundido inferior. Sin foto: halo con monograma.
+// Retrato dentro de un círculo. Un PNG recortado (sin fondo) se muestra en B/N sobre el halo,
+// con fundido inferior; una foto con fondo se recorta en círculo y conserva su color.
+// Sin foto: halo con monograma.
 import Img from "./Img.astro";
 import { initials, site } from "../lib/content";
 import { getAsset } from "../lib/images";
@@ -12,12 +14,13 @@ interface Props {
 const { lang } = Astro.props;
 const { portrait } = site.hero;
 const image = getAsset(portrait.src);
+const cutout = image?.format === "png";
 ---
 
 <div class="portrait">
   {
     image ? (
-      <div class="portrait__photo">
+      <div class:list={["portrait__photo", { "portrait__photo--round": !cutout }]}>
         <Img image={image} alt={t(portrait.alt, lang)} sizes="(max-width: 767px) 280px, 460px" priority />
       </div>
     ) : (
@@ -65,6 +68,25 @@ const image = getAsset(portrait.src);
     filter: grayscale(1) contrast(1.05);
     -webkit-mask-image: linear-gradient(to bottom, #000 72%, transparent 98%);
     mask-image: linear-gradient(to bottom, #000 72%, transparent 98%);
+  }
+
+  /* Foto con fondo: ocupa el círculo del halo */
+  .portrait__photo--round {
+    inset: auto;
+    top: 4%;
+    left: 8%;
+    width: 84%;
+    aspect-ratio: 1;
+    overflow: hidden;
+    border-radius: 50%;
+  }
+
+  .portrait__photo--round :global(img) {
+    object-fit: cover;
+    object-position: center;
+    filter: none;
+    -webkit-mask-image: none;
+    mask-image: none;
   }
 
   .portrait__monogram {

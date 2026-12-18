@@ -10,7 +10,7 @@ import BrandPlaceholder from "../BrandPlaceholder.astro";
 import NeuralGraph from "../NeuralGraph.astro";
 import Carousel from "../Carousel.astro";
 import Icon from "../Icon.astro";
-import { getProjects, projectName, site, type Project } from "../../lib/content";
+import { getProjects, getServicesForProject, projectName, site, type Project } from "../../lib/content";
 import { getAsset } from "../../lib/images";
 import { alternatesFor, routePath, sectionHref, t, tMaybe, type Lang } from "../../lib/i18n";
 
@@ -75,6 +75,31 @@ const ogImage = cover
       alt: coverAlt,
     }
   : undefined;
+
+// Servicios que usan este proyecto como caso (enlaces internos) y datos estructurados
+const relatedServices = getServicesForProject(project.slug);
+const abs = (p: string) => new URL(p, site.meta.siteUrl).href;
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      name,
+      description: t(project.resumenCorto, lang),
+      url: abs(routePath(route, lang)),
+      inLanguage: lang,
+      author: { "@id": `${site.meta.siteUrl}/#person` },
+      ...(ogImage ? { image: abs(ogImage.url) } : {}),
+    },
+    {
+      "@type": "BreadcrumbList",
+      itemListElement: [
+        { "@type": "ListItem", position: 1, name: site.person.fullName, item: abs(routePath({ name: "home" }, lang)) },
+        { "@type": "ListItem", position: 2, name, item: abs(routePath(route, lang)) },
+      ],
+    },
+  ],
+};
 ---
 
 <BaseLayout
@@ -85,6 +110,7 @@ const ogImage = cover
   alternates={alternates}
   ogImage={ogImage}
   ogType="article"
+  jsonLd={jsonLd}
 >
   <SiteHeader lang={lang} onHome={false} alternates={alternates} />
   <main id="main" class="project">
@@ -270,6 +296,21 @@ const ogImage = cover
           )}
         </div>
       </div>
+
+      {
+        relatedServices.length > 0 && (
+          <nav class="related" aria-label={t(site.services.relatedTitle, lang)}>
+            <p class="label">{t(site.services.relatedTitle, lang)}</p>
+            <ul role="list">
+              {relatedServices.map((service) => (
+                <li>
+                  <a href={routePath({ name: "service", id: service.id }, lang)}>{t(service.nombre, lang)}</a>
+                </li>
+              ))}
+            </ul>
+          </nav>
+        )
+      }
 
       {
         (prev || next) && (
@@ -555,6 +596,45 @@ const ogImage = cover
     font-size: 12px;
     line-height: 1.5;
     color: var(--text-faint);
+  }
+
+  .related {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 20px;
+    margin-top: 72px;
+    padding-top: 28px;
+    border-top: 1px solid var(--line-soft);
+  }
+
+  .related ul {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .related a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 40px;
+    padding: 4px 18px;
+    border: 1px solid var(--chip-border);
+    border-radius: var(--r-pill);
+    font-size: 14px;
+    color: var(--text-body);
+    text-decoration: none;
+    transition: background-color .2s var(--ease), color .2s var(--ease);
+  }
+
+  .related a:hover,
+  .related a:focus-visible {
+    background: var(--invert-bg);
+    color: var(--invert-text);
+  }
+
+  .related + .pager {
+    margin-top: 48px;
   }
 
   .pager {

@@ -42,7 +42,7 @@ const title = section.title ? t(section.title, lang) : [];
             {photos.map((photo) => (
               <PhotoFrame
                 image={photo.image}
-                alt=""
+                alt={photo.caption}
                 caption={photo.caption}
                 credit={photo.credit}
                 video={photo.video}
