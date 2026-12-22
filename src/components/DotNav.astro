@@ -1,19 +1,21 @@
 ---
-// Puntos de navegación a la derecha (solo home y ≥ 1024 px).
-import { site } from "../lib/content";
+// Puntos de navegación a la derecha (portada y «Sobre mí», ≥ 1024 px).
+import { getSection, site } from "../lib/content";
 import { t, type Lang } from "../lib/i18n";
 
 interface Props {
   lang: Lang;
+  /** Secciones de la página, en orden */
+  ids: string[];
 }
 
-const { lang } = Astro.props;
+const { lang, ids } = Astro.props;
 ---
 
 <nav class="dotnav" aria-label={t(site.nav.sections, lang)} data-dotnav>
   <ul role="list">
     {
-      site.sections.map((section, i) => (
+      ids.map(getSection).map((section, i) => (
         <li>
           <a href={`#${section.id}`} data-dot={section.id} aria-current={i === 0 ? "true" : undefined}>
             <span class="dotnav__label">{t(section.dot, lang)}</span>

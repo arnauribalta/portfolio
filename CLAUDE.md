@@ -18,6 +18,7 @@ Web personal que hace de CV: arnauribaltamarot.com. Astro estático, trilingüe 
 | ES | CA | EN |
 |---|---|---|
 | `/` | `/ca/` | `/en/` |
+| `/sobre-mi/` | `/ca/sobre-mi/` | `/en/about/` |
 | `/proyectos/<slug>/` | `/ca/projectes/<slug>/` | `/en/projects/<slug>/` |
 | `/privacidad/` | `/ca/privacitat/` | `/en/privacy/` |
 | `/servicios/<slug>/` | `/ca/serveis/<slug>/` | `/en/services/<slug>/` |
@@ -25,10 +26,16 @@ Web personal que hace de CV: arnauribaltamarot.com. Astro estático, trilingüe 
 
 Las equivalencias están en `src/lib/i18n.ts`. Los textos legales están en las propias páginas de privacidad.
 
+## Portada y «Sobre mí»
+- La portada es comercial: Hero, Servicios, Proyectos, Sobre mí (resumen), Zonas y Contacto. El H1 es la búsqueda (`hero.title`), no el nombre, que va encima sin ser encabezado.
+- La trayectoria, las competencias, la formación y los casos académicos están en la página «Sobre mí» (`AboutView.astro`). Los enlaces antiguos (`/#trayectoria`…) redirigen allí con un script de `HomeView.astro`.
+- Si cambias el orden o las secciones, actualiza a la vez `nav.items` y `sections` en `site.json`, los `ids` de `DotNav` en cada vista, los fondos por sección de `global.css` y el enlace «Desliza» de `Hero.astro`, que lleva a la segunda sección.
+- Los datos estructurados comunes (`Person` en `/#person`, `ProfessionalService` en `/#negocio` y las migas de pan) están en `src/lib/schema.ts`: enlázalos por su `@id` y no los dupliques.
+
 ## Servicios y zonas (SEO local)
 - Las páginas de servicio y de zona viven en `src/data/services.json` (`servicios` y `zonas`). Cada una tiene un `id` fijo y un `slug` por idioma; `metaTitle`, `descripcion` y `titulo` (H1) llevan el servicio y la zona que se quiere posicionar.
 - `proyectos` enlaza los casos reales: la página del servicio los muestra y cada proyecto enlaza de vuelta a sus servicios.
-- Las zonas llevan `area`, que alimenta `areaServed` en los datos estructurados de la home (`Person` + `ProfessionalService`, en `HomeView.astro`).
+- Las zonas llevan `area`, que alimenta `areaServed` en los datos estructurados de la home (`businessNode`, en `src/lib/schema.ts`).
 - No crees una página por cada combinación servicio × zona ni inventes clientes o casos en una zona: solo lo que ya consta en los proyectos y la trayectoria.
 
 ## Añadir un proyecto

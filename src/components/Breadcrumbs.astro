@@ -1,0 +1,63 @@
+---
+// Migas de pan visibles. Las mismas migas alimentan el BreadcrumbList (src/lib/schema.ts).
+import { site } from "../lib/content";
+import { t, type Lang } from "../lib/i18n";
+import type { Crumb } from "../lib/schema";
+
+interface Props {
+  lang: Lang;
+  /** De la portada a la página actual, que es la última y no lleva enlace */
+  crumbs: Crumb[];
+}
+
+const { lang, crumbs } = Astro.props;
+---
+
+<nav class="crumbs" aria-label={t(site.nav.breadcrumb, lang)}>
+  <ol role="list">
+    {
+      crumbs.map((crumb, i) => (
+        <li>
+          {i < crumbs.length - 1 ? <a href={crumb.path}>{crumb.name}</a> : <span aria-current="page">{crumb.name}</span>}
+        </li>
+      ))
+    }
+  </ol>
+</nav>
+
+<style>
+  .crumbs {
+    margin-bottom: 16px;
+  }
+
+  .crumbs ol {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+  }
+
+  .crumbs li {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    font-size: 14px;
+    color: var(--text-muted);
+  }
+
+  .crumbs li + li::before {
+    content: "/";
+    margin-inline: 10px;
+    color: var(--text-faint);
+  }
+
+  .crumbs a {
+    display: inline-flex;
+    align-items: center;
+    min-height: 44px;
+    text-underline-offset: 4px;
+  }
+
+  .crumbs a:hover {
+    color: var(--text-strong);
+  }
+</style>

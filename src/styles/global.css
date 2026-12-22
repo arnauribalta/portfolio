@@ -3,6 +3,27 @@
    No añadas colores ni fuentes nuevas: usa estos tokens.
    ───────────────────────────────────────────────────────────── */
 
+/* No son fuentes nuevas: son Georgia y Arial con las medidas de Playfair Display y Montserrat.
+   Se ven solo mientras cargan las buenas, para que el texto no salte al cambiar. */
+@font-face {
+  font-family: "Playfair Fallback";
+  font-weight: 700;
+  src: local("Georgia Bold"), local("Georgia-Bold");
+  size-adjust: 88%;
+  ascent-override: 123%;
+  descent-override: 28.5%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Montserrat Fallback";
+  src: local("Arial");
+  size-adjust: 115%;
+  ascent-override: 84.2%;
+  descent-override: 21.8%;
+  line-gap-override: 0%;
+}
+
 :root {
   /* Fondos y superficies */
   --bg-0: #101010;
@@ -42,8 +63,8 @@
   --r-pill: 999px;
 
   /* Tipografía */
-  --font-display: "Playfair Display", Georgia, serif;
-  --font-body: "Montserrat", system-ui, sans-serif;
+  --font-display: "Playfair Display", "Playfair Fallback", Georgia, serif;
+  --font-body: "Montserrat", "Montserrat Fallback", system-ui, sans-serif;
 
   /* Layout */
   --container: 1120px;
@@ -395,14 +416,17 @@ ol[role="list"] {
   }
 }
 
+/* Cada fondo empieza con el tono en que acaba el anterior: las seis primeras son la portada y
+   «Sobre mí» encadena #sobre-mi con las tres últimas */
 #inicio       { background: radial-gradient(circle at 0% 0%, var(--bg-1) 0%, var(--bg-0) 54%); }
+#servicios    { background: linear-gradient(1deg,   var(--bg-1) 0%, var(--bg-0) 100%); }
+#proyectos    { background: linear-gradient(178deg, var(--bg-1) 0%, var(--bg-0) 100%); }
 #sobre-mi     { background: linear-gradient(1deg,   var(--bg-1) 0%, var(--bg-0) 65%); }
-#servicios    { background: linear-gradient(183deg, var(--bg-1) 0%, var(--bg-0) 100%); }
-#trayectoria  { background: linear-gradient(178deg, var(--bg-1) 0%, var(--bg-0) 100%); }
-#proyectos    { background: linear-gradient(1deg,   var(--bg-1) 0%, var(--bg-0) 100%); }
-#competencias { background: linear-gradient(178deg, var(--bg-1) 0%, var(--bg-0) 100%); }
-#formacion    { background: linear-gradient(183deg, var(--bg-1) 0%, var(--bg-0) 100%); }
+#zonas        { background: linear-gradient(183deg, var(--bg-1) 0%, var(--bg-0) 100%); }
 #contacto     { background: linear-gradient(1deg,   var(--bg-1) 0%, var(--bg-0) 100%); }
+#trayectoria  { background: linear-gradient(178deg, var(--bg-1) 0%, var(--bg-0) 100%); }
+#competencias { background: linear-gradient(1deg,   var(--bg-1) 0%, var(--bg-0) 100%); }
+#formacion    { background: linear-gradient(183deg, var(--bg-1) 0%, var(--bg-0) 100%); }
 
 .section-head {
   margin-bottom: 48px;

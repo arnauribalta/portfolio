@@ -1,0 +1,61 @@
+---
+// Página «Sobre mí»: presentación, trayectoria con su galería, competencias, formación y casos académicos.
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import SiteHeader from "../SiteHeader.astro";
+import DotNav from "../DotNav.astro";
+import About from "../About.astro";
+import Experience from "../Experience.astro";
+import Skills from "../Skills.astro";
+import Education from "../Education.astro";
+import ContactCta from "../ContactCta.astro";
+import Footer from "../Footer.astro";
+import { getSection, site } from "../../lib/content";
+import { alternatesFor, routePath, t, type Lang } from "../../lib/i18n";
+import { PERSON_ID, absUrl, breadcrumbNode, homeCrumb, personNode } from "../../lib/schema";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const { page } = site.about;
+const alternates = alternatesFor({ name: "about" });
+const path = routePath({ name: "about" }, lang);
+const crumbs = [homeCrumb(lang), { name: t(getSection("sobre-mi").dot, lang), path }];
+
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "ProfilePage",
+      name: t(page.title, lang),
+      description: t(page.description, lang),
+      url: absUrl(path),
+      inLanguage: lang,
+      mainEntity: { "@id": PERSON_ID },
+    },
+    await personNode(lang),
+    breadcrumbNode(crumbs),
+  ],
+};
+---
+
+<BaseLayout
+  lang={lang}
+  title={t(page.title, lang)}
+  description={t(page.description, lang)}
+  path={path}
+  alternates={alternates}
+  jsonLd={jsonLd}
+>
+  <SiteHeader lang={lang} onHome={false} alternates={alternates} />
+  <DotNav lang={lang} ids={["sobre-mi", "trayectoria", "competencias", "formacion"]} />
+  <main id="main">
+    <About lang={lang} crumbs={crumbs} />
+    <Experience lang={lang} />
+    <Skills lang={lang} />
+    <Education lang={lang} />
+    <ContactCta lang={lang} label={t(site.projectPage.ctaButton, lang)} />
+  </main>
+  <Footer lang={lang} />
+</BaseLayout>

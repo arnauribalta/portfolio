@@ -4,14 +4,14 @@
     "gtm": "GTM-KC9FQSZ9",
     "ga4": "G-5HSWEVTZ7F",
     "title": {
-      "es": "Arnau Ribalta Marot · Webs, IA y marketing en el Pirineo y Lleida",
-      "ca": "Arnau Ribalta Marot · Webs, IA i màrqueting al Pirineu i Lleida",
-      "en": "Arnau Ribalta Marot · Websites, AI and marketing in the Pyrenees"
+      "es": "Diseño web, IA y marketing en el Pirineo · Arnau Ribalta",
+      "ca": "Disseny web, IA i màrqueting al Pirineu · Arnau Ribalta",
+      "en": "Web design, AI and marketing in the Pyrenees · Arnau Ribalta"
     },
     "description": {
-      "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para empresas del Alt Urgell, la Cerdanya, Lleida y Andorra. Desde Oliana, con proyectos reales en producción.",
-      "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a empreses de l'Alt Urgell, la Cerdanya, Lleida i Andorra. Des d'Oliana, amb projectes reals en producció.",
-      "en": "Web design, AI automation, social media and ads for businesses in Alt Urgell, La Cerdanya, Lleida and Andorra. Based in Oliana, with real projects in production."
+      "es": "Webs, automatizaciones con IA, redes y anuncios para empresas del Alt Urgell, la Cerdanya, Lleida y Andorra. Pide presupuesto.",
+      "ca": "Webs, automatitzacions amb IA, xarxes i anuncis per a empreses de l'Alt Urgell, la Cerdanya, Lleida i Andorra. Demana pressupost.",
+      "en": "Websites, AI automation, social media and ads for businesses in Alt Urgell, Cerdanya, Lleida and Andorra. Request a quote."
     },
     "ogImage": {
       "es": "/og/og-es.png",
@@ -101,14 +101,6 @@
         }
       },
       {
-        "id": "trayectoria",
-        "label": {
-          "es": "Trayectoria",
-          "ca": "Trajectòria",
-          "en": "Experience"
-        }
-      },
-      {
         "id": "proyectos",
         "label": {
           "es": "Proyectos",
@@ -117,11 +109,20 @@
         }
       },
       {
-        "id": "formacion",
+        "id": "sobre-mi",
+        "page": "about",
         "label": {
-          "es": "Formación",
-          "ca": "Formació",
-          "en": "Education"
+          "es": "Sobre mí",
+          "ca": "Sobre mi",
+          "en": "About"
+        }
+      },
+      {
+        "id": "zonas",
+        "label": {
+          "es": "Zonas",
+          "ca": "Zones",
+          "en": "Areas"
         }
       }
     ],
@@ -157,6 +158,11 @@
       "es": "Secciones",
       "ca": "Seccions",
       "en": "Sections"
+    },
+    "breadcrumb": {
+      "es": "Migas de pan",
+      "ca": "Fil d'Ariadna",
+      "en": "Breadcrumb"
     }
   },
   "sections": [
@@ -166,6 +172,47 @@
         "es": "Inicio",
         "ca": "Inici",
         "en": "Home"
+      }
+    },
+    {
+      "id": "servicios",
+      "dot": {
+        "es": "Servicios",
+        "ca": "Serveis",
+        "en": "Services"
+      },
+      "title": {
+        "es": [
+          "Servicios"
+        ],
+        "ca": [
+          "Serveis"
+        ],
+        "en": [
+          "Services"
+        ]
+      }
+    },
+    {
+      "id": "proyectos",
+      "dot": {
+        "es": "Proyectos",
+        "ca": "Projectes",
+        "en": "Projects"
+      },
+      "title": {
+        "es": [
+          "Proyectos",
+          "destacados"
+        ],
+        "ca": [
+          "Projectes",
+          "destacats"
+        ],
+        "en": [
+          "Featured",
+          "projects"
+        ]
       }
     },
     {
@@ -191,21 +238,43 @@
       }
     },
     {
-      "id": "servicios",
+      "id": "zonas",
       "dot": {
-        "es": "Servicios",
-        "ca": "Serveis",
-        "en": "Services"
+        "es": "Zonas",
+        "ca": "Zones",
+        "en": "Areas"
       },
       "title": {
         "es": [
-          "Servicios"
+          "Zonas donde",
+          "trabajo"
         ],
         "ca": [
-          "Serveis"
+          "Zones on",
+          "treballo"
         ],
         "en": [
-          "Services"
+          "Areas",
+          "I work in"
+        ]
+      }
+    },
+    {
+      "id": "contacto",
+      "dot": {
+        "es": "Contacto",
+        "ca": "Contacte",
+        "en": "Contact"
+      },
+      "title": {
+        "es": [
+          "Contacto"
+        ],
+        "ca": [
+          "Contacte"
+        ],
+        "en": [
+          "Contact"
         ]
       }
     },
@@ -225,28 +294,6 @@
         ],
         "en": [
           "Experience"
-        ]
-      }
-    },
-    {
-      "id": "proyectos",
-      "dot": {
-        "es": "Proyectos",
-        "ca": "Projectes",
-        "en": "Projects"
-      },
-      "title": {
-        "es": [
-          "Proyectos",
-          "destacados"
-        ],
-        "ca": [
-          "Projectes",
-          "destacats"
-        ],
-        "en": [
-          "Featured",
-          "projects"
         ]
       }
     },
@@ -287,32 +334,27 @@
           "Education"
         ]
       }
-    },
-    {
-      "id": "contacto",
-      "dot": {
-        "es": "Contacto",
-        "ca": "Contacte",
-        "en": "Contact"
-      },
-      "title": {
-        "es": [
-          "Contacto"
-        ],
-        "ca": [
-          "Contacte"
-        ],
-        "en": [
-          "Contact"
-        ]
-      }
     }
   ],
   "hero": {
+    "title": {
+      "es": [
+        "Diseño web, IA y marketing",
+        "para empresas del Pirineo y Lleida"
+      ],
+      "ca": [
+        "Disseny web, IA i màrqueting",
+        "per a empreses del Pirineu i Lleida"
+      ],
+      "en": [
+        "Web design, AI and marketing",
+        "for businesses in the Pyrenees and Lleida"
+      ]
+    },
     "subtitle": {
-      "es": "Webs • IA aplicada • Marketing digital",
-      "ca": "Webs • IA aplicada • Màrqueting digital",
-      "en": "Websites • Applied AI • Digital marketing"
+      "es": "Alt Urgell • Cerdanya • Lleida • Andorra",
+      "ca": "Alt Urgell • Cerdanya • Lleida • Andorra",
+      "en": "Alt Urgell • Cerdanya • Lleida • Andorra"
     },
     "status": {
       "visible": true,
@@ -337,6 +379,42 @@
     }
   },
   "about": {
+    "short": {
+      "es": "Soy de Oliana, en el Alt Urgell. Estudio **Marketing y Comunicación en la UVic-UCC** y construyo herramientas con inteligencia artificial para negocios reales. He cofundado tres y he llevado otro de principio a fin: sé lo que cuesta conseguir un cliente.",
+      "ca": "Soc d'Oliana, a l'Alt Urgell. Estudio **Màrqueting i Comunicació a la UVic-UCC** i construeixo eines amb intel·ligència artificial per a negocis reals. N'he cofundat tres i n'he portat un altre de principi a fi: sé què costa aconseguir un client.",
+      "en": "I'm from Oliana, in Alt Urgell. I study **Marketing and Communication at UVic-UCC** and build AI-powered tools for real businesses. I've co-founded three and run another end to end, so I know what it takes to win a customer."
+    },
+    "cta": {
+      "es": "Más sobre mí y mi trayectoria",
+      "ca": "Més sobre mi i la meva trajectòria",
+      "en": "More about me and my experience"
+    },
+    "page": {
+      "title": {
+        "es": "Sobre mí: Arnau Ribalta Marot, marketing e IA aplicada",
+        "ca": "Sobre mi: Arnau Ribalta Marot, màrqueting i IA aplicada",
+        "en": "About me: Arnau Ribalta Marot, marketing and applied AI"
+      },
+      "description": {
+        "es": "Soy de Oliana, estudio Marketing y Comunicación en la UVic-UCC y construyo herramientas con IA. Mi trayectoria, competencias y formación.",
+        "ca": "Soc d'Oliana, estudio Màrqueting i Comunicació a la UVic-UCC i construeixo eines amb IA. La meva trajectòria, competències i formació.",
+        "en": "I'm from Oliana, I study Marketing and Communication at UVic-UCC and I build AI tools. My experience, skills and education."
+      },
+      "heading": {
+        "es": [
+          "Soy Arnau",
+          "Ribalta Marot"
+        ],
+        "ca": [
+          "Soc l'Arnau",
+          "Ribalta Marot"
+        ],
+        "en": [
+          "I'm Arnau",
+          "Ribalta Marot"
+        ]
+      }
+    },
     "photo": {
       "src": "img/arnau/sobre-mi.jpg",
       "cutout": null,
@@ -564,15 +642,17 @@
       "ca": "Serveis relacionats",
       "en": "Related services"
     },
-    "back": {
-      "es": "Servicios",
-      "ca": "Serveis",
-      "en": "Services"
-    },
     "ctaButton": {
       "es": "Pide presupuesto",
       "ca": "Demana pressupost",
       "en": "Ask for a quote"
+    }
+  },
+  "zones": {
+    "intro": {
+      "es": "Ahora me muevo entre Oliana y Vic. Si tu negocio queda lejos, podemos trabajar a distancia.",
+      "ca": "Ara em moc entre Oliana i Vic. Si el teu negoci queda lluny, podem treballar a distància.",
+      "en": "I currently split my time between Oliana and Vic. If your business is further away, we can work remotely."
     }
   },
   "skills": {

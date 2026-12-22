@@ -10,9 +10,11 @@ import BrandPlaceholder from "../BrandPlaceholder.astro";
 import NeuralGraph from "../NeuralGraph.astro";
 import Carousel from "../Carousel.astro";
 import Icon from "../Icon.astro";
+import ContactCta from "../ContactCta.astro";
 import { getProjects, getServicesForProject, projectName, site, type Project } from "../../lib/content";
 import { getAsset } from "../../lib/images";
 import { alternatesFor, routePath, sectionHref, t, tMaybe, type Lang } from "../../lib/i18n";
+import { PERSON_ID, absUrl, breadcrumbNode, homeCrumb } from "../../lib/schema";
 
 interface Props {
   lang: Lang;
@@ -23,6 +25,7 @@ const { lang, project } = Astro.props;
 const pp = site.projectPage;
 const route = { name: "project", slug: project.slug } as const;
 const alternates = alternatesFor(route);
+const path = routePath(route, lang);
 
 const title = t(project.titulo, lang);
 const name = projectName(title);
@@ -78,7 +81,6 @@ const ogImage = cover
 
 // Servicios que usan este proyecto como caso (enlaces internos) y datos estructurados
 const relatedServices = getServicesForProject(project.slug);
-const abs = (p: string) => new URL(p, site.meta.siteUrl).href;
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -86,18 +88,12 @@ const jsonLd = {
       "@type": "CreativeWork",
       name,
       description: t(project.resumenCorto, lang),
-      url: abs(routePath(route, lang)),
+      url: absUrl(path),
       inLanguage: lang,
-      author: { "@id": `${site.meta.siteUrl}/#person` },
-      ...(ogImage ? { image: abs(ogImage.url) } : {}),
+      author: { "@id": PERSON_ID },
+      ...(ogImage ? { image: absUrl(ogImage.url) } : {}),
     },
-    {
-      "@type": "BreadcrumbList",
-      itemListElement: [
-        { "@type": "ListItem", position: 1, name: site.person.fullName, item: abs(routePath({ name: "home" }, lang)) },
-        { "@type": "ListItem", position: 2, name, item: abs(routePath(route, lang)) },
-      ],
-    },
+    breadcrumbNode([homeCrumb(lang), { name, path }]),
   ],
 };
 ---
@@ -106,7 +102,7 @@ const jsonLd = {
   lang={lang}
   title={`${name} · ${site.person.fullName}`}
   description={t(project.resumenCorto, lang)}
-  path={routePath(route, lang)}
+  path={path}
   alternates={alternates}
   ogImage={ogImage}
   ogType="article"
@@ -114,7 +110,7 @@ const jsonLd = {
 >
   <SiteHeader lang={lang} onHome={false} alternates={alternates} />
   <main id="main" class="project">
-    <div class="container">
+    <div class="container project__body">
       <a class="back" href={sectionHref("proyectos", lang, false)}>
         <Icon name="arrow-left" size={16} />
         {t(pp.back, lang)}
@@ -334,10 +330,7 @@ const jsonLd = {
       }
     </div>
 
-    <section class="pcta" aria-labelledby="pcta-title">
-      <h2 id="pcta-title" class="pcta__title"><TwoTone parts={t(pp.ctaTitle, lang)} /></h2>
-      <a class="btn-cta" href={sectionHref("contacto", lang, false)}>{t(pp.ctaButton, lang)}</a>
-    </section>
+    <ContactCta lang={lang} label={t(pp.ctaButton, lang)} />
   </main>
   <Footer lang={lang} />
 </BaseLayout>
@@ -346,6 +339,10 @@ const jsonLd = {
   .project {
     padding-top: calc(var(--header-h) + 56px);
     background: radial-gradient(circle at 0% 0%, var(--bg-1) 0%, var(--bg-0) 40%) no-repeat;
+  }
+
+  .project__body {
+    margin-bottom: 96px;
   }
 
   .back {
@@ -659,26 +656,6 @@ const jsonLd = {
     font-weight: 700;
     font-size: 22px;
     line-height: 1.25;
-  }
-
-  .pcta {
-    display: grid;
-    justify-items: center;
-    gap: 24px;
-    margin-top: 96px;
-    padding: 96px 16px;
-    border-top: 1px solid var(--line-soft);
-    background: linear-gradient(1deg, var(--bg-1) 0%, var(--bg-0) 100%);
-    text-align: center;
-  }
-
-  .pcta__title {
-    font-size: clamp(2rem, 3.2vw, 2.8125rem);
-  }
-
-  .pcta .btn-cta {
-    min-height: 48px;
-    padding-inline: 36px;
   }
 
   @media (max-width: 1023px) {

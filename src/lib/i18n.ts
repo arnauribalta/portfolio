@@ -15,6 +15,7 @@ export const LANG_META: Record<Lang, { short: string; name: string; ogLocale: st
 const PREFIX: Record<Lang, string> = { es: "", ca: "/ca", en: "/en" };
 const SEGMENT = {
   project: { es: "proyectos", ca: "projectes", en: "projects" },
+  about: { es: "sobre-mi", ca: "sobre-mi", en: "about" },
   privacy: { es: "privacidad", ca: "privacitat", en: "privacy" },
   service: { es: "servicios", ca: "serveis", en: "services" },
   zone: { es: "zonas", ca: "zones", en: "areas" },
@@ -22,6 +23,7 @@ const SEGMENT = {
 
 export type Route =
   | { name: "home" }
+  | { name: "about" }
   | { name: "project"; slug: string }
   | { name: "privacy" }
   | { name: "service"; id: string }
@@ -48,8 +50,9 @@ export function routePath(route: Route, lang: Lang): string {
       return `${base}/`;
     case "project":
       return `${base}/${SEGMENT.project[lang]}/${route.slug}/`;
+    case "about":
     case "privacy":
-      return `${base}/${SEGMENT.privacy[lang]}/`;
+      return `${base}/${SEGMENT[route.name][lang]}/`;
     case "service":
     case "zone":
       return `${base}/${SEGMENT[route.name][lang]}/${pageSlug(route.name, route.id, lang)}/`;
@@ -62,7 +65,9 @@ export function parsePath(path: string): { lang: Lang; route: Route } | null {
   let lang: Lang = DEFAULT_LANG;
   if (parts[0] === "ca" || parts[0] === "en") lang = parts.shift() as Lang;
   if (parts.length === 0) return { lang, route: { name: "home" } };
-  if (parts.length === 1 && parts[0] === SEGMENT.privacy[lang]) return { lang, route: { name: "privacy" } };
+  for (const name of ["about", "privacy"] as const) {
+    if (parts.length === 1 && parts[0] === SEGMENT[name][lang]) return { lang, route: { name } };
+  }
   if (parts.length === 2 && parts[0] === SEGMENT.project[lang]) {
     return { lang, route: { name: "project", slug: parts[1] } };
   }

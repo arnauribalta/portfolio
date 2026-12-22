@@ -1,0 +1,73 @@
+---
+// Sección «Zonas donde trabajo» de la portada: un tile por página de zona.
+import SectionTitle from "./SectionTitle.astro";
+import { getSection, getZones, site } from "../lib/content";
+import { routePath, t, type Lang } from "../lib/i18n";
+
+interface Props {
+  lang: Lang;
+}
+
+const { lang } = Astro.props;
+const section = getSection("zonas");
+---
+
+<section id="zonas" class="section" aria-labelledby="zonas-title">
+  <div class="container">
+    <header class="section-head">
+      {section.title && <SectionTitle id="zonas-title" parts={t(section.title, lang)} />}
+      <p class="intro">{t(site.zones.intro, lang)}</p>
+    </header>
+
+    <ul class="zones" role="list">
+      {
+        getZones().map((zone) => (
+          <li data-reveal>
+            <a class="tile ztile" href={routePath({ name: "zone", id: zone.id }, lang)}>
+              <h3 class="ztile__title">{t(zone.nombre, lang)}</h3>
+              <p class="ztile__desc">{t(zone.resumenCorto, lang)}</p>
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </div>
+</section>
+
+<style>
+  .zones {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .ztile {
+    display: grid;
+    align-content: start;
+    gap: 10px;
+    height: 100%;
+  }
+
+  .ztile__title {
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  .ztile__desc {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--c-body);
+  }
+
+  @media (max-width: 1023px) {
+    .zones {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+  }
+
+  @media (max-width: 599px) {
+    .zones {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

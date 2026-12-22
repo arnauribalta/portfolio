@@ -50,22 +50,29 @@ const SiteSchema = z.strictObject({
     knowsAbout: z.array(z.string()),
   }),
   nav: z.strictObject({
-    items: z.array(z.strictObject({ id: z.string(), label: L })),
+    // page: lleva a una página propia; sin ella, a la sección `id` de la portada
+    items: z.array(z.strictObject({ id: z.string(), page: z.enum(["about"]).optional(), label: L })),
     cta: z.strictObject({ id: z.string(), label: L }),
     menu: L,
     close: L,
     skip: L,
     langSwitch: L,
     sections: L,
+    breadcrumb: L,
   }),
   sections: z.array(z.strictObject({ id: z.string(), dot: L, title: LTitle.optional() })),
   hero: z.strictObject({
+    title: LTitle,
     subtitle: L,
     status: z.strictObject({ visible: z.boolean(), text: L }),
     scrollHint: L,
     portrait: ImageRef,
   }),
+  // short y cta: resumen de la portada; el resto, en la página «Sobre mí» (page: metadatos y H1)
   about: z.strictObject({
+    short: L,
+    cta: L,
+    page: z.strictObject({ title: L, description: L, heading: LTitle }),
     photo: z.strictObject({ src: AssetPath, cutout: AssetPath.nullable().optional(), alt: L }),
     paragraphs: z.array(L),
     figures: z.array(z.strictObject({ value: L, label: L })),
@@ -80,7 +87,7 @@ const SiteSchema = z.strictObject({
     ),
   }),
   projects: z.strictObject({ intro: L, cta: L }),
-  // Sección «Servicios» de la home y textos fijos de las páginas de servicio y de zona
+  // Sección «Servicios» de la portada y textos fijos de las páginas de servicio y de zona
   services: z.strictObject({
     intro: L,
     cta: L,
@@ -90,9 +97,9 @@ const SiteSchema = z.strictObject({
     servicesTitle: L,
     projectsTitle: L,
     relatedTitle: L,
-    back: L,
     ctaButton: L,
   }),
+  zones: z.strictObject({ intro: L }),
   skills: z.strictObject({ intro: L, stackTitle: L, languagesTitle: L }),
   education: z.strictObject({ intro: L, othersTitle: L, academicTitle: L, pdfCta: L }),
   contact: z.strictObject({

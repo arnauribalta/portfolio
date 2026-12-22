@@ -1,68 +1,89 @@
 ---
+// Presentación. En la portada es un resumen que enlaza a la página «Sobre mí»; con `crumbs` es la
+// cabecera de esa página: migas de pan, H1, textos completos y logros.
+import Breadcrumbs from "./Breadcrumbs.astro";
 import SectionTitle from "./SectionTitle.astro";
+import TwoTone from "./TwoTone.astro";
 import PhotoFrame from "./PhotoFrame.astro";
 import Icon from "./Icon.astro";
 import { getSection, initials, site } from "../lib/content";
 import { getAsset } from "../lib/images";
-import { t, type Lang } from "../lib/i18n";
+import { routePath, t, type Lang } from "../lib/i18n";
 import { md } from "../lib/md";
+import type { Crumb } from "../lib/schema";
 
 interface Props {
   lang: Lang;
+  crumbs?: Crumb[];
 }
 
-const { lang } = Astro.props;
+const { lang, crumbs } = Astro.props;
 const { about } = site;
+const paragraphs = crumbs ? about.paragraphs : [about.short];
 const section = getSection("sobre-mi");
 const photo = getAsset(about.photo.src);
 const cutout = getAsset(about.photo.cutout);
 ---
 
 <section id="sobre-mi" class="section" aria-labelledby="sobre-mi-title">
-  <div class="container about">
-    <div class:list={["about__media", { "about__media--popout": photo && cutout }]} data-reveal>
-      <PhotoFrame
-        image={photo}
-        cutout={cutout}
-        alt={t(about.photo.alt, lang)}
-        sizes="(max-width: 767px) calc(100vw - 32px), 420px"
-        aspect="4 / 5"
-        variant="popout"
-        placeholder={initials()}
-      />
-    </div>
-
-    <div class="about__content">
-      {section.title && <SectionTitle id="sobre-mi-title" parts={t(section.title, lang)} />}
-      <div class="about__text">
-        {about.paragraphs.map((p) => <p set:html={md(t(p, lang))} />)}
+  <div class="container">
+    {crumbs && <Breadcrumbs lang={lang} crumbs={crumbs} />}
+    <div class="about">
+      <div class:list={["about__media", { "about__media--popout": photo && cutout }]} data-reveal={crumbs ? undefined : ""}>
+        <PhotoFrame
+          image={photo}
+          cutout={cutout}
+          alt={t(about.photo.alt, lang)}
+          sizes="(max-width: 767px) calc(100vw - 32px), 420px"
+          aspect="4 / 5"
+          variant="popout"
+          placeholder={initials()}
+          priority={!!crumbs}
+        />
       </div>
 
-      {
-        about.figures.length > 0 && (
-          <ul class="figures" role="list">
-            {about.figures.map((f) => (
-              <li class="figure" data-reveal>
-                <span class="figure__value">{t(f.value, lang)}</span>
-                <span class="figure__label">{t(f.label, lang)}</span>
-              </li>
-            ))}
-          </ul>
-        )
-      }
+      <div class="about__content">
+        {
+          crumbs ? (
+            <h1 id="sobre-mi-title" class="about__title">
+              <TwoTone parts={t(about.page.heading, lang)} />
+            </h1>
+          ) : (
+            section.title && <SectionTitle id="sobre-mi-title" parts={t(section.title, lang)} />
+          )
+        }
+        <div class="about__text">
+          {paragraphs.map((p) => <p set:html={md(t(p, lang))} />)}
+        </div>
 
-      {
-        about.badges.length > 0 && (
-          <ul class="badges" role="list">
-            {about.badges.map((b) => (
-              <li class="badge">
-                <Icon name="trophy" size={14} />
-                <span>{t(b, lang)}</span>
-              </li>
-            ))}
-          </ul>
-        )
-      }
+        {
+          about.figures.length > 0 && (
+            <ul class="figures" role="list">
+              {about.figures.map((f) => (
+                <li class="figure" data-reveal>
+                  <span class="figure__value">{t(f.value, lang)}</span>
+                  <span class="figure__label">{t(f.label, lang)}</span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+
+        {
+          crumbs && about.badges.length > 0 && (
+            <ul class="badges" role="list">
+              {about.badges.map((b) => (
+                <li class="badge">
+                  <Icon name="trophy" size={14} />
+                  <span>{t(b, lang)}</span>
+                </li>
+              ))}
+            </ul>
+          )
+        }
+
+        {!crumbs && <a class="btn-cta about__cta" href={routePath({ name: "about" }, lang)}>{t(about.cta, lang)}</a>}
+      </div>
     </div>
   </div>
 </section>
@@ -85,11 +106,24 @@ const cutout = getAsset(about.photo.cutout);
     padding-top: 12%;
   }
 
+  .about__title {
+    font-size: clamp(2.25rem, 4.6vw, 3.75rem);
+    line-height: 1.08;
+  }
+
+  .about__cta {
+    min-height: 48px;
+    margin-top: 40px;
+    text-align: center;
+    white-space: normal;
+  }
+
   .about__text {
     display: grid;
     gap: 16px;
     margin-top: 24px;
-    max-width: 62ch;
+    /* En em y no en ch: así el ancho no cambia al cargar la fuente y el bloque no salta */
+    max-width: 41.4em;
   }
 
   .figures {

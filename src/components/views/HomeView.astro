@@ -1,93 +1,27 @@
 ---
-// Home (5.2): siete secciones a pantalla completa con navegación por puntos.
-import { getImage } from "astro:assets";
+// Portada: secciones a pantalla completa con navegación por puntos. La trayectoria, las competencias
+// y la formación están en la página «Sobre mí» (AboutView).
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SiteHeader from "../SiteHeader.astro";
 import DotNav from "../DotNav.astro";
 import Hero from "../Hero.astro";
-import About from "../About.astro";
 import Services from "../Services.astro";
-import Experience from "../Experience.astro";
 import Projects from "../Projects.astro";
-import Skills from "../Skills.astro";
-import Education from "../Education.astro";
+import About from "../About.astro";
+import Zones from "../Zones.astro";
 import ContactForm from "../ContactForm.astro";
 import Footer from "../Footer.astro";
-import { getServices, getZones, site } from "../../lib/content";
-import { getAsset } from "../../lib/images";
-import { LANGS, alternatesFor, routePath, t, type Lang } from "../../lib/i18n";
+import { site } from "../../lib/content";
+import { alternatesFor, routePath, t, type Lang } from "../../lib/i18n";
+import { businessNode, personNode, websiteNode } from "../../lib/schema";
 
 interface Props {
   lang: Lang;
 }
 
 const { lang } = Astro.props;
-const { person } = site;
 const alternates = alternatesFor({ name: "home" });
-
-// Datos estructurados: la persona y su actividad como negocio local (zonas y servicios)
-const portrait = getAsset(site.hero.portrait.src);
-const portraitUrl = portrait
-  ? new URL((await getImage({ src: portrait, width: Math.min(800, portrait.width), format: "webp" })).src, site.meta.siteUrl).href
-  : undefined;
-const [locality = "", region = ""] = t(person.location, "es").split(",").map((s) => s.trim());
-const homeUrl = new URL(routePath({ name: "home" }, lang), site.meta.siteUrl).href;
-const personId = `${site.meta.siteUrl}/#person`;
-const address = {
-  "@type": "PostalAddress",
-  addressLocality: locality,
-  addressRegion: region,
-  postalCode: person.postalCode,
-  addressCountry: "ES",
-};
-const contactPoint = {
-  email: `mailto:${person.email}`,
-  ...(person.phone.visible ? { telephone: person.phone.href.replace(/^tel:/, "") } : {}),
-};
-const jsonLd = {
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "Person",
-      "@id": personId,
-      name: person.fullName,
-      url: homeUrl,
-      jobTitle: t(person.jobTitle, lang),
-      ...contactPoint,
-      address,
-      knowsLanguage: [...LANGS],
-      alumniOf: person.alumniOf.map((name) => ({ "@type": "CollegeOrUniversity", name })),
-      sameAs: person.links.filter((l) => l.visible && /^https?:/.test(l.url)).map((l) => l.url),
-      knowsAbout: person.knowsAbout,
-      ...(portraitUrl ? { image: portraitUrl } : {}),
-    },
-    {
-      "@type": "ProfessionalService",
-      "@id": `${site.meta.siteUrl}/#negocio`,
-      name: person.fullName,
-      url: homeUrl,
-      image: new URL(t(site.meta.ogImage, lang), site.meta.siteUrl).href,
-      description: t(person.businessDescription, lang),
-      founder: { "@id": personId },
-      ...contactPoint,
-      address,
-      areaServed: getZones().flatMap((zone) => (zone.area ? [{ "@type": zone.area.tipo, name: zone.area.nombre }] : [])),
-      availableLanguage: [...LANGS],
-      hasOfferCatalog: {
-        "@type": "OfferCatalog",
-        name: t(site.services.servicesTitle, lang),
-        itemListElement: getServices().map((service) => ({
-          "@type": "Offer",
-          itemOffered: {
-            "@type": "Service",
-            name: t(service.nombre, lang),
-            url: new URL(routePath({ name: "service", id: service.id }, lang), site.meta.siteUrl).href,
-          },
-        })),
-      },
-    },
-  ],
-};
+const jsonLd = { "@context": "https://schema.org", "@graph": [websiteNode(), await personNode(lang), businessNode(lang)] };
 ---
 
 <BaseLayout
@@ -99,16 +33,18 @@ const jsonLd = {
   jsonLd={jsonLd}
   isHome
 >
+  <script is:inline define:vars={{ about: routePath({ name: "about" }, lang) }}>
+    // Estas secciones vivían en la portada: los enlaces antiguos (/#trayectoria) llevan a «Sobre mí»
+    if (/^#(trayectoria|competencias|formacion)$/.test(location.hash)) location.replace(about + location.search + location.hash);
+  </script>
   <SiteHeader lang={lang} onHome alternates={alternates} />
-  <DotNav lang={lang} />
+  <DotNav lang={lang} ids={["inicio", "servicios", "proyectos", "sobre-mi", "zonas", "contacto"]} />
   <main id="main">
     <Hero lang={lang} />
-    <About lang={lang} />
     <Services lang={lang} />
-    <Experience lang={lang} />
     <Projects lang={lang} />
-    <Skills lang={lang} />
-    <Education lang={lang} />
+    <About lang={lang} />
+    <Zones lang={lang} />
     <section id="contacto" class="section section--contact" aria-labelledby="contacto-title">
       <div class="container">
         <ContactForm lang={lang} />

@@ -15,6 +15,10 @@ const { lang, onHome, alternates } = Astro.props;
 const { nav, person } = site;
 const homeHref = onHome ? "#inicio" : routePath({ name: "home" }, lang);
 const ctaHref = sectionHref(nav.cta.id, lang, onHome);
+const items = nav.items.map((item) => {
+  const href = item.page ? routePath({ name: item.page }, lang) : sectionHref(item.id, lang, onHome);
+  return { href, label: t(item.label, lang), current: href === alternates[lang] ? ("page" as const) : undefined };
+});
 ---
 
 <header class="site-header" data-header>
@@ -26,9 +30,9 @@ const ctaHref = sectionHref(nav.cta.id, lang, onHome);
     <nav class="site-nav" aria-label={t(nav.menu, lang)}>
       <ul role="list">
         {
-          nav.items.map((item) => (
+          items.map((item) => (
             <li>
-              <a href={sectionHref(item.id, lang, onHome)}>{t(item.label, lang)}</a>
+              <a href={item.href} aria-current={item.current}>{item.label}</a>
             </li>
           ))
         }
@@ -63,9 +67,9 @@ const ctaHref = sectionHref(nav.cta.id, lang, onHome);
   <nav aria-label={t(nav.menu, lang)}>
     <ul role="list" class="menu__links">
       {
-        nav.items.map((item) => (
+        items.map((item) => (
           <li>
-            <a href={sectionHref(item.id, lang, onHome)}>{t(item.label, lang)}</a>
+            <a href={item.href} aria-current={item.current}>{item.label}</a>
           </li>
         ))
       }
@@ -133,7 +137,8 @@ const ctaHref = sectionHref(nav.cta.id, lang, onHome);
     transition: color .2s var(--ease);
   }
 
-  .site-nav a:hover {
+  .site-nav a:hover,
+  .site-nav a[aria-current] {
     color: var(--text-strong);
   }
 

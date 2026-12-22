@@ -63,11 +63,12 @@ const policyHref = `${routePath({ name: "privacy" }, lang)}#cookies`;
     display: none;
   }
 
+  /* A la derecha para no tapar los botones, que van a la izquierda, y sin cubrir los puntos de navegación */
   @media (min-width: 768px) {
     .cookies {
-      right: auto;
+      right: 64px;
       bottom: 24px;
-      left: 24px;
+      left: auto;
     }
   }
 

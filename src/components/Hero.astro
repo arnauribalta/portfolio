@@ -9,29 +9,35 @@ interface Props {
 }
 
 const { lang } = Astro.props;
-const { hero, person } = site;
+const { hero, person, services } = site;
+// Si no cabe en una línea, se parte después de un punto y nunca antes
+const subtitle = t(hero.subtitle, lang).replaceAll(" •", "\u00a0•");
 ---
 
 <section id="inicio" class="section hero" aria-labelledby="hero-title">
   <div class="container hero__grid">
     <div class="hero__text">
-      <h1 id="hero-title" class="hero__name"><TwoTone parts={person.displayName} /></h1>
-      <p class="hero__subtitle">{t(hero.subtitle, lang)}</p>
-      {
-        hero.status.visible && (
-          <p class="hero__status">
-            <span class="hero__dot" aria-hidden="true" />
-            {t(hero.status.text, lang)}
-          </p>
-        )
-      }
+      <p class="hero__name"><TwoTone parts={person.displayName} /></p>
+      <h1 id="hero-title" class="hero__title"><TwoTone parts={t(hero.title, lang)} /></h1>
+      <p class="hero__subtitle">{subtitle}</p>
+      <div class="hero__actions">
+        <a class="btn-cta hero__cta" href="#contacto">{t(services.ctaButton, lang)}</a>
+        {
+          hero.status.visible && (
+            <p class="hero__status">
+              <span class="hero__dot" aria-hidden="true" />
+              {t(hero.status.text, lang)}
+            </p>
+          )
+        }
+      </div>
     </div>
     <div class="hero__portrait">
       <HeroPortrait lang={lang} />
     </div>
   </div>
 
-  <a class="hero__hint" href="#sobre-mi">
+  <a class="hero__hint" href="#servicios">
     <span>{t(hero.scrollHint, lang)}</span>
     <span class="hero__line" aria-hidden="true"></span>
   </a>
@@ -46,26 +52,47 @@ const { hero, person } = site;
   }
 
   .hero__name {
-    font-size: clamp(3rem, 6.4vw, 6rem);
-    line-height: 1;
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: clamp(1.625rem, 2.6vw, 2.25rem);
+    line-height: 1.1;
     letter-spacing: .01em;
   }
 
-  .hero__subtitle {
+  .hero__title {
     margin-top: 18px;
+    font-size: clamp(2.25rem, 4.7vw, 4.125rem);
+    line-height: 1.06;
+  }
+
+  .hero__subtitle {
+    margin-top: 22px;
     font-style: italic;
     font-size: clamp(.875rem, 1.1vw, 1.0625rem);
     line-height: 1.5;
     letter-spacing: .18em;
     text-transform: uppercase;
+    text-wrap: balance;
     color: var(--text-faint);
+  }
+
+  .hero__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 16px 28px;
+    margin-top: 32px;
+  }
+
+  .hero__cta {
+    min-height: 48px;
+    padding-inline: 36px;
   }
 
   .hero__status {
     display: inline-flex;
     align-items: center;
     gap: 10px;
-    margin-top: 28px;
     font-size: 13px;
     color: var(--text-muted);
   }
@@ -149,6 +176,10 @@ const { hero, person } = site;
 
     .hero__subtitle {
       letter-spacing: .14em;
+    }
+
+    .hero__actions {
+      justify-content: center;
     }
 
     .hero__hint {

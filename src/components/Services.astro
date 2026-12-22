@@ -1,7 +1,7 @@
 ---
-// Sección «Servicios» de la home: un tile por servicio y los enlaces a las páginas de zona.
+// Sección «Servicios» de la portada: un tile por servicio.
 import SectionTitle from "./SectionTitle.astro";
-import { getSection, getServices, getZones, site } from "../lib/content";
+import { getSection, getServices, site } from "../lib/content";
 import { routePath, t, type Lang } from "../lib/i18n";
 
 interface Props {
@@ -11,7 +11,6 @@ interface Props {
 const { lang } = Astro.props;
 const section = getSection("servicios");
 const services = getServices();
-const zones = getZones();
 ---
 
 <section id="servicios" class="section" aria-labelledby="servicios-title">
@@ -37,23 +36,6 @@ const zones = getZones();
         ))
       }
     </ul>
-
-    {
-      zones.length > 0 && (
-        <div class="zones">
-          <h3 class="label">{t(site.services.zonesTitle, lang)}</h3>
-          <ul class="zones__list" role="list">
-            {zones.map((zone) => (
-              <li>
-                <a class="zones__link" href={routePath({ name: "zone", id: zone.id }, lang)}>
-                  {t(zone.nombre, lang)}
-                </a>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )
-    }
   </div>
 </section>
 
@@ -96,39 +78,6 @@ const zones = getZones();
   .stile__cta-text {
     text-decoration: underline;
     text-underline-offset: 4px;
-  }
-
-  .zones {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 12px 20px;
-    margin-top: 32px;
-  }
-
-  .zones__list {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 8px;
-  }
-
-  .zones__link {
-    display: inline-flex;
-    align-items: center;
-    min-height: 36px;
-    padding: 4px 16px;
-    border: 1px solid var(--chip-border);
-    border-radius: var(--r-pill);
-    font-size: 13px;
-    color: var(--text-body);
-    text-decoration: none;
-    transition: background-color .2s var(--ease), color .2s var(--ease);
-  }
-
-  .zones__link:hover,
-  .zones__link:focus-visible {
-    background: var(--invert-bg);
-    color: var(--invert-text);
   }
 
   @media (max-width: 767px) {
