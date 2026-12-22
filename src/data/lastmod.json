@@ -1,0 +1,218 @@
+{
+  "/": {
+    "fecha": "2026-12-22",
+    "huella": "dddfd5f6a89a42db"
+  },
+  "/ca/": {
+    "fecha": "2026-12-22",
+    "huella": "87072ab7d964ba1e"
+  },
+  "/ca/privacitat/": {
+    "fecha": "2026-11-02",
+    "huella": "fc8f7f257bff32a7"
+  },
+  "/ca/projectes/ao2-solutions/": {
+    "fecha": "2026-12-18",
+    "huella": "c2aea8bda43b3597"
+  },
+  "/ca/projectes/gastrovision-ai/": {
+    "fecha": "2026-12-18",
+    "huella": "b3177995fd0e8dea"
+  },
+  "/ca/projectes/padel-noguera/": {
+    "fecha": "2026-12-18",
+    "huella": "07c606f67cd5e20b"
+  },
+  "/ca/projectes/ribalta-obra-ia/": {
+    "fecha": "2026-12-18",
+    "huella": "90eaec689f7f77f1"
+  },
+  "/ca/projectes/segundo-cerebro/": {
+    "fecha": "2026-10-10",
+    "huella": "1e64a9d82eb061ee"
+  },
+  "/ca/serveis/automatitzacio-ia/": {
+    "fecha": "2026-12-18",
+    "huella": "45d41743d596d120"
+  },
+  "/ca/serveis/disseny-web/": {
+    "fecha": "2026-12-18",
+    "huella": "0cca8e3cdc9cba71"
+  },
+  "/ca/serveis/publicitat-online/": {
+    "fecha": "2026-12-18",
+    "huella": "a266b779ad40b333"
+  },
+  "/ca/serveis/xarxes-socials/": {
+    "fecha": "2026-12-18",
+    "huella": "cc00ac8b6ab97f14"
+  },
+  "/ca/sobre-mi/": {
+    "fecha": "2026-12-22",
+    "huella": "afc529d6867e18f0"
+  },
+  "/ca/zones/alt-urgell/": {
+    "fecha": "2026-12-22",
+    "huella": "8aa809566f53106b"
+  },
+  "/ca/zones/andorra/": {
+    "fecha": "2026-12-22",
+    "huella": "70056a29f9ecfecc"
+  },
+  "/ca/zones/catalunya/": {
+    "fecha": "2026-12-22",
+    "huella": "4771a32a2901f562"
+  },
+  "/ca/zones/cerdanya/": {
+    "fecha": "2026-12-22",
+    "huella": "f71970ed29bc521f"
+  },
+  "/ca/zones/lleida/": {
+    "fecha": "2026-12-22",
+    "huella": "3c137a902284e9a7"
+  },
+  "/ca/zones/osona/": {
+    "fecha": "2026-12-22",
+    "huella": "f01f34d16e8c7935"
+  },
+  "/en/": {
+    "fecha": "2026-12-22",
+    "huella": "0508d713a48f026d"
+  },
+  "/en/about/": {
+    "fecha": "2026-12-22",
+    "huella": "ac7a25adfda8d5a8"
+  },
+  "/en/areas/alt-urgell/": {
+    "fecha": "2026-12-22",
+    "huella": "b51450e0bf20511c"
+  },
+  "/en/areas/andorra/": {
+    "fecha": "2026-12-22",
+    "huella": "359d3960a0d24332"
+  },
+  "/en/areas/catalonia/": {
+    "fecha": "2026-12-22",
+    "huella": "68c9e12bada63af3"
+  },
+  "/en/areas/cerdanya/": {
+    "fecha": "2026-12-22",
+    "huella": "5a6aad28f8f27b33"
+  },
+  "/en/areas/lleida/": {
+    "fecha": "2026-12-22",
+    "huella": "af175793ff97a0f0"
+  },
+  "/en/areas/osona/": {
+    "fecha": "2026-12-22",
+    "huella": "89b64ccc28b561be"
+  },
+  "/en/privacy/": {
+    "fecha": "2026-11-02",
+    "huella": "0a2630133f084a26"
+  },
+  "/en/projects/ao2-solutions/": {
+    "fecha": "2026-12-18",
+    "huella": "bd1848695c800c22"
+  },
+  "/en/projects/gastrovision-ai/": {
+    "fecha": "2026-12-18",
+    "huella": "cb8bac8f54d31d56"
+  },
+  "/en/projects/padel-noguera/": {
+    "fecha": "2026-12-18",
+    "huella": "629f3fe2d502367b"
+  },
+  "/en/projects/ribalta-obra-ia/": {
+    "fecha": "2026-12-18",
+    "huella": "bf5d19c77a9f0f3b"
+  },
+  "/en/projects/segundo-cerebro/": {
+    "fecha": "2026-10-10",
+    "huella": "ddcd4f567a9c44a7"
+  },
+  "/en/services/ai-automation/": {
+    "fecha": "2026-12-18",
+    "huella": "f4a903c4af0cf7b0"
+  },
+  "/en/services/online-advertising/": {
+    "fecha": "2026-12-18",
+    "huella": "f46604e4c18d8c5a"
+  },
+  "/en/services/social-media/": {
+    "fecha": "2026-12-18",
+    "huella": "a62915b21b83c64b"
+  },
+  "/en/services/web-design/": {
+    "fecha": "2026-12-18",
+    "huella": "18978d7a706a0a12"
+  },
+  "/privacidad/": {
+    "fecha": "2026-11-02",
+    "huella": "d8ed4fdb1b32d404"
+  },
+  "/proyectos/ao2-solutions/": {
+    "fecha": "2026-12-18",
+    "huella": "655a9c571cc00333"
+  },
+  "/proyectos/gastrovision-ai/": {
+    "fecha": "2026-12-18",
+    "huella": "0a6530af6c3e9293"
+  },
+  "/proyectos/padel-noguera/": {
+    "fecha": "2026-12-18",
+    "huella": "b2214c00b199ead9"
+  },
+  "/proyectos/ribalta-obra-ia/": {
+    "fecha": "2026-12-18",
+    "huella": "d8764606578402f8"
+  },
+  "/proyectos/segundo-cerebro/": {
+    "fecha": "2026-10-10",
+    "huella": "26e89511cf806ec4"
+  },
+  "/servicios/automatizacion-ia/": {
+    "fecha": "2026-12-18",
+    "huella": "b864ded74d836c56"
+  },
+  "/servicios/diseno-web/": {
+    "fecha": "2026-12-18",
+    "huella": "50f0fdcb4c3d8345"
+  },
+  "/servicios/publicidad-online/": {
+    "fecha": "2026-12-18",
+    "huella": "bb849eb04f945afb"
+  },
+  "/servicios/redes-sociales/": {
+    "fecha": "2026-12-18",
+    "huella": "6553180b2df878d2"
+  },
+  "/sobre-mi/": {
+    "fecha": "2026-12-22",
+    "huella": "d3c6b097755dc92d"
+  },
+  "/zonas/alt-urgell/": {
+    "fecha": "2026-12-22",
+    "huella": "007b0df3e3da485c"
+  },
+  "/zonas/andorra/": {
+    "fecha": "2026-12-22",
+    "huella": "a7d354e857f58a2b"
+  },
+  "/zonas/cataluna/": {
+    "fecha": "2026-12-22",
+    "huella": "be6f86860725c7e0"
+  },
+  "/zonas/cerdanya/": {
+    "fecha": "2026-12-22",
+    "huella": "7a3d752a13e17a7a"
+  },
+  "/zonas/lleida/": {
+    "fecha": "2026-12-22",
+    "huella": "1f379a8e8aec6cd2"
+  },
+  "/zonas/osona/": {
+    "fecha": "2026-12-22",
+    "huella": "0e00de12bb04fe17"
+  }
+}

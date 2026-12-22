@@ -38,6 +38,11 @@ Las equivalencias están en `src/lib/i18n.ts`. Los textos legales están en las 
 - Las zonas llevan `area`, que alimenta `areaServed` en los datos estructurados de la home (`businessNode`, en `src/lib/schema.ts`).
 - No crees una página por cada combinación servicio × zona ni inventes clientes o casos en una zona: solo lo que ya consta en los proyectos y la trayectoria.
 
+## Fechas del sitemap
+- El `<lastmod>` de cada página sale de `src/data/lastmod.json`, que guarda la huella de su contenido y el día en que cambió. Lo actualiza `npm run build` en local (`src/lib/lastmod.ts`): súbelo en el mismo commit que el cambio y no lo edites a mano.
+- En Vercel solo se lee: si el contenido de una página no coincide con su huella, sale sin fecha y el build lo avisa.
+- Las fechas se comparan con lo publicado (`origin/main`). Haz `git pull` antes de empezar y, si una rama tarda días en publicarse, un build justo antes de fusionarla.
+
 ## Añadir un proyecto
 1. Añade un objeto a `src/data/projects.json` con la misma forma que los demás (slug en kebab-case, `orden`, textos en es/ca/en).
 2. Pon sus imágenes en `src/assets/img/proyectos/<slug>/` y su logo en `src/assets/logos/`: en color, en la versión que se lee sobre fondo oscuro (SVG o PNG transparente). El logo hace de imagen del proyecto si no hay portada.
