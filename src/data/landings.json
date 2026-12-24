@@ -1,0 +1,2516 @@
+[
+  {
+    "id": "diseno-web-la-seu-urgell",
+    "orden": 1,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "alt-urgell",
+    "areas": [
+      {
+        "tipo": "City",
+        "nombre": "La Seu d'Urgell"
+      },
+      {
+        "tipo": "AdministrativeArea",
+        "nombre": "Alt Urgell"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-cerdanya",
+      "diseno-web-andorra",
+      "diseno-web-solsones"
+    ],
+    "slug": {
+      "es": "diseno-web/la-seu-urgell",
+      "ca": "disseny-web/la-seu-urgell",
+      "en": "web-design/la-seu-urgell"
+    },
+    "nombre": {
+      "es": "Diseño web en La Seu d'Urgell y el Alt Urgell",
+      "ca": "Disseny web a la Seu d'Urgell i l'Alt Urgell",
+      "en": "Web design in La Seu d'Urgell and Alt Urgell"
+    },
+    "lugar": {
+      "es": "La Seu d'Urgell",
+      "ca": "La Seu d'Urgell",
+      "en": "La Seu d'Urgell"
+    },
+    "resumenCorto": {
+      "es": "Webs a medida para comercios, profesionales y empresas de la ciudad y de la comarca.",
+      "ca": "Webs a mida per a comerços, professionals i empreses de la ciutat i de la comarca.",
+      "en": "Custom websites for shops, professionals and companies in the town and the rest of the county."
+    },
+    "metaTitle": {
+      "es": "Diseño web en La Seu d'Urgell y Alt Urgell · Arnau Ribalta",
+      "ca": "Disseny web a la Seu d'Urgell i l'Alt Urgell · Arnau Ribalta",
+      "en": "Web design in La Seu d'Urgell & Alt Urgell · Arnau Ribalta"
+    },
+    "descripcion": {
+      "es": "Diseño web en La Seu d'Urgell para comercios, profesionales y empresas. Soy de la comarca y hago webs a medida para que te encuentren en Google.",
+      "ca": "Disseny web a la Seu d'Urgell per a comerços, professionals i empreses. Soc de la comarca i faig webs a mida perquè et trobin a Google.",
+      "en": "Web design in La Seu d'Urgell for shops, professionals and companies. I'm from the area and build custom websites so people can find you on Google."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en La Seu d'Urgell y el Alt Urgell"
+      ],
+      "ca": [
+        "Disseny web",
+        "a la Seu d'Urgell i l'Alt Urgell"
+      ],
+      "en": [
+        "Web design",
+        "in La Seu d'Urgell and Alt Urgell"
+      ]
+    },
+    "entradilla": {
+      "es": "Soy de Oliana y diseño webs para comercios, profesionales y empresas de La Seu d'Urgell y de los pueblos de alrededor. La web la hago yo entera, del texto al código, y cuando llamas hablas conmigo.",
+      "ca": "Soc d'Oliana i dissenyo webs per a comerços, professionals i empreses de la Seu d'Urgell i dels pobles del voltant. El web el faig jo sencer, del text al codi, i quan truques parles amb mi.",
+      "en": "I'm from Oliana, and I design websites for shops, professionals and companies in La Seu d'Urgell and the villages around it. I do the whole thing myself, from the words to the code, and when you call, you talk to me."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "Una web para lo que tú vendes",
+          "ca": "Un web per al que vens tu",
+          "en": "A website for what you sell"
+        },
+        "texto": {
+          "es": "Una tienda, un despacho de abogados, un taller y una casa rural no necesitan la misma web. La tienda tiene que enseñar lo que hay y decir si está abierta; el despacho, dar confianza y facilitar la primera llamada; el taller, dejar claro qué arregla y hasta dónde se desplaza; la casa rural, conseguir que reserven. Empiezo por ahí, y el diseño viene después.",
+          "ca": "Una botiga, un despatx d'advocats, un taller i una casa rural no necessiten el mateix web. La botiga ha d'ensenyar què hi ha i dir si és oberta; el despatx, donar confiança i fer fàcil la primera trucada; el taller, deixar clar què arregla i fins on es desplaça; la casa rural, aconseguir que hi reservin. Començo per aquí, i el disseny ve després.",
+          "en": "A shop, a law firm, a garage and a holiday cottage don't need the same website. The shop has to show what's in stock and whether it's open; the law firm has to earn trust and make the first call easy; the garage has to say what it fixes and how far it travels; and the cottage has to get people to book. That's where I start. The design comes afterwards."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Qué necesita la web de un negocio de La Seu d'Urgell",
+          "ca": "Què necessita el web d'un negoci de la Seu d'Urgell",
+          "en": "What a business in La Seu d'Urgell needs from its website"
+        },
+        "texto": {
+          "es": "**Que te encuentre quien no te conoce.** Quien acaba de llegar, o vive en Oliana, en Organyà o en otro pueblo de la comarca, no busca tu nombre: busca lo que necesita y añade «La Seu d'Urgell». Por eso conviene que cada servicio importante tenga su página, y que la dirección, el teléfono y el horario sean los mismos que en tu ficha de Google, la que sale en el mapa.\n\n**Que tenga en cuenta Andorra.** La tienes al lado. Si también te compra gente de allí, antes de coger el coche querrá ver qué tienes y hasta qué hora abres. Y según lo que vendas, además del catalán y el castellano te puede convenir el francés o el inglés.\n\n**Que vaya bien en el móvil.** Quien te busca desde la calle quiere saber si tienes abierto, dónde estás y cómo llamarte. Tiene que verlo al momento y sin ampliar la pantalla.",
+          "ca": "**Que et trobi qui no et coneix.** Qui acaba d'arribar, o viu a Oliana, a Organyà o en un altre poble de la comarca, no busca el teu nom: busca el que necessita i hi afegeix «la Seu d'Urgell». Per això convé que cada servei important tingui la seva pàgina, i que l'adreça, el telèfon i l'horari siguin els mateixos que a la teva fitxa de Google, la que surt al mapa.\n\n**Que tingui en compte Andorra.** La tens al costat. Si també et compra gent d'allà, abans d'agafar el cotxe voldrà veure què tens i fins a quina hora obres. I segons què venguis, a més del català i el castellà et pot convenir el francès o l'anglès.\n\n**Que vagi bé al mòbil.** Qui et busca des del carrer vol saber si tens obert, on ets i com trucar-te. Ho ha de veure a l'instant i sense ampliar la pantalla.",
+          "en": "**Being found by people who don't know you.** Someone who has just moved here, or who lives in Oliana, Organyà or another village in the county, doesn't search for your name: they search for what they need and add “La Seu d'Urgell”. So each of your main services should have its own page, and your address, phone number and opening hours should match your Google listing, the one that shows up on the map.\n\n**Keeping Andorra in mind.** It's right next door. If you have customers there too, they'll want to see what you stock and how late you're open before they get in the car. And depending on what you sell, French or English may be worth adding to Catalan and Spanish.\n\n**Working well on a phone.** Someone looking for you from the street wants to know whether you're open, where you are and how to call you. They should see it straight away, without zooming in."
+        }
+      }
+    ],
+    "proceso": [
+      {
+        "titulo": {
+          "es": "Me cuentas el negocio",
+          "ca": "M'expliques el negoci",
+          "en": "You tell me about the business"
+        },
+        "texto": {
+          "es": "Quién te compra, cómo llega hasta ti y qué tendría que hacer la web.",
+          "ca": "Qui et compra, com arriba fins a tu i què hauria de fer el web.",
+          "en": "Who buys from you, how they find you and what the website should do."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Ordeno lo que hay que decir",
+          "ca": "Endreço el que s'ha de dir",
+          "en": "I sort out what needs saying"
+        },
+        "texto": {
+          "es": "Decido qué páginas hacen falta y escribo los textos con lo que tu cliente quiere saber antes de llamarte.",
+          "ca": "Decideixo quines pàgines calen i escric els textos amb el que el teu client vol saber abans de trucar-te.",
+          "en": "I work out which pages you need and write the copy around what your customers want to know before they call."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Diseño y programo",
+          "ca": "Dissenyo i programo",
+          "en": "I design and code it"
+        },
+        "texto": {
+          "es": "Sin plantillas, y cuidando que la web cargue rápido.",
+          "ca": "Sense plantilles, i mirant que el web carregui de pressa.",
+          "en": "No templates, and with an eye on loading speed."
+        }
+      },
+      {
+        "titulo": {
+          "es": "La publico en tu dominio",
+          "ca": "El publico al teu domini",
+          "en": "I launch it on your domain"
+        },
+        "texto": {
+          "es": "Con una analítica que respeta el consentimiento de cookies, para ver qué páginas visita la gente y cuáles no.",
+          "ca": "Amb una analítica que respecta el consentiment de galetes, per veure quines pàgines visita la gent i quines no.",
+          "en": "With analytics that respect cookie consent, so we can see which pages people visit and which they don't."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Diseño a medida que se lee bien en el móvil",
+        "ca": "Disseny a mida que es llegeix bé al mòbil",
+        "en": "Custom design that reads well on a phone"
+      },
+      {
+        "es": "Textos en catalán y en castellano, y en inglés si te hace falta",
+        "ca": "Textos en català i en castellà, i en anglès si et fa falta",
+        "en": "Copy in Catalan and Spanish, plus English if you need it"
+      },
+      {
+        "es": "SEO local: páginas preparadas para las búsquedas de La Seu d'Urgell y el Alt Urgell",
+        "ca": "SEO local: pàgines preparades per a les cerques de la Seu d'Urgell i l'Alt Urgell",
+        "en": "Local SEO: pages built for searches in La Seu d'Urgell and Alt Urgell"
+      },
+      {
+        "es": "Datos estructurados para que Google entienda qué haces, dónde estás y cuándo abres",
+        "ca": "Dades estructurades perquè Google entengui què fas, on ets i quan obres",
+        "en": "Structured data so Google understands what you do, where you are and when you're open"
+      },
+      {
+        "es": "Formulario de contacto, analítica con consentimiento de cookies y publicación en tu dominio",
+        "ca": "Formulari de contacte, analítica amb consentiment de galetes i publicació al teu domini",
+        "en": "Contact form, analytics with cookie consent and launch on your own domain"
+      }
+    ],
+    "caso": {
+      "proyecto": "ribalta-obra-ia",
+      "titulo": {
+        "es": "Un caso de la comarca: Ribalta i Fills",
+        "ca": "Un cas de la comarca: Ribalta i Fills",
+        "en": "A local example: Ribalta i Fills"
+      },
+      "texto": {
+        "es": "**Ribalta i Fills** es una constructora de obra pública y civil del Alt Urgell, y la empresa de mi familia. Le hice la plataforma web con la que hoy prepara presupuestos y planifica obras, brigadas y maquinaria. Es una herramienta interna y no la encontrarás en Google, pero la hice como hago una web: empezando por quien la va a usar.\n\nSi lo que quieres es ver una web pública, ya estás en una. Esta también la he hecho yo, en catalán, castellano e inglés.",
+        "ca": "**Ribalta i Fills** és una constructora d'obra pública i civil de l'Alt Urgell, i l'empresa de la meva família. Els vaig fer la plataforma web amb què avui preparen pressupostos i planifiquen obres, brigades i maquinària. És una eina interna i no la trobaràs a Google, però la vaig fer com faig un web: començant per qui l'ha de fer servir.\n\nSi el que vols és veure un web públic, ja hi ets. Aquest també l'he fet jo, en català, castellà i anglès.",
+        "en": "**Ribalta i Fills** is a public works and civil engineering contractor in Alt Urgell, and my family's company. I built the web platform it now uses to prepare quotes and plan jobs, crews and machinery. It's an internal tool and you won't find it on Google, but I made it the way I make a website: starting with the people who'll use it.\n\nIf you'd rather see a public website, you're already on one. I built this one too, in Catalan, Spanish and English."
+      },
+      "enlace": {
+        "es": "Ver la plataforma de Ribalta i Fills",
+        "ca": "Veure la plataforma de Ribalta i Fills",
+        "en": "See the Ribalta i Fills platform"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "Ya tengo web. ¿Hay que rehacerla entera?",
+          "ca": "Ja tinc web. L'he de refer sencer?",
+          "en": "I already have a website. Does it have to be rebuilt from scratch?"
+        },
+        "respuesta": {
+          "es": "No siempre. Depende de si carga rápido, de cómo se ve en el móvil y de si sale en las búsquedas que te interesan. A veces basta con unos retoques.",
+          "ca": "No sempre. Depèn de si carrega de pressa, de com es veu al mòbil i de si surt a les cerques que t'interessen. De vegades n'hi ha prou amb uns quants retocs.",
+          "en": "Not always. It depends on how fast it loads, how it looks on a phone and whether it shows up for the searches you care about. Sometimes a few fixes are enough."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "No vendo por internet. ¿Necesito una web?",
+          "ca": "No venc per internet. Em fa falta un web?",
+          "en": "I don't sell online. Do I need a website?"
+        },
+        "respuesta": {
+          "es": "Te puede servir igual: para que te encuentren, vean qué haces y te llamen o pasen a verte. Y si te conviene más empezar por otra cosa, como las redes, te lo diré.",
+          "ca": "Et pot servir igualment: perquè et trobin, vegin què fas i et truquin o et vinguin a veure. I si et convé més començar per una altra cosa, com les xarxes, t'ho diré.",
+          "en": "It can still help: people can find you, see what you do, and call or drop in. And if you'd be better off starting with something else, such as social media, I'll tell you."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Me garantizas que saldré el primero en Google?",
+          "ca": "Em garanteixes que sortiré el primer a Google?",
+          "en": "Can you guarantee I'll be first on Google?"
+        },
+        "respuesta": {
+          "es": "No, y desconfía de quien lo haga: el orden lo decide Google. Lo que sí depende de mí es que la web sea rápida, que cada página responda a una búsqueda concreta y que Google entienda qué haces y dónde.",
+          "ca": "No, i malfia't de qui ho faci: l'ordre el decideix Google. El que sí que depèn de mi és que el web sigui ràpid, que cada pàgina respongui a una cerca concreta i que Google entengui què fas i on.",
+          "en": "No, and be wary of anyone who does: Google decides the order. What I can do is make the site fast, have each page answer a specific search and make it clear to Google what you do and where."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Qué necesitas de mí para empezar?",
+          "ca": "Què necessites de mi per començar?",
+          "en": "What do you need from me to get started?"
+        },
+        "respuesta": {
+          "es": "Que me cuentes el negocio como se lo contarías a un cliente. Si tienes fotos, logotipo o textos, perfecto; si no, vemos qué hace falta y qué puede esperar.",
+          "ca": "Que m'expliquis el negoci com l'explicaries a un client. Si tens fotos, logotip o textos, perfecte; si no, mirem què cal i què pot esperar.",
+          "en": "Tell me about the business the way you'd explain it to a customer. If you have photos, a logo or copy, great; if not, we'll see what's needed and what can wait."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Has trabajado con otros negocios de la zona?",
+          "ca": "Has treballat amb altres negocis de la zona?",
+          "en": "Have you worked with other businesses in the area?"
+        },
+        "respuesta": {
+          "es": "Sí. En Oliana cofundé AO2 Solutions, y durante dos años ofrecimos chatbots, automatizaciones y gestión de redes sociales a pequeñas empresas del Pirineo. Organyapark y Cal Palau, por ejemplo, fueron clientes nuestros.",
+          "ca": "Sí. A Oliana vaig cofundar AO2 Solutions, i durant dos anys vam oferir xatbots, automatitzacions i gestió de xarxes socials a petites empreses del Pirineu. Organyapark i Cal Palau, per exemple, van ser clients nostres.",
+          "en": "Yes. I co-founded AO2 Solutions in Oliana, and for two years we offered chatbots, automation and social media management to small businesses in the Pyrenees. Organyapark and Cal Palau, for example, were clients of ours."
+        }
+      }
+    ],
+    "proyectos": [
+      "ribalta-obra-ia"
+    ]
+  },
+  {
+    "id": "diseno-web-cerdanya",
+    "orden": 2,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "cerdanya",
+    "areas": [
+      {
+        "tipo": "AdministrativeArea",
+        "nombre": "Cerdanya"
+      },
+      {
+        "tipo": "City",
+        "nombre": "Puigcerdà"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-la-seu-urgell",
+      "diseno-web-andorra"
+    ],
+    "slug": {
+      "es": "diseno-web/cerdanya",
+      "ca": "disseny-web/cerdanya",
+      "en": "web-design/cerdanya"
+    },
+    "nombre": {
+      "es": "Diseño web en Puigcerdà y la Cerdanya",
+      "ca": "Disseny web a Puigcerdà i la Cerdanya",
+      "en": "Web design in Puigcerdà and La Cerdanya"
+    },
+    "lugar": {
+      "es": "Cerdanya",
+      "ca": "Cerdanya",
+      "en": "La Cerdanya"
+    },
+    "resumenCorto": {
+      "es": "Webs para restaurantes, alojamientos y comercios de Puigcerdà, Bellver y el resto de la comarca.",
+      "ca": "Webs per a restaurants, allotjaments i comerços de Puigcerdà, Bellver i la resta de la comarca.",
+      "en": "Websites for restaurants, accommodation and shops in Puigcerdà, Bellver and the rest of the county."
+    },
+    "metaTitle": {
+      "es": "Diseño web en Puigcerdà y la Cerdanya · Arnau Ribalta",
+      "ca": "Disseny web a Puigcerdà i la Cerdanya · Arnau Ribalta",
+      "en": "Web design in Puigcerdà and La Cerdanya · Arnau Ribalta"
+    },
+    "descripcion": {
+      "es": "Diseño web en Puigcerdà y la Cerdanya para restaurantes, alojamientos y comercios: webs rápidas, claras en el móvil y en los idiomas de tus clientes.",
+      "ca": "Disseny web a Puigcerdà i la Cerdanya per a restaurants, allotjaments i comerços: webs ràpids, clars al mòbil i en els idiomes dels teus clients.",
+      "en": "Web design in Puigcerdà and La Cerdanya for restaurants, accommodation and shops: fast, clear on a phone and in the languages your customers speak."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Puigcerdà y la Cerdanya"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Puigcerdà i la Cerdanya"
+      ],
+      "en": [
+        "Web design",
+        "in Puigcerdà and La Cerdanya"
+      ]
+    },
+    "entradilla": {
+      "es": "Si tienes un restaurante, un alojamiento, un comercio u otro negocio en la Cerdanya, de Puigcerdà a Bellver, te hago la web entera: textos, diseño y programación. Trabajo desde Oliana, en la comarca vecina.",
+      "ca": "Si tens un restaurant, un allotjament, un comerç o un altre negoci a la Cerdanya, de Puigcerdà a Bellver, et faig el web sencer: textos, disseny i programació. Treballo des d'Oliana, a la comarca del costat.",
+      "en": "If you run a restaurant, a hotel, a shop or any other business in La Cerdanya, from Puigcerdà to Bellver, I'll build the whole website: copy, design and code. I work from Oliana, in the neighbouring county."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "El cliente de siempre y el que viene de fuera",
+          "ca": "El client de sempre i el que ve de fora",
+          "en": "Your regulars and the people from out of town"
+        },
+        "texto": {
+          "es": "En la Cerdanya trabajas para dos públicos a la vez. El que vive en la comarca todo el año ya te conoce y solo quiere un dato: si hoy abres, si haces lo que necesita o a qué número llamar. El que sube de Barcelona o viene de Francia no te conoce, te encuentra en el móvil y te compara con unos cuantos más. Una buena web le da el dato enseguida al primero y convence al segundo.",
+          "ca": "A la Cerdanya treballes per a dos públics alhora. Qui hi viu tot l'any ja et coneix i va per feina: vol saber si avui obres, si fas aquell servei o a quin número ha de trucar. Qui puja de Barcelona o ve de França no et coneix, et troba al mòbil i et compara amb uns quants més. Un bon web respon de pressa al primer i convenç el segon.",
+          "en": "In La Cerdanya you're serving two audiences at once. People who live there all year round already know you and just want to check one thing: whether you're open today, whether you do a particular job or which number to call. People who drive up from Barcelona or come over from France don't know you. They find you on their phone and compare you with a handful of others. A good website gives the first group a quick answer and wins over the second."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Qué tiene que resolver una web en la Cerdanya",
+          "ca": "Què ha de resoldre un web a la Cerdanya",
+          "en": "What a website has to get right in La Cerdanya"
+        },
+        "texto": {
+          "es": "**La carta, la habitación o el producto, a la vista.** Un PDF obliga a descargar, ampliar y adivinar. Es mejor una página que se lea bien en el móvil, con fotos y con el botón de llamar o reservar siempre a mano.\n\n**Los cambios de temporada.** Horario de invierno y de verano, días de cierre, menús que duran dos semanas. Antes de diseñar, conviene acordar qué va a cambiar, cuándo y quién lo actualizará, para que en mayo no siga puesto el horario de invierno.\n\n**Las segundas residencias.** Quien tiene casa en la Cerdanya y vive en Barcelona busca entre semana a alguien que le arregle la caldera o le cuide el jardín. Si te dedicas a eso, la web tiene que decir en qué pueblos trabajas y permitir que te pidan presupuesto sin llamar.\n\n**El francés.** Quien busca en francés desde el otro lado de la frontera tiene que llegar a la página en francés, y no a la portada en catalán. Por eso cada idioma tiene sus propias páginas.",
+          "ca": "**La carta, l'habitació o el producte, a la vista.** Un PDF obliga el client a descarregar, ampliar i endevinar. Val més una pàgina que es llegeixi bé al mòbil, amb fotos i amb el botó de trucar o reservar sempre a mà.\n\n**Els canvis de temporada.** Horari d'hivern i d'estiu, dies de tancament, menús que duren dues setmanes. Abans de dissenyar, convé acordar què canviarà, quan i qui ho actualitzarà, perquè al maig no hi surti encara l'horari d'hivern.\n\n**Les segones residències.** Qui té casa a la Cerdanya i viu a Barcelona busca entre setmana algú que li arregli la caldera o li cuidi el jardí. Si t'hi dediques, el web ha de dir en quins pobles treballes i deixar demanar pressupost sense trucar.\n\n**El francès.** Qui busca en francès des de l'altra banda de la frontera ha d'arribar a la pàgina en francès, i no a la portada en català. Per això cada idioma té les seves pàgines.",
+          "en": "**The menu, the room or the product, in plain sight.** A PDF makes people download, zoom in and guess. A page that reads well on a phone works better, with photos and the call or booking button always within reach.\n\n**Seasonal changes.** Winter and summer opening hours, closing days, set menus that last two weeks. Before designing anything, it's worth agreeing what will change, when, and who will update it, so the winter hours aren't still up in May.\n\n**Second homes.** Someone who lives in Barcelona and has a house in La Cerdanya will search during the week for someone to fix the boiler or look after the garden. If that's your trade, your website should say which villages you cover and let people ask for a quote without calling.\n\n**French.** Someone searching in French from across the border should land on the page in French, not on a homepage in Catalan. That's why each language has its own pages."
+        }
+      }
+    ],
+    "proceso": [
+      {
+        "titulo": {
+          "es": "Hablamos de tus clientes",
+          "ca": "Parlem dels teus clients",
+          "en": "We talk about your customers"
+        },
+        "texto": {
+          "es": "A quién quieres llegar: a la gente de la comarca, de Barcelona o de Francia.",
+          "ca": "A qui vols arribar: a la gent de la comarca, de Barcelona o de França.",
+          "en": "Who you want to reach: people from the county, from Barcelona or from France."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Miro qué busca la gente",
+          "ca": "Miro què busca la gent",
+          "en": "I look at what people search for"
+        },
+        "texto": {
+          "es": "Con qué palabras buscan lo que ofreces en Puigcerdà y en la comarca, y en qué idioma. De ahí salen las páginas y los textos.",
+          "ca": "Amb quines paraules busquen el que ofereixes a Puigcerdà i a la comarca, i en quin idioma. D'aquí surten les pàgines i els textos.",
+          "en": "The words they use for what you offer in Puigcerdà and the rest of the county, and in which language. That's where the pages and the copy come from."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Diseño, programo y publico",
+          "ca": "Dissenyo, programo i publico",
+          "en": "I design, code and launch"
+        },
+        "texto": {
+          "es": "A medida, pensada para el móvil y publicada en tu dominio. La analítica, siempre con el consentimiento de cookies, te dirá qué páginas se visitan y en qué idioma.",
+          "ca": "A mida, pensat per al mòbil i publicat al teu domini. L'analítica, sempre amb el consentiment de galetes, et dirà quines pàgines es visiten i en quin idioma.",
+          "en": "Made to measure, designed for phones and published on your own domain. The analytics, always with cookie consent, will tell you which pages get visited and in which language."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Diseño a medida, con la carta o las tarifas en una página que se lee bien en el móvil, no en un PDF",
+        "ca": "Disseny a mida, amb la carta o les tarifes en una pàgina que es llegeix bé al mòbil, no en un PDF",
+        "en": "Custom design, with your menu or rates on a page that reads well on a phone, not in a PDF"
+      },
+      {
+        "es": "Versiones en catalán, castellano e inglés, y la web preparada para añadir el francés",
+        "ca": "Versions en català, castellà i anglès, i el web a punt per afegir-hi el francès",
+        "en": "Catalan, Spanish and English versions, and a site ready for French"
+      },
+      {
+        "es": "SEO local: páginas preparadas para las búsquedas de Puigcerdà, Bellver y el resto de la comarca",
+        "ca": "SEO local: pàgines preparades per a les cerques de Puigcerdà, Bellver i la resta de la comarca",
+        "en": "Local SEO: pages built for searches in Puigcerdà, Bellver and the rest of the county"
+      },
+      {
+        "es": "Botones para llamar, escribir y ver cómo llegar",
+        "ca": "Botons per trucar, escriure i veure com arribar-hi",
+        "en": "Buttons to call, write and get directions"
+      },
+      {
+        "es": "Fotos optimizadas para que la página cargue rápido",
+        "ca": "Fotos optimitzades perquè la pàgina carregui ràpid",
+        "en": "Optimised photos so the page loads quickly"
+      },
+      {
+        "es": "Formulario de contacto y analítica con consentimiento de cookies",
+        "ca": "Formulari de contacte i analítica amb consentiment de galetes",
+        "en": "Contact form and analytics with cookie consent"
+      }
+    ],
+    "caso": {
+      "proyecto": "gastrovision-ai",
+      "titulo": {
+        "es": "Un proyecto propio: cartas digitales para zonas turísticas",
+        "ca": "Un projecte propi: cartes digitals per a zones turístiques",
+        "en": "A project of my own: digital menus for tourist areas"
+      },
+      "texto": {
+        "es": "En una zona turística, una carta en papel o en PDF ni se traduce sola ni enseña los platos. Por eso monté **GastroVision AI**: con una foto de la carta de siempre, la IA prepara otra que se abre con un QR, muestra cada plato y habla hasta diez idiomas. Lo diseñé, lo programé y lo lancé yo, y también hice la web que lo presenta.\n\nAhora tengo la comercialización en pausa, pero en la página del proyecto puedes abrir una carta de ejemplo y ver cómo es el panel desde el que el restaurante la actualiza. Y la hostelería la conozco por dentro: durante dos veranos he llevado el bar de las piscinas de Oliana.",
+        "ca": "En una zona turística, una carta en paper o en PDF ni es tradueix sola ni ensenya els plats. Per això vaig muntar **GastroVision AI**: amb una foto de la carta de sempre, la IA en prepara una altra que s'obre amb un QR, mostra cada plat i parla fins a deu idiomes. El vaig dissenyar, programar i llançar jo, i també vaig fer el web que el presenta.\n\nAra en tinc la comercialització en pausa, però a la pàgina del projecte pots obrir una carta d'exemple i veure com és el panell des d'on el restaurant l'actualitza. I l'hostaleria la conec per dins: he portat el bar de les piscines d'Oliana durant dos estius.",
+        "en": "In a tourist area, a paper menu or a PDF doesn't translate itself or show the dishes. That's why I built **GastroVision AI**: from a photo of the usual menu, the AI prepares a new one that opens with a QR code, shows each dish and speaks up to ten languages. I designed it, coded it and launched it, and I also made the website that presents it.\n\nI've paused sales for now, but on the project page you can open a sample menu and see the dashboard restaurants use to update it. And I know hospitality from the inside: I ran the bar at Oliana's swimming pool for two summers."
+      },
+      "enlace": {
+        "es": "Ver el proyecto GastroVision AI",
+        "ca": "Veure el projecte GastroVision AI",
+        "en": "See the GastroVision AI project"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "¿Puedes hacer la web en francés?",
+          "ca": "Pots fer el web en francès?",
+          "en": "Can you build the website in French?"
+        },
+        "respuesta": {
+          "es": "Sí, puede tener su versión en francés. Yo escribo en catalán, castellano e inglés; el francés lo tiene que escribir o revisar alguien que lo domine, y yo preparo las páginas para que Google pueda mostrarlas a quien busca en ese idioma.",
+          "ca": "Sí, pot tenir la versió en francès. Jo escric en català, castellà i anglès; el francès l'ha d'escriure o revisar algú que el domini, i jo preparo les pàgines perquè Google les pugui mostrar a qui busca en aquest idioma.",
+          "en": "Yes, it can have a French version. I write in Catalan, Spanish and English; the French needs to be written or checked by someone fluent, and I set up the pages so Google can show them to people searching in that language."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Se puede conectar con mi sistema de reservas?",
+          "ca": "Es pot connectar amb el meu sistema de reserves?",
+          "en": "Can it connect to my booking system?"
+        },
+        "respuesta": {
+          "es": "Sí, siempre que te dé un enlace o un botón para la web. Lo pongo donde más se vea y en todos los idiomas. Si aún no tienes sistema de reservas, se puede empezar con el teléfono, WhatsApp y un formulario.",
+          "ca": "Sí, sempre que et doni un enllaç o un botó per al web. El poso on es veu més i en tots els idiomes. Si encara no tens sistema de reserves, es pot començar amb el telèfon, WhatsApp i un formulari.",
+          "en": "Yes, as long as the system gives you a link or a button for your website. I'll put it where it's easiest to see, in every language. If you don't have a booking system yet, you can start with phone, WhatsApp and a form."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Ya estoy en Google Maps y en portales. ¿Para qué quiero una web?",
+          "ca": "Ja surto a Google Maps i en portals. Per a què vull un web?",
+          "en": "I'm already on Google Maps and booking sites. Why would I want a website?"
+        },
+        "respuesta": {
+          "es": "Esas fichas ayudan y conviene tenerlas al día, pero las normas las ponen ellos y te enseñan al lado de la competencia. En tu web decides tú qué se cuenta y en qué orden.",
+          "ca": "Aquestes fitxes ajuden i convé tenir-les al dia, però les normes les posen ells i t'ensenyen al costat de la competència. Al teu web decideixes tu què s'explica i en quin ordre.",
+          "en": "Those listings help and are worth keeping up to date, but the platforms set the rules and show you next to your competitors. On your own website, you decide what to say and in what order."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Cierro en temporada baja. ¿Me compensa tener web?",
+          "ca": "Tanco en temporada baixa. Val la pena tenir web?",
+          "en": "I close in low season. Is a website still worth it?"
+        },
+        "respuesta": {
+          "es": "Sí. Con la persiana bajada, la web sigue diciendo cuándo vuelves a abrir y recogiendo consultas.",
+          "ca": "Sí. Amb la persiana abaixada, el web continua dient quan tornes a obrir i recollint consultes.",
+          "en": "Yes. With the shutters down, the website keeps telling people when you reopen and keeps collecting enquiries."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Tienes oficina en la Cerdanya?",
+          "ca": "Tens oficina a la Cerdanya?",
+          "en": "Do you have an office in La Cerdanya?"
+        },
+        "respuesta": {
+          "es": "No, estoy en la comarca de al lado, en Oliana. La web se puede hacer entera a distancia, y si prefieres que nos veamos, lo hablamos.",
+          "ca": "No, soc a la comarca del costat, a Oliana. El web es pot fer sencer a distància, i si prefereixes que ens vegem, en parlem.",
+          "en": "No, I'm in the next county, in Oliana. We can do the whole website remotely, and if you'd rather meet, let's talk."
+        }
+      }
+    ],
+    "proyectos": [
+      "gastrovision-ai"
+    ]
+  },
+  {
+    "id": "diseno-web-andorra",
+    "orden": 3,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "andorra",
+    "areas": [
+      {
+        "tipo": "Country",
+        "nombre": "Andorra"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-la-seu-urgell",
+      "diseno-web-cerdanya"
+    ],
+    "slug": {
+      "es": "diseno-web/andorra",
+      "ca": "disseny-web/andorra",
+      "en": "web-design/andorra"
+    },
+    "nombre": {
+      "es": "Diseño web en Andorra",
+      "ca": "Disseny web a Andorra",
+      "en": "Web design in Andorra"
+    },
+    "lugar": {
+      "es": "Andorra",
+      "ca": "Andorra",
+      "en": "Andorra"
+    },
+    "resumenCorto": {
+      "es": "Webs para tiendas, alojamientos y empresas de servicios del Principado.",
+      "ca": "Webs per a botigues, allotjaments i empreses de serveis del Principat.",
+      "en": "Websites for shops, places to stay and service companies in Andorra."
+    },
+    "metaTitle": {
+      "es": "Diseño web para empresas de Andorra · Arnau Ribalta",
+      "ca": "Disseny web per a empreses d'Andorra · Arnau Ribalta",
+      "en": "Web design for businesses in Andorra · Arnau Ribalta"
+    },
+    "descripcion": {
+      "es": "Diseño web en Andorra para tiendas, alojamientos y empresas de servicios. Webs que dan confianza a quien compra desde otro país, y en su idioma.",
+      "ca": "Disseny web a Andorra per a botigues, allotjaments i empreses de serveis. Webs que donen confiança a qui compra des d'un altre país, i en el seu idioma.",
+      "en": "Web design in Andorra for shops, places to stay and service companies. Websites that reassure people buying from another country, in their own language."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Andorra"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Andorra"
+      ],
+      "en": [
+        "Web design",
+        "in Andorra"
+      ]
+    },
+    "entradilla": {
+      "es": "Hago páginas web para tiendas, alojamientos y empresas de servicios de Andorra. Las diseño, las programo y escribo los textos en catalán, castellano o inglés. Estoy en Oliana, carretera abajo, pasada La Seu d'Urgell.",
+      "ca": "Faig pàgines web per a botigues, allotjaments i empreses de serveis d'Andorra. Les dissenyo, les programo i escric els textos en català, castellà o anglès. Soc a Oliana, carretera avall, passada la Seu d'Urgell.",
+      "en": "I build websites for shops, places to stay and service companies in Andorra. I design and code them, and write the copy in Catalan, Spanish or English. I'm in Oliana, down the road past La Seu d'Urgell."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "Para mucha gente, tu negocio está en otro país",
+          "ca": "Per a molta gent, el teu negoci és en un altre país",
+          "en": "For many people, your business is in another country"
+        },
+        "texto": {
+          "es": "Quien vive en Lleida o en Toulouse y quiere comprarte algo se hace preguntas que en una tienda de su ciudad ni se plantea: qué se puede pasar por la aduana, qué ocurre si el producto falla, quién le contesta. Si la web lo explica en una página, con palabras normales y sin letra pequeña, te ahorras llamadas y esa persona compra más tranquila.\n\nLo mismo vale para la parte más sencilla: quién eres. Dirección completa, teléfono con prefijo, fotos del local y de quien atiende. De cerca se da por hecho; desde fuera es lo primero que se mira.",
+          "ca": "Qui viu a Lleida o a Tolosa i et vol comprar alguna cosa es fa preguntes que en una botiga de la seva ciutat ni es planteja: què es pot passar per la duana, què ha de fer si el producte falla, qui li respon. Si el web ho explica en una pàgina, amb paraules normals i sense lletra petita, t'estalvies trucades i aquella persona compra més tranquil·la.\n\nEl mateix val per a la part més senzilla: qui ets. Adreça completa, telèfon amb prefix, fotos del local i de qui hi atén. De prop es dona per fet; des de fora és el primer que es mira.",
+          "en": "Someone in Lleida or Toulouse who wants to buy from you has questions they'd never ask in a shop back home: what they can take through customs, what happens if the product breaks, who they can turn to. If your website explains it on one page, in plain words and with no small print, you take fewer calls and they buy with more confidence.\n\nThe same goes for the simplest part: who you are. Full address, a phone number with the country code, photos of the premises and the people who work there. Up close it's taken for granted; from abroad it's the first thing people check."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Idiomas que llegan hasta el final",
+          "ca": "Idiomes que arriben fins al final",
+          "en": "Each language, from start to finish"
+        },
+        "texto": {
+          "es": "El catalán es la lengua oficial, y por ahí hay que empezar. Pero quien te compra puede escribirte también en castellano, en francés o en inglés. El error es traducir la portada y dejar en un solo idioma las condiciones, el formulario y el correo de confirmación. El cliente se encuentra con el cambio justo cuando iba a decidirse. Vale más tener dos idiomas completos que cinco a medias.",
+          "ca": "El català és la llengua oficial, i s'ha de començar per aquí. Però qui et compra et pot escriure també en castellà, en francès o en anglès. L'error és traduir la portada i deixar en un sol idioma les condicions, el formulari i el correu de confirmació. El client topa amb el canvi just quan s'anava a decidir. Val més tenir dos idiomes sencers que cinc a mitges.",
+          "en": "Catalan is the official language, so that's where to start. Beyond that, your customers may write to you in Spanish, French or English. The mistake is to translate the homepage and leave the terms, the form and the confirmation email in a single language. Customers run into the change just as they're about to decide. Two complete languages are worth more than five half-finished ones."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Quien vive en Andorra también te busca",
+          "ca": "Qui viu a Andorra també et busca",
+          "en": "People who live in Andorra are searching too"
+        },
+        "texto": {
+          "es": "No todo es comercio y nieve. Una gestoría, una clínica, una empresa de reformas o un taller trabajan para residentes, y esa búsqueda es de otro tipo: el servicio y la parroquia. Conviene decir en qué parroquias trabajas, cómo se pide cita y qué papeles hay que llevar. Si tu negocio tiene los dos públicos, cada uno necesita su entrada, sin tener que leer lo que va para el otro.",
+          "ca": "No tot és comerç i neu. Una gestoria, una clínica, una empresa de reformes o un taller treballen per a residents, i aquesta cerca és d'una altra mena: el servei i la parròquia. Convé dir en quines parròquies treballes, com es demana hora i quins papers cal portar. Si el teu negoci té tots dos públics, cadascun necessita la seva entrada, sense haver de llegir el que va per a l'altre.",
+          "en": "It isn't all shopping and snow. An accountancy firm, a clinic, a renovation company or a garage works for residents, and they search differently: the service plus the parish. It's worth saying which parishes you cover, how to book an appointment and what paperwork to bring. If your business serves both groups, give each its own way in, so nobody has to read what's meant for the other."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Una página que explica compra, aduana, garantía y devoluciones, con los datos que tú me des",
+        "ca": "Una pàgina que explica compra, duana, garantia i devolucions, amb les dades que em donis",
+        "en": "A page explaining purchases, customs, warranty and returns, with the details you give me"
+      },
+      {
+        "es": "Cada idioma completo, del menú al correo de confirmación (el francés lo escribe o lo revisa alguien que lo domine)",
+        "ca": "Cada idioma sencer, del menú al correu de confirmació (el francès l'escriu o el revisa algú que el domini)",
+        "en": "Every language complete, from the menu to the confirmation email (French is written or checked by someone fluent)"
+      },
+      {
+        "es": "SEO para búsquedas hechas desde Andorra, España y Francia",
+        "ca": "SEO per a cerques fetes des d'Andorra, Espanya i França",
+        "en": "SEO for searches made from Andorra, Spain and France"
+      },
+      {
+        "es": "Formularios que aceptan teléfonos y códigos postales de Andorra",
+        "ca": "Formularis que accepten telèfons i codis postals d'Andorra",
+        "en": "Forms that accept Andorran phone numbers and postcodes"
+      },
+      {
+        "es": "Aviso de cookies y formularios preparados para los textos de tu asesor",
+        "ca": "Avís de galetes i formularis a punt per als textos del teu assessor",
+        "en": "Cookie notice and forms ready for your adviser's legal copy"
+      }
+    ],
+    "caso": {
+      "proyecto": "ao2-solutions",
+      "titulo": {
+        "es": "Andorra, vista desde AO2 Solutions",
+        "ca": "Andorra, vista des d'AO2 Solutions",
+        "en": "Andorra, seen from AO2 Solutions"
+      },
+      "texto": {
+        "es": "En **AO2 Solutions**, la empresa que monté con un socio y que cerramos en enero de 2026, me tocó decidir cómo ofrecer a pymes de Andorra, la Cerdanya y el Alt Urgell un servicio de copias de seguridad y recuperación de correo. Puse por delante las alianzas y la Cámara de Comercio.\n\nCon una web pasa algo parecido. Muchas veces quien entra ya ha oído hablar de ti, y lo que quiere es comprobar que lo que le han contado es verdad.",
+        "ca": "A **AO2 Solutions**, l'empresa que vaig muntar amb un soci i que vam tancar el gener de 2026, em va tocar decidir com oferir a pimes d'Andorra, la Cerdanya i l'Alt Urgell un servei de còpies de seguretat i recuperació de correu. Vaig prioritzar les aliances i la Cambra de Comerç.\n\nAmb un web passa una cosa semblant. Moltes vegades qui hi entra ja ha sentit parlar de tu, i el que vol és comprovar que el que li han explicat és veritat.",
+        "en": "At **AO2 Solutions**, the company I set up with a business partner (we closed it in January 2026), it was my job to decide how to offer a backup and email-recovery service to small businesses in Andorra, La Cerdanya and Alt Urgell. I put partnerships and the Chamber of Commerce first.\n\nA website works in a similar way. Often the person visiting has already heard of you, and wants to check that what they've been told is true."
+      },
+      "enlace": {
+        "es": "Ver qué hicimos en AO2 Solutions",
+        "ca": "Veure què vam fer a AO2 Solutions",
+        "en": "See what we did at AO2 Solutions"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "¿Me conviene un dominio .ad?",
+          "ca": "Em convé un domini .ad?",
+          "en": "Should I get a .ad domain?"
+        },
+        "respuesta": {
+          "es": "Dice de dónde eres, y eso ayuda a dar confianza. Lo que no hace es subirte en Google. Antes de pedirlo, miramos qué condiciones tiene y si el nombre está libre.",
+          "ca": "Diu d'on ets, i això ajuda a donar confiança. El que no fa és millorar-te la posició a Google. Abans de demanar-lo, mirem quines condicions té i si el nom està lliure.",
+          "en": "It tells people where you're from, which helps build trust. What it won't do is move you up on Google. Before you apply for one, we check the conditions and whether the name is free."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Vendo en la tienda, no por internet. ¿Me sirve una web?",
+          "ca": "Venc a la botiga, no per internet. Em serveix un web?",
+          "en": "I sell in my shop, not online. Is a website any use?"
+        },
+        "respuesta": {
+          "es": "Sí. Antes de subir a Andorra, la gente mira a qué tiendas irá, qué marcas tienen, hasta qué hora abren y dónde se aparca. Si lo encuentra en tu web, ya estás en su lista.",
+          "ca": "Sí. Abans de pujar a Andorra, la gent mira a quines botigues anirà, quines marques tenen, fins a quina hora obren i on s'aparca. Si ho troba al teu web, ja ets a la seva llista.",
+          "en": "Yes. Before driving up to Andorra, people look up which shops to visit, which brands they stock, how late they stay open and where to park. If they find it on your site, you're already on their list."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Quién escribe los textos legales?",
+          "ca": "Qui escriu els textos legals?",
+          "en": "Who writes the legal pages?"
+        },
+        "respuesta": {
+          "es": "Tu asesor. Andorra tiene sus propias leyes, así que no vale copiar los de una web española. Yo dejo preparadas las páginas, los formularios y un aviso de cookies que permite rechazarlas a la primera.",
+          "ca": "El teu assessor. Andorra té lleis pròpies, així que no serveix de res copiar els d'un web espanyol. Jo deixo a punt les pàgines, els formularis i un avís de galetes que permet rebutjar-les a la primera.",
+          "en": "Your adviser. Andorra has its own laws, so wording copied from a Spanish website won't do. I get the pages and forms ready, plus a notice that lets people refuse cookies straight away."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Trabajas para empresas andorranas desde España?",
+          "ca": "Treballes per a empreses andorranes des d'Espanya?",
+          "en": "You're in Spain. Do you work for Andorran companies?"
+        },
+        "respuesta": {
+          "es": "Sí. La web se hace a distancia, y si prefieres que hablemos cara a cara, lo miramos: estoy en la comarca vecina.",
+          "ca": "Sí. El web es fa a distància, i si t'estimes més que en parlem cara a cara, ho mirem: soc a la comarca del costat.",
+          "en": "Yes. We do the website remotely, and if you'd rather talk face to face, we can look into it: I'm in the neighbouring county."
+        }
+      }
+    ],
+    "proyectos": [
+      "ao2-solutions",
+      "gastrovision-ai"
+    ]
+  },
+  {
+    "id": "diseno-web-solsones",
+    "orden": 4,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "lleida",
+    "areas": [
+      {
+        "tipo": "AdministrativeArea",
+        "nombre": "Solsonès"
+      },
+      {
+        "tipo": "City",
+        "nombre": "Solsona"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-la-seu-urgell",
+      "diseno-web-noguera",
+      "diseno-web-segarra"
+    ],
+    "slug": {
+      "es": "diseno-web/solsones",
+      "ca": "disseny-web/solsones",
+      "en": "web-design/solsones"
+    },
+    "nombre": {
+      "es": "Diseño web en Solsona y el Solsonès",
+      "ca": "Disseny web a Solsona i el Solsonès",
+      "en": "Web design in Solsona and El Solsonès"
+    },
+    "lugar": {
+      "es": "Solsona y el Solsonès",
+      "ca": "Solsona i el Solsonès",
+      "en": "Solsona and El Solsonès"
+    },
+    "resumenCorto": {
+      "es": "Webs para masías, productores, comercios y oficios de la comarca.",
+      "ca": "Webs per a masies, productors, comerços i oficis de la comarca.",
+      "en": "Websites for farmhouses, producers, shops and tradespeople around the county."
+    },
+    "metaTitle": {
+      "es": "Diseño web en Solsona y el Solsonès, masías incluidas",
+      "ca": "Disseny web a Solsona i el Solsonès, masies incloses",
+      "en": "Web design in Solsona and El Solsonès, farmhouses included"
+    },
+    "descripcion": {
+      "es": "Diseño web en Solsona y el Solsonès para masías, casas de colonias, productores, comercios y oficios: que te encuentren en Google y también en el camino.",
+      "ca": "Disseny web a Solsona i el Solsonès per a masies, cases de colònies, productors, comerços i oficis: que et trobin a Google i també pel camí.",
+      "en": "Web design in Solsona and El Solsonès for farmhouses, group lodges, producers, shops and tradespeople: easy to find on Google, and on the road as well."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Solsona y el Solsonès"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Solsona i el Solsonès"
+      ],
+      "en": [
+        "Web design",
+        "in Solsona and El Solsonès"
+      ]
+    },
+    "entradilla": {
+      "es": "Soy de Oliana, que limita con el Solsonès. Hago webs para masías, casas de colonias, productores, comercios y oficios de la comarca: escribo los textos, diseño y programo.",
+      "ca": "Soc d'Oliana, que toca amb el Solsonès. Faig webs per a masies, cases de colònies, productors, comerços i oficis de la comarca: escric els textos, dissenyo i programo.",
+      "en": "I'm from Oliana, which borders El Solsonès. I build websites for farmhouses, group lodges, producers, shops and tradespeople around the county, and I do every part myself: words, design and code."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "Que te encuentren en Google y en el camino",
+          "ca": "Que et trobin a Google i pel camí",
+          "en": "Easy to find, on Google and on the road"
+        },
+        "texto": {
+          "es": "El Solsonès está lleno de masías, y eso tiene una consecuencia muy práctica: es fácil llegar al desvío y no saber seguir. Si tu negocio está en una masía, la web tiene que decir por dónde se entra, qué tramo es de pista, qué hacer si ha nevado y a qué teléfono llamar. Con el punto exacto en el mapa y unas indicaciones que se puedan guardar antes de salir de casa, porque arriba quizá no haya cobertura.",
+          "ca": "El Solsonès és ple de masies, i això té una conseqüència molt pràctica: és fàcil arribar al trencall i no saber com continuar. Si el teu negoci és en una masia, el web ha de dir per on s'hi entra, quin tros és de pista, què cal fer si ha nevat i a quin telèfon s'ha de trucar. Amb el punt exacte al mapa i unes indicacions que es puguin desar abans de sortir de casa, perquè a dalt potser no hi haurà cobertura.",
+          "en": "El Solsonès is full of masies, the old stone farmhouses, and that has a very practical consequence: it's easy to reach the turn-off and not know where to go next. If your business is in a farmhouse, your website should say where to turn in, which stretch is a dirt track, what to do if it has snowed and which number to call. Add the exact point on the map and directions people can save before leaving home, because there may be no signal up there."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Lo que cambia según el negocio",
+          "ca": "El que canvia segons el negoci",
+          "en": "What changes from one business to the next"
+        },
+        "texto": {
+          "es": "**Una casa de colonias o de turismo rural.** Una escuela pregunta cuántas plazas hay, qué actividades encajan con cada curso y si llega el autocar. Una familia pregunta qué fechas quedan y qué se puede hacer con niños. Cada una necesita su página y un formulario que ya pida los datos necesarios.\n\n**Un productor que va a ferias.** Quien te compra en una feria quizá quiera repetir unos meses después. La web le dice qué tienes en cada época, dónde se compra y cómo se encarga.\n\n**Un negocio de la Vall de Lord.** En invierno te buscan por la nieve de Port del Comte; en verano, por la montaña. La portada tiene que cambiar con la estación y decir qué está abierto ahora.\n\n**Una tienda de Solsona.** Con el horario claro y la opción de encargar algo y recogerlo el día de mercado, das una razón más para entrar.\n\n**Un oficio.** Albañil, electricista, carpintero: no hacen falta diez páginas. Qué haces, en qué pueblos, fotos de trabajos acabados y un teléfono que se marque con un toque.",
+          "ca": "**Una casa de colònies o de turisme rural.** Una escola pregunta quantes places hi ha, quines activitats encaixen amb cada curs i si hi arriba l'autocar. Una família pregunta quines dates queden i què s'hi pot fer amb nens. Cadascuna necessita la seva pàgina i un formulari que ja demani les dades que calen.\n\n**Un productor que va a fires.** Qui et compra en una fira potser voldrà repetir al cap d'uns mesos. El web li diu què tens en cada època, on es compra i com s'encarrega.\n\n**Un negoci de la Vall de Lord.** A l'hivern et busquen per la neu de Port del Comte; a l'estiu, per la muntanya. La portada ha de canviar amb l'estació i dir què hi ha obert ara.\n\n**Una botiga de Solsona.** Amb l'horari clar i l'opció d'encarregar una cosa i recollir-la el dia de mercat, dones un motiu més per entrar.\n\n**Un ofici.** Paleta, electricista, fuster: no calen deu pàgines. Què fas, en quins pobles, fotos de feines acabades i un telèfon que es marqui amb un toc.",
+          "en": "**A group lodge or holiday cottage.** A school asks how many beds there are, which activities suit each year group and whether a coach can get there. A family asks which dates are free and what there is to do with children. Each needs its own page, and a form that asks for the right details up front.\n\n**A producer who goes to fairs.** Someone who buys from you at a fair may want more a few months later. Your website tells them what you have at each time of year, where to buy it and how to order.\n\n**A business in the Vall de Lord.** In winter people look for you because of the snow at Port del Comte; in summer, because of the mountains. The homepage should change with the season and say what's open now.\n\n**A shop in Solsona.** With clear opening hours and the option to order something and pick it up on market day, you give people one more reason to come in.\n\n**A tradesperson.** Builder, electrician, carpenter: you don't need ten pages. What you do, which villages you cover, photos of finished jobs and a phone number people can tap."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Página de «cómo llegar» con coordenadas, mapa e indicaciones escritas",
+        "ca": "Pàgina de «com arribar-hi» amb coordenades, mapa i indicacions escrites",
+        "en": "A “how to get here” page with coordinates, map and written directions"
+      },
+      {
+        "es": "Petición de reserva con fechas, número de personas y tipo de grupo",
+        "ca": "Petició de reserva amb dates, nombre de persones i tipus de grup",
+        "en": "Booking request with dates, number of people and type of group"
+      },
+      {
+        "es": "Portada de invierno y de verano, si tu negocio cambia con la nieve",
+        "ca": "Portada d'hivern i d'estiu, si el teu negoci canvia amb la neu",
+        "en": "Winter and summer homepages, if your business changes with the snow"
+      },
+      {
+        "es": "Textos en catalán y castellano, y en inglés si recibes a gente de fuera",
+        "ca": "Textos en català i castellà, i en anglès si reps gent de fora",
+        "en": "Copy in Catalan and Spanish, and in English if you host visitors from abroad"
+      },
+      {
+        "es": "SEO local para Solsona y el resto de la comarca",
+        "ca": "SEO local per a Solsona i la resta de la comarca",
+        "en": "Local SEO for Solsona and the rest of the county"
+      }
+    ],
+    "caso": {
+      "proyecto": "ao2-solutions",
+      "titulo": {
+        "es": "De pie y mirando el móvil: AO2 Tracker",
+        "ca": "Drets i mirant el mòbil: AO2 Tracker",
+        "en": "Standing up, looking at a phone: AO2 Tracker"
+      },
+      "texto": {
+        "es": "En la Bassella Race 2025, el público podía abrir **AO2 Tracker** y ver por qué control había pasado cada corredor y dónde estaba en ese momento. La app la lanzamos desde AO2 Solutions, la empresa que monté con un socio en Oliana.\n\nQuien va a una carrera, a una feria o a una fiesta mayor mira el móvil de pie, con el sol en la pantalla y a veces con mala señal. Quiere saber qué pasa ahora y dónde. La web de un evento se diseña para ese momento.",
+        "ca": "A la Bassella Race 2025, el públic podia obrir **AO2 Tracker** i veure per quin control havia passat cada corredor i on era en aquell moment. L'app la vam llançar des d'AO2 Solutions, l'empresa que vaig muntar amb un soci a Oliana.\n\nQui va a una cursa, a una fira o a una festa major mira el mòbil a peu dret, amb el sol a la pantalla i de vegades amb mala cobertura. Vol saber què passa ara i on. El web d'un esdeveniment es dissenya per a aquell moment.",
+        "en": "At the Bassella Race 2025, spectators could open **AO2 Tracker** and see which checkpoint each rider had passed and where they were at that moment. We launched the app through AO2 Solutions, the company I set up in Oliana with a business partner.\n\nPeople at a race, a fair or a village festival look at their phones standing up, with the sun on the screen and sometimes a poor signal. They want to know what's happening now, and where. A website for an event is designed for that moment."
+      },
+      "enlace": {
+        "es": "Ver el proyecto AO2 Solutions",
+        "ca": "Veure el projecte AO2 Solutions",
+        "en": "See the AO2 Solutions project"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "El mapa de Google lleva a la gente a otro sitio. ¿Lo arregla la web?",
+          "ca": "El mapa de Google porta la gent a un altre lloc. Ho arregla el web?",
+          "en": "Google Maps sends people to the wrong place. Will a website fix that?"
+        },
+        "respuesta": {
+          "es": "Eso se corrige en la ficha de Google, moviendo el punto a la entrada real. En la web pongo las mismas coordenadas y las indicaciones escritas, para que todo coincida.",
+          "ca": "Això es corregeix a la fitxa de Google, movent el punt fins a l'entrada de veritat. Al web hi poso les mateixes coordenades i les indicacions escrites, perquè tot coincideixi.",
+          "en": "That gets corrected in your Google listing, by moving the pin to the real entrance. On the website I put the same coordinates and written directions, so everything matches."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Organizamos una feria cada año. ¿Hay que hacer una web nueva en cada edición?",
+          "ca": "Organitzem una fira cada any. Cal fer un web nou a cada edició?",
+          "en": "We run a fair every year. Do we need a new website each time?"
+        },
+        "respuesta": {
+          "es": "No. La dirección es siempre la misma: cada año se cambia el programa y el anterior queda archivado. Así no volvéis a empezar de cero en Google.",
+          "ca": "No. L'adreça és sempre la mateixa: cada any es canvia el programa i l'anterior queda arxivat. Així no torneu a començar de zero a Google.",
+          "en": "No. The address stays the same: every year the programme changes and the previous one is archived. That way you don't start from scratch on Google again."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "La comarca es pequeña. ¿Vale la pena tener web?",
+          "ca": "La comarca és petita. Val la pena tenir web?",
+          "en": "It's a small county. Is a website worth it?"
+        },
+        "respuesta": {
+          "es": "Depende de dónde vengan tus clientes. Si son de fuera, es lo primero que ven de ti. Si son todos del pueblo, quizá te baste con la ficha de Google, y te lo diré.",
+          "ca": "Depèn d'on vinguin els teus clients. Si són de fora, és el primer que veuen de tu. Si són tots del poble, potser en tens prou amb la fitxa de Google, i t'ho diré.",
+          "en": "It depends where your customers come from. If they're from elsewhere, it's the first thing they see of you. If they're all from the village, your Google listing may be enough, and I'll tell you so."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Y si quien la mira tiene mala cobertura?",
+          "ca": "I si qui el mira té mala cobertura?",
+          "en": "What if the person looking at it has poor signal?"
+        },
+        "respuesta": {
+          "es": "Se diseña para eso: páginas ligeras, fotos bien comprimidas, y el teléfono y las indicaciones escritos como texto, para que se vean aunque las imágenes tarden.",
+          "ca": "Es dissenya per a això: pàgines lleugeres, fotos ben comprimides, i el telèfon i les indicacions escrits com a text, perquè es vegin encara que les imatges triguin.",
+          "en": "It's designed for that: light pages, well-compressed photos, and the phone number and directions written as text, so they show up even if the images take a while."
+        }
+      }
+    ],
+    "proyectos": [
+      "ao2-solutions"
+    ]
+  },
+  {
+    "id": "diseno-web-noguera",
+    "orden": 5,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "lleida",
+    "areas": [
+      {
+        "tipo": "AdministrativeArea",
+        "nombre": "Noguera"
+      },
+      {
+        "tipo": "City",
+        "nombre": "Balaguer"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-lleida",
+      "diseno-web-segarra",
+      "diseno-web-solsones"
+    ],
+    "slug": {
+      "es": "diseno-web/noguera",
+      "ca": "disseny-web/noguera",
+      "en": "web-design/noguera"
+    },
+    "nombre": {
+      "es": "Diseño web en Balaguer y la Noguera",
+      "ca": "Disseny web a Balaguer i la Noguera",
+      "en": "Web design in Balaguer and La Noguera"
+    },
+    "lugar": {
+      "es": "Balaguer y la Noguera",
+      "ca": "Balaguer i la Noguera",
+      "en": "Balaguer and La Noguera"
+    },
+    "resumenCorto": {
+      "es": "Webs para negocios con horas, plazas o mesas que llenar.",
+      "ca": "Webs per a negocis amb hores, places o taules per omplir.",
+      "en": "Websites for businesses with hours, places or tables to fill."
+    },
+    "metaTitle": {
+      "es": "Diseño web en Balaguer y la Noguera para llenar tu agenda",
+      "ca": "Disseny web a Balaguer i la Noguera per omplir l'agenda",
+      "en": "Web design in Balaguer and La Noguera to fill your diary"
+    },
+    "descripcion": {
+      "es": "Diseño web en Balaguer y la Noguera para negocios que viven de las reservas: clases, actividades, consultas y mesas. Yo también he abierto uno allí.",
+      "ca": "Disseny web a Balaguer i la Noguera per a negocis que viuen de les reserves: classes, activitats, consultes i taules. Jo també n'hi he obert un.",
+      "en": "Web design in Balaguer and La Noguera for businesses that live on bookings: classes, activities, appointments and tables. I've opened one there myself."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Balaguer y la Noguera"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Balaguer i la Noguera"
+      ],
+      "en": [
+        "Web design",
+        "in Balaguer and La Noguera"
+      ]
+    },
+    "entradilla": {
+      "es": "En Balaguer he abierto un negocio: Pádel Noguera, un club que fundé con dos socios en 2024. Sé lo que es tener horas por llenar, y hago webs pensando en eso. Los textos, el diseño y la programación son cosa mía, y trabajo entre Oliana y Vic.",
+      "ca": "A Balaguer hi he obert un negoci: Pádel Noguera, un club que vaig fundar amb dos socis el 2024. Sé què és tenir hores per omplir, i faig webs pensant en això. Els textos, el disseny i la programació són cosa meva, i treballo entre Oliana i Vic.",
+      "en": "I've opened a business in Balaguer: Pádel Noguera, a club I founded with two partners in 2024. I know what it's like to have hours to fill, and I build websites with that in mind. Copy, design and code are all my work, and I'm based between Oliana and Vic."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "La hora que hoy se queda vacía",
+          "ca": "L'hora que avui es queda buida",
+          "en": "The hour that stays empty today"
+        },
+        "texto": {
+          "es": "Una clase, una consulta, una mesa o una pista que hoy no se ocupa no se puede vender mañana. Por eso la web de un negocio con horario tiene un trabajo muy claro: que quien quiera venir sepa si hay sitio y lo pida en ese momento, aunque sean las once de la noche. Si para apuntarse hay que llamar en horario de oficina, muchos lo dejarán para otro día.",
+          "ca": "Una classe, una consulta, una taula o una pista que avui no s'ocupa no es pot vendre demà. Per això el web d'un negoci amb horari té una feina molt clara: que qui vulgui venir sàpiga si hi ha lloc i ho demani en aquell moment, encara que siguin les onze de la nit. Si per apuntar-s'hi cal trucar en horari d'oficina, molts ho deixaran per a un altre dia.",
+          "en": "A class, an appointment, a table or a court that isn't taken today can't be sold tomorrow. So the website of a business that runs on a timetable has a very clear job: showing people whether there's room and letting them ask for a place there and then, even at eleven at night. If they have to call during office hours to sign up, many will leave it for another day."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Tres clientes que llegan por caminos distintos",
+          "ca": "Tres clients que arriben per camins diferents",
+          "en": "Three customers, three ways of reaching you"
+        },
+        "texto": {
+          "es": "**El de Balaguer.** Te conoce de vista y quiere un dato: si queda sitio en el grupo de los martes, hasta qué hora estás o si abres el día de mercado.\n\n**El que viene al Montsec.** Reserva desde lejos y con tiempo: un vuelo en parapente en Àger, una noche de estrellas, un día de escalada en Sant Llorenç de Montgai. Pregunta qué nivel hace falta, qué tiene que llevar y, sobre todo, qué pasa si ese día hace viento. Es mejor que lo lea antes de pagar.\n\n**El que está de paso.** Ponts y Artesa de Segre están en la C-14, de camino a La Seu d'Urgell y Andorra. Quien se detiene lo decide en el coche: mira a qué hora cierra la cocina, si se puede aparcar y si hay mesa.",
+          "ca": "**El de Balaguer.** Et coneix de vista i vol una dada: si queda lloc al grup dels dimarts, fins a quina hora hi ets o si obres el dia de mercat.\n\n**El que ve al Montsec.** Reserva des de lluny i amb temps: un vol en parapent a Àger, una nit d'estrelles, un dia d'escalada a Sant Llorenç de Montgai. Pregunta quin nivell cal, què ha de portar i, sobretot, què passa si aquell dia fa vent. Val més que ho llegeixi abans de pagar.\n\n**El que hi és de pas.** Ponts i Artesa de Segre són a la C-14, de camí a la Seu d'Urgell i Andorra. Qui s'atura ho decideix al cotxe, mirant a quina hora tanca la cuina, si s'hi pot aparcar i si hi ha taula.",
+          "en": "**The one from Balaguer.** They know you by sight and want one piece of information: whether there's room in the Tuesday group, how late you're there or whether you open on market day.\n\n**The one coming to the Montsec.** They book from far away and in good time: a paragliding flight in Àger, a night of stargazing, a day's climbing in Sant Llorenç de Montgai. They ask what level they need, what to bring and, above all, what happens if it's windy that day. Better that they read it before paying.\n\n**The one passing through.** Ponts and Artesa de Segre are on the C-14, on the way to La Seu d'Urgell and Andorra. Whoever stops decides in the car, based on when the kitchen closes, whether they can park and whether there's a table."
+        }
+      }
+    ],
+    "proceso": [
+      {
+        "titulo": {
+          "es": "Miramos tu semana",
+          "ca": "Mirem la teva setmana",
+          "en": "We look at your week"
+        },
+        "texto": {
+          "es": "Qué días se llenan solos, cuáles cuestan y a quién le podrían ir bien.",
+          "ca": "Quins dies s'omplen sols, quins costen i a qui li podrien anar bé.",
+          "en": "Which days fill up by themselves, which are hard work and who they might suit."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Reservo como si fuera un cliente",
+          "ca": "Faig la reserva com si fos un client",
+          "en": "I book as if I were a customer"
+        },
+        "texto": {
+          "es": "Cuento los pasos, las preguntas y las dudas que salen por el camino. Lo que sobra se quita.",
+          "ca": "Compto els passos, les preguntes i els dubtes que surten pel camí. El que sobra es treu.",
+          "en": "I count the steps and the questions, and note anything that isn't clear. Whatever isn't needed goes."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Escribo, diseño y programo",
+          "ca": "Escric, dissenyo i programo",
+          "en": "I write, design and code"
+        },
+        "texto": {
+          "es": "Primero, la página donde se reserva. Después, todo lo que lleva hasta ella.",
+          "ca": "Primer, la pàgina on es reserva. Després, tot el que hi porta.",
+          "en": "First, the page where people book. Then, everything that leads to it."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Publico y ves qué funciona",
+          "ca": "Publico i veus què funciona",
+          "en": "I launch it and you see what works"
+        },
+        "texto": {
+          "es": "Con la analítica, siempre con consentimiento de cookies, verás qué páginas llevan a la gente a reservar.",
+          "ca": "Amb l'analítica, sempre amb consentiment de galetes, veuràs quines pàgines porten la gent a reservar.",
+          "en": "With analytics, always with cookie consent, you'll see which pages lead people to book."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Reserva o inscripción en pocos pasos, con tu herramienta o con un formulario",
+        "ca": "Reserva o inscripció en pocs passos, amb la teva eina o amb un formulari",
+        "en": "Booking or sign-up in a few steps, with your own tool or a form"
+      },
+      {
+        "es": "Una página por actividad: nivel, material, duración y qué pasa si hace mal tiempo",
+        "ca": "Una pàgina per activitat: nivell, material, durada i què passa si fa mal temps",
+        "en": "A page per activity: level, equipment, length and what happens in bad weather"
+      },
+      {
+        "es": "Horarios que se leen de un vistazo",
+        "ca": "Horaris que es llegeixen d'un cop d'ull",
+        "en": "Timetables that make sense at a glance"
+      },
+      {
+        "es": "SEO local para Balaguer, el Montsec o el pueblo donde estés",
+        "ca": "SEO local per a Balaguer, el Montsec o el poble on siguis",
+        "en": "Local SEO for Balaguer, the Montsec or wherever you are"
+      },
+      {
+        "es": "Instagram y la web enlazados, para que de una publicación se pueda llegar a la reserva",
+        "ca": "Instagram i el web enllaçats, perquè des d'una publicació es pugui arribar a la reserva",
+        "en": "Instagram and website linked, so people can get from a post to a booking"
+      }
+    ],
+    "caso": {
+      "proyecto": "padel-noguera",
+      "titulo": {
+        "es": "Cinco pistas por llenar: Pádel Noguera",
+        "ca": "Cinc pistes per omplir: Pádel Noguera",
+        "en": "Five courts to fill: Pádel Noguera"
+      },
+      "texto": {
+        "es": "**Pádel Noguera** es un club indoor con cinco pistas en Balaguer. Con mis socios definí el modelo de negocio, estudié el mercado local y preparé la estrategia de redes sociales para captar jugadores y que volvieran. También negocié con proveedores.\n\nEn un negocio así no basta con que alguien venga una vez. La segunda reserva tiene que ser más fácil que la primera: pocos pasos, pocas preguntas y una respuesta rápida.",
+        "ca": "**Pádel Noguera** és un club indoor amb cinc pistes a Balaguer. Amb els meus socis vaig definir el model de negoci, vaig estudiar el mercat local i vaig preparar l'estratègia de xarxes socials per captar jugadors i fer-los tornar. També vaig negociar amb proveïdors.\n\nEn un negoci així no n'hi ha prou que algú vingui una vegada. La segona reserva ha de ser més fàcil que la primera: pocs passos, poques preguntes i una resposta ràpida.",
+        "en": "**Pádel Noguera** is an indoor club with five padel courts in Balaguer. With my partners I defined the business model, studied the local market and prepared the social media strategy to attract players and keep them coming back. I also negotiated with suppliers.\n\nIn a business like that, it isn't enough for someone to come once. The second booking has to be easier than the first: few steps, few questions and a quick answer."
+      },
+      "enlace": {
+        "es": "Ver el proyecto Pádel Noguera",
+        "ca": "Veure el projecte Pádel Noguera",
+        "en": "See the Pádel Noguera project"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "¿No me basta con Instagram?",
+          "ca": "No en tinc prou amb l'Instagram?",
+          "en": "Isn't Instagram enough?"
+        },
+        "respuesta": {
+          "es": "Para quien ya te sigue, quizá sí. Pero quien se acaba de mudar y busca «clases de inglés en Balaguer» todavía no te sigue: te busca en Google.",
+          "ca": "Per a qui ja et segueix, potser sí. Però qui s'acaba de mudar i busca «classes d'anglès a Balaguer» encara no et segueix: et busca a Google.",
+          "en": "For people who already follow you, maybe. But someone who has just moved to town and types “English classes in Balaguer” doesn't follow you yet: they're looking on Google."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Acabo de abrir. ¿Por dónde empiezo?",
+          "ca": "Acabo d'obrir. Per on començo?",
+          "en": "I've just opened. Where do I start?"
+        },
+        "respuesta": {
+          "es": "Por la ficha de Google y una web pequeña: qué haces, dónde, cuándo y cómo se reserva. El resto puede esperar a que veas qué te preguntan.",
+          "ca": "Per la fitxa de Google i un web petit: què fas, on, quan i com es reserva. La resta pot esperar que vegis què et pregunten.",
+          "en": "With your Google listing and a small website: what you do, where, when and how to book. The rest can wait until you see what people ask."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Hago actividades en el Montsec. ¿Pongo la web en inglés?",
+          "ca": "Faig activitats al Montsec. Poso el web en anglès?",
+          "en": "I run activities in the Montsec. Should the website be in English?"
+        },
+        "respuesta": {
+          "es": "Si ya te escriben en inglés, sí. Empieza por la página de la actividad y la de reservar; las demás pueden venir después.",
+          "ca": "Si ja t'escriuen en anglès, sí. Comença per la pàgina de l'activitat i la de reservar; les altres poden venir després.",
+          "en": "If people already write to you in English, yes. Start with the activity page and the booking page; the others can come later."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Cada día me preguntan lo mismo por WhatsApp. ¿La web ayuda?",
+          "ca": "Cada dia em pregunten el mateix per WhatsApp. El web hi ajuda?",
+          "en": "Every day I get the same questions on WhatsApp. Does a website help?"
+        },
+        "respuesta": {
+          "es": "Sí, si contesta justo eso. Apunta las preguntas durante una semana: las cinco que más salgan van en la página, antes del botón de reservar.",
+          "ca": "Sí, si contesta justament això. Apunta les preguntes durant una setmana: les cinc que surtin més van a la pàgina, abans del botó de reservar.",
+          "en": "Yes, if it answers exactly those. Write the questions down for a week: the five that come up most go on the page, before the booking button."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Llevas también las redes y los anuncios?",
+          "ca": "Portes també les xarxes i els anuncis?",
+          "en": "Do you handle social media and ads as well?"
+        },
+        "respuesta": {
+          "es": "Sí. En un negocio con horas que llenar van juntos: la publicación o el anuncio despierta el interés y la web recoge la reserva.",
+          "ca": "Sí. En un negoci amb hores per omplir van junts: la publicació o l'anunci desperta l'interès i el web recull la reserva.",
+          "en": "Yes. In a business with hours to fill they go together: the post or the ad sparks interest and the website takes the booking."
+        }
+      }
+    ],
+    "proyectos": [
+      "padel-noguera"
+    ]
+  },
+  {
+    "id": "diseno-web-segarra",
+    "orden": 6,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "lleida",
+    "areas": [
+      {
+        "tipo": "AdministrativeArea",
+        "nombre": "Segarra"
+      },
+      {
+        "tipo": "City",
+        "nombre": "Cervera"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-lleida",
+      "diseno-web-noguera",
+      "diseno-web-solsones"
+    ],
+    "slug": {
+      "es": "diseno-web/segarra",
+      "ca": "disseny-web/segarra",
+      "en": "web-design/segarra"
+    },
+    "nombre": {
+      "es": "Diseño web en Cervera y la Segarra",
+      "ca": "Disseny web a Cervera i la Segarra",
+      "en": "Web design in Cervera and La Segarra"
+    },
+    "lugar": {
+      "es": "Cervera y la Segarra",
+      "ca": "Cervera i la Segarra",
+      "en": "Cervera and La Segarra"
+    },
+    "resumenCorto": {
+      "es": "Webs para industrias, talleres y empresas que venden a otras empresas.",
+      "ca": "Webs per a indústries, tallers i empreses que venen a altres empreses.",
+      "en": "Websites for manufacturers, workshops and companies that sell to other companies."
+    },
+    "metaTitle": {
+      "es": "Diseño web para empresas de Cervera y la Segarra",
+      "ca": "Disseny web per a empreses de Cervera i la Segarra",
+      "en": "Web design for companies in Cervera and La Segarra"
+    },
+    "descripcion": {
+      "es": "Diseño web en Cervera y la Segarra para industrias, talleres y empresas que venden a otras empresas: catálogo claro, petición de oferta y página de empleo.",
+      "ca": "Disseny web a Cervera i la Segarra per a indústries, tallers i empreses que venen a altres empreses: catàleg clar, petició de preu i ofertes de feina.",
+      "en": "Web design in Cervera and La Segarra for manufacturers, workshops and B2B companies: a clear catalogue, a useful quote request and a jobs page."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Cervera y la Segarra"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Cervera i la Segarra"
+      ],
+      "en": [
+        "Web design",
+        "in Cervera and La Segarra"
+      ]
+    },
+    "entradilla": {
+      "es": "Hago webs para empresas de Cervera, de Guissona y del resto de la Segarra. Esta página está pensada sobre todo para las que venden a otras empresas. Me encargo de todo, también de los textos, y trabajo a distancia, desde Oliana y Vic.",
+      "ca": "Faig webs per a empreses de Cervera, de Guissona i de la resta de la Segarra. Aquesta pàgina està pensada sobretot per a les que venen a altres empreses. M'encarrego de tot, també dels textos, i treballo a distància, des d'Oliana i Vic.",
+      "en": "I build websites for companies in Cervera, Guissona and the rest of La Segarra. This page is written mainly for those that sell to other companies. I handle the writing, the design and the code, working remotely from Oliana and Vic."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "Quien te busca está trabajando",
+          "ca": "Qui et busca està treballant",
+          "en": "The person looking for you is at work"
+        },
+        "texto": {
+          "es": "El responsable de compras que entra en tu web tiene un pedido que resolver y varias pestañas abiertas. Quiere saber si fabricas lo que necesita, en qué medidas, con qué materiales y con quién puede hablar. Si lo encuentra, te pide precio. Si solo lee «calidad, compromiso y experiencia», llama a otro.",
+          "ca": "El responsable de compres que entra al teu web té una comanda per resoldre i unes quantes pestanyes obertes. Vol saber si fabriques el que necessita, en quines mides, amb quins materials i amb qui pot parlar. Si ho troba, et demana preu. Si només hi llegeix «qualitat, compromís i experiència», truca a un altre.",
+          "en": "The buyer who opens your website has an order to sort out and several tabs open. They want to know whether you make what they need, in what sizes, in which materials and who they can talk to. If they find it, they ask for a price. If all they read is “quality, commitment and experience”, they call someone else."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Cinco cosas que pide la web de una empresa de la Segarra",
+          "ca": "Cinc coses que demana el web d'una empresa de la Segarra",
+          "en": "Five things a company website in La Segarra needs"
+        },
+        "texto": {
+          "es": "**El catálogo, por familias.** En un PDF de ochenta páginas cuesta encontrar una pieza, y más desde el móvil. Una página por familia, con medidas y ficha técnica, se encuentra antes y se puede reenviar.\n\n**Una petición de oferta útil.** Cantidad, medida, material, plano adjunto y fecha. Con eso, quien prepara los precios puede empezar sin tener que llamar para preguntar.\n\n**El inglés, si exportas.** Para empezar bastan las familias que ya vendes fuera y la página de contacto. El resto puede esperar.\n\n**Una página para quien quiera trabajar contigo.** Qué puestos hay, qué turnos, cómo es el trabajo y cómo se envía un currículum desde el móvil. Si parte de tu plantilla viene de otros países, mejor en más de un idioma.\n\n**Cómo se llega con un camión.** Por dónde se entra viniendo de la A-2, dónde se descarga y en qué horario. El transportista lo mira antes de salir y tú te ahorras la llamada.",
+          "ca": "**El catàleg, per famílies.** En un PDF de vuitanta pàgines costa trobar una peça, i més des del mòbil. Una pàgina per família, amb mides i fitxa tècnica, es troba abans i es pot reenviar.\n\n**Una petició d'oferta útil.** Quantitat, mida, material, plànol adjunt i data. Amb això, qui prepara els preus pot començar sense haver de trucar per preguntar.\n\n**L'anglès, si exportes.** Per començar n'hi ha prou amb les famílies que ja vens a fora i la pàgina de contacte. La resta pot esperar.\n\n**Una pàgina per a qui vulgui treballar amb tu.** Quins llocs hi ha, quins torns, com és la feina i com s'envia un currículum des del mòbil. Si una part de la plantilla ve d'altres països, millor en més d'un idioma.\n\n**Com s'hi arriba amb un camió.** Per on s'entra venint de l'A-2, on es descarrega i en quin horari. El transportista ho mira abans de sortir i tu t'estalvies la trucada.",
+          "en": "**The catalogue, by product family.** It's hard to find a part in an eighty-page PDF, and harder on a phone. One page per family, with sizes and a data sheet, is quicker to find and easy to forward.\n\n**A useful quote request.** Quantity, size, material, drawing attached and date. With that, whoever prepares your prices can get started without having to call and ask.\n\n**English, if you export.** To begin with, the product families you already sell abroad and the contact page are enough. The rest can wait.\n\n**A page for people who want to work with you.** Which jobs are open, which shifts, what the work is like and how to send a CV from a phone. If some of your staff come from other countries, have it in more than one language.\n\n**How to get there with a lorry.** The way in from the A-2, where to unload and at what times. Drivers check before they set off, and it saves you a phone call."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Y quien viene a ver castillos",
+          "ca": "I qui ve a veure els castells",
+          "en": "And the people who come for the castles"
+        },
+        "texto": {
+          "es": "La Segarra también se visita, sobre todo por sus castillos. Quien llega por la A-2 no siempre lo trae todo planeado. Si tienes un restaurante o una casa rural, tu web tiene que decirle qué salida coger, hasta qué hora hay cocina y qué puede visitar cerca ese día.",
+          "ca": "La Segarra també es visita, sobretot pels castells. Qui arriba per l'A-2 no sempre ho porta tot planejat. Si tens un restaurant o una casa rural, el teu web li ha de dir quina sortida ha d'agafar, fins a quina hora hi ha cuina i què pot visitar a prop aquell dia.",
+          "en": "La Segarra gets visitors too, mostly for its castles. People arriving on the A-2 motorway don't always have it all planned. If you have a restaurant or a holiday cottage, your website should tell them which exit to take, how late the kitchen is open and what they can visit nearby that day."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Catálogo por familias de producto, con fichas técnicas para descargar",
+        "ca": "Catàleg per famílies de producte, amb fitxes tècniques per descarregar",
+        "en": "Catalogue by product family, with data sheets to download"
+      },
+      {
+        "es": "Formulario de petición de oferta con los datos que tú necesitas",
+        "ca": "Formulari de petició d'oferta amb les dades que tu necessites",
+        "en": "Quote request form with the details you need"
+      },
+      {
+        "es": "Textos en catalán y castellano, y en inglés para lo que exportas",
+        "ca": "Textos en català i castellà, i en anglès per al que exportes",
+        "en": "Copy in Catalan and Spanish, and in English for what you export"
+      },
+      {
+        "es": "Página de empleo",
+        "ca": "Pàgina d'ofertes de feina",
+        "en": "Jobs page"
+      },
+      {
+        "es": "SEO por producto, además de por comarca",
+        "ca": "SEO per producte i també per comarca",
+        "en": "SEO by product as well as by area"
+      }
+    ],
+    "caso": {
+      "proyecto": "ribalta-obra-ia",
+      "titulo": {
+        "es": "Cuando la petición ya ha llegado: Ribalta i Fills",
+        "ca": "Quan la petició ja ha arribat: Ribalta i Fills",
+        "en": "Once the request has come in: Ribalta i Fills"
+      },
+      "texto": {
+        "es": "La web trae peticiones, y después alguien tiene que contestarlas. Para **Ribalta i Fills**, la constructora de mi familia, donde trabajan unas ochenta personas, hice la herramienta interna para ese segundo paso: lee las mediciones en PDF o en Excel, valora cada partida con los precios de la empresa y prepara el Excel de la oferta.\n\nSi en tu empresa el problema es lo que se tarda en dar un precio, quizá convenga empezar por ahí y dejar la web para después.",
+        "ca": "El web porta peticions, i després algú les ha de contestar. Per a **Ribalta i Fills**, la constructora de la meva família, on treballen unes vuitanta persones, vaig fer l'eina interna per a aquest segon pas: llegeix els amidaments en PDF o en Excel, valora cada partida amb els preus de l'empresa i prepara l'Excel de l'oferta.\n\nSi a la teva empresa el problema és el temps que es triga a donar un preu, potser convé començar per aquí i deixar el web per a després.",
+        "en": "The website brings in requests, and then someone has to answer them. For **Ribalta i Fills**, my family's construction company, with around eighty people, I built the internal tool for that second step: it reads bills of quantities in PDF or Excel, prices each item with the company's own rates and prepares the Excel file for the quote.\n\nIf your company's problem is how long it takes to give a price, it may make sense to start there and leave the website for later."
+      },
+      "enlace": {
+        "es": "Ver la herramienta de presupuestos",
+        "ca": "Veure l'eina de pressupostos",
+        "en": "See the quoting tool"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "Tenemos el catálogo en PDF. ¿Hay que pasarlo todo?",
+          "ca": "Tenim el catàleg en PDF. S'ha de passar tot?",
+          "en": "Our catalogue is a PDF. Do we have to convert all of it?"
+        },
+        "respuesta": {
+          "es": "No. Se empieza por lo que más vendéis y el PDF se queda para descargar. El resto se va pasando si compensa.",
+          "ca": "No. Es comença pel que veneu més i el PDF es deixa per a qui se'l vulgui descarregar. La resta es va passant si surt a compte.",
+          "en": "No. You start with what sells most, and the PDF stays as a download. The rest can be added over time if it's worth it."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Vendemos a través de distribuidores. ¿No les haremos la competencia?",
+          "ca": "Venem a través de distribuïdors. No els farem la competència?",
+          "en": "We sell through distributors. Won't we be competing with them?"
+        },
+        "respuesta": {
+          "es": "No, si la web cuenta con ellos: quién distribuye en cada zona, fichas técnicas para todos y las peticiones del cliente final enviadas a quien toque.",
+          "ca": "No, si el web hi compta: qui distribueix a cada zona, fitxes tècniques per a tothom i les peticions del client final enviades a qui toqui.",
+          "en": "Not if the website includes them: who distributes in each area, data sheets for everyone, and end customers' requests sent on to the right person."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Se pueden adjuntar planos al formulario?",
+          "ca": "Es poden adjuntar plànols al formulari?",
+          "en": "Can people attach drawings to the form?"
+        },
+        "respuesta": {
+          "es": "Sí. Se limita el tipo y el tamaño de los archivos, y el mensaje llega a la persona que prepara las ofertas.",
+          "ca": "Sí. Es limita el tipus i la mida dels fitxers, i el missatge arriba a la persona que prepara les ofertes.",
+          "en": "Yes. We limit the type and size of the files, and the message goes to the person who prepares your quotes."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Somos un taller pequeño. ¿Qué ponemos?",
+          "ca": "Som un taller petit. Què hi posem?",
+          "en": "We're a small workshop. What do we put on it?"
+        },
+        "respuesta": {
+          "es": "Fotos de piezas acabadas, qué máquinas tenéis, qué medidas podéis trabajar y un teléfono. Con eso un comprador ya sabe si le podéis servir.",
+          "ca": "Fotos de peces acabades, quines màquines teniu, quines mides podeu treballar i un telèfon. Amb això un comprador ja sap si li podeu servir.",
+          "en": "Photos of finished parts, which machines you have, what sizes you can handle and a phone number. That's enough for a buyer to know whether you can help."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Se puede conectar con nuestro programa de gestión?",
+          "ca": "Es pot connectar amb el nostre programa de gestió?",
+          "en": "Can it connect to our management software?"
+        },
+        "respuesta": {
+          "es": "Depende del programa. Si deja exportar datos o conectarse desde fuera, lo estudiamos. Sin verlo, no os diré que sí.",
+          "ca": "Depèn del programa. Si deixa exportar dades o connectar-s'hi des de fora, ho estudiem. Sense veure'l no us diré que sí.",
+          "en": "It depends on the software. If it lets you export data or connect from outside, we'll look into it. I won't say yes without seeing it."
+        }
+      }
+    ],
+    "proyectos": [
+      "ribalta-obra-ia"
+    ]
+  },
+  {
+    "id": "diseno-web-lleida",
+    "orden": 7,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "lleida",
+    "areas": [
+      {
+        "tipo": "City",
+        "nombre": "Lleida"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-noguera",
+      "diseno-web-segarra",
+      "diseno-web-tarragona"
+    ],
+    "slug": {
+      "es": "diseno-web/lleida",
+      "ca": "disseny-web/lleida",
+      "en": "web-design/lleida"
+    },
+    "nombre": {
+      "es": "Diseño web en Lleida",
+      "ca": "Disseny web a Lleida",
+      "en": "Web design in Lleida"
+    },
+    "lugar": {
+      "es": "Lleida",
+      "ca": "Lleida",
+      "en": "Lleida"
+    },
+    "resumenCorto": {
+      "es": "Webs para despachos, clínicas, comercios y empresas de la ciudad y del llano.",
+      "ca": "Webs per a despatxos, clíniques, comerços i empreses de la ciutat i del pla.",
+      "en": "Websites for practices, clinics, shops and companies in the city and the plain."
+    },
+    "metaTitle": {
+      "es": "Diseño web en Lleida para profesionales y comercios",
+      "ca": "Disseny web a Lleida per a professionals i comerços",
+      "en": "Web design in Lleida for professionals and shops"
+    },
+    "descripcion": {
+      "es": "Diseño web en Lleida para despachos, clínicas, comercios y empresas del llano: una página por servicio, textos claros y SEO local. Pide presupuesto.",
+      "ca": "Disseny web a Lleida per a despatxos, clíniques, comerços i empreses del pla: una pàgina per servei, textos clars i SEO local. Demana pressupost.",
+      "en": "Web design in Lleida for law firms, clinics, shops and farm suppliers: a page for each service, clear copy and local SEO. Ask me for a quote."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Lleida"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Lleida"
+      ],
+      "en": [
+        "Web design",
+        "in Lleida"
+      ]
+    },
+    "entradilla": {
+      "es": "En Lleida ya hay quien ofrece lo mismo que tú. Muchas veces la llamada se la lleva quien lo explica mejor. Escribo, diseño y programo páginas web para despachos, clínicas, comercios y empresas de la ciudad y del llano. Trabajo a distancia, desde Oliana y Vic.",
+      "ca": "A Lleida ja hi ha qui ofereix el mateix que tu. Moltes vegades la trucada se l'emporta qui ho explica millor. Escric, dissenyo i programo pàgines web per a despatxos, clíniques, comerços i empreses de la ciutat i del pla. Treballo a distància, des d'Oliana i Vic.",
+      "en": "In Lleida, someone already offers what you offer. Often the call goes to whoever explains it best. I write, design and code websites for law firms, clinics, shops and companies in the city and across the plain around it. I work remotely from Oliana and Vic."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "Una página para cada servicio",
+          "ca": "Una pàgina per a cada servei",
+          "en": "A page for each service"
+        },
+        "texto": {
+          "es": "Quien escribe «abogado laboralista Lleida» tiene un problema concreto. Si en tu web ese servicio es una línea dentro de una lista de doce, pasará de largo. Con una página propia puedes explicar en qué casos ayudas, cómo es la primera visita y qué documentos hay que llevar. Google entiende mejor de qué va y la persona llega a la llamada con medio camino hecho.",
+          "ca": "Qui escriu «advocat laboralista Lleida» té un problema concret. Si al teu web aquest servei és una línia dins d'una llista de dotze, passarà de llarg. Amb una pàgina pròpia pots explicar en quins casos ajudes, com és la primera visita i quins documents cal portar. Google entén millor de què va i la persona arriba a la trucada amb mig camí fet.",
+          "en": "Someone typing “employment lawyer Lleida” has a specific problem. If that service is one line in a list of twelve on your website, they'll move on. With a page of its own you can explain which cases you handle, what the first visit is like and which documents to bring. Google gets a better idea of what it's about, and the person who calls is already halfway there."
+        }
+      },
+      {
+        "titulo": {
+          "es": "La gente contrata a personas",
+          "ca": "La gent contracta persones",
+          "en": "People hire people"
+        },
+        "texto": {
+          "es": "En una clínica, una gestoría o un despacho, el cliente quiere saber quién le va a atender: nombre, cara, especialidad, idiomas. Una foto de banco de imágenes con gente sonriendo consigue el efecto contrario. Si en el equipo hay quien no quiere salir en fotos, se busca otra manera de presentarlo, pero los nombres tienen que estar.",
+          "ca": "En una clínica, una gestoria o un despatx, el client vol saber qui l'atendrà: nom, cara, especialitat, idiomes. Una foto de banc d'imatges amb gent somrient aconsegueix l'efecte contrari. Si a l'equip hi ha qui no vol sortir en fotos, es busca una altra manera de presentar-lo, però els noms hi han de ser.",
+          "en": "At a clinic, an accountancy firm or a law practice, clients want to know who they'll be dealing with: name, face, speciality, languages. A stock photo of smiling strangers has the opposite effect. If someone on the team would rather not be photographed, there are other ways to introduce them, but the names have to be there."
+        }
+      },
+      {
+        "titulo": {
+          "es": "De la ciudad al llano",
+          "ca": "De la ciutat al pla",
+          "en": "From the city to the plain"
+        },
+        "texto": {
+          "es": "**La tienda del Eix Comercial.** Quien viene en coche desde un pueblo no quiere hacer el viaje en balde. Dile qué marcas tienes, qué tallas trabajas, dónde se aparca y si le puedes guardar algo para probárselo por la tarde.\n\n**La empresa del campo.** Maquinaria, riego, frío, recambios: el cliente te busca desde la finca y en plena campaña no tiene tiempo. Teléfono de avisos, comarcas a las que vas y recambios que sueles tener, en la primera pantalla.\n\n**El negocio de una capital de comarca.** Desde Mollerussa, Tàrrega o Les Borges Blanques también se trabaja para Lleida. Se puede contar sin fingir una dirección en la ciudad: dónde estás, hasta dónde vas y cómo se llega.",
+          "ca": "**La botiga de l'Eix Comercial.** Qui ve en cotxe des d'un poble no vol fer el viatge en va. Digues-li quines marques tens, quines talles treballes, on s'aparca i si li pots guardar alguna cosa per emprovar-se-la a la tarda.\n\n**L'empresa del camp.** Maquinària, reg, fred, recanvis: el client et busca des de la finca i en plena campanya no té temps. Telèfon d'avisos, comarques on vas i recanvis que sols tenir, a la primera pantalla.\n\n**El negoci d'una capital de comarca.** Des de Mollerussa, Tàrrega o les Borges Blanques també es treballa per a Lleida. Es pot explicar sense fingir una adreça a la ciutat: on ets, fins on vas i com s'hi arriba.",
+          "en": "**The shop on the Eix Comercial.** People driving in from another town don't want a wasted trip. Tell them which brands you stock, which sizes you carry, where to park and whether you can put something aside for them to try on that afternoon.\n\n**The farm supplier.** Machinery, irrigation, cold storage, spare parts: customers look for you from the field and have no time to spare at harvest. Call-out number, areas you cover and the parts you usually have, on the first screen.\n\n**The business in a nearby town.** From Mollerussa, Tàrrega or Les Borges Blanques you can serve Lleida too. You can say so without faking an address in the city: where you are, how far you travel and how to reach you."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Una página por servicio, con lo que el cliente pregunta antes de llamar",
+        "ca": "Una pàgina per servei, amb el que el client pregunta abans de trucar",
+        "en": "A page per service, with what clients ask before they call"
+      },
+      {
+        "es": "Presentación del equipo con nombres y especialidades",
+        "ca": "Presentació de l'equip amb noms i especialitats",
+        "en": "Your team introduced by name and speciality"
+      },
+      {
+        "es": "SEO local para la ciudad y para los pueblos donde trabajas",
+        "ca": "SEO local per a la ciutat i per als pobles on treballes",
+        "en": "Local SEO for the city and the towns where you work"
+      },
+      {
+        "es": "Una página propia para cada campaña de anuncios",
+        "ca": "Una pàgina pròpia per a cada campanya d'anuncis",
+        "en": "A dedicated page for each ad campaign"
+      },
+      {
+        "es": "Botón de llamada y formulario corto en todas las páginas",
+        "ca": "Botó de trucada i formulari curt a totes les pàgines",
+        "en": "Call button and short form on every page"
+      },
+      {
+        "es": "Analítica con consentimiento de cookies, para saber qué servicio interesa más",
+        "ca": "Analítica amb consentiment de galetes, per saber quin servei interessa més",
+        "en": "Analytics with cookie consent, to see which service draws most interest"
+      }
+    ],
+    "caso": {
+      "proyecto": "gastrovision-ai",
+      "titulo": {
+        "es": "La página y los anuncios, a la vez",
+        "ca": "La pàgina i els anuncis, alhora",
+        "en": "The page and the ads, at the same time"
+      },
+      "texto": {
+        "es": "Cuando lancé **GastroVision AI**, mi carta digital para restaurantes, preparé a la vez la web, siete carruseles para Instagram y los guiones de los anuncios para Meta. Así, los guiones y la web contaban lo mismo.\n\nCon tu negocio haría igual. Si un anuncio de ortodoncia lleva a la portada de la clínica, la persona tiene que volver a buscar lo que ya había encontrado. Cada campaña necesita su página.",
+        "ca": "Quan vaig llançar **GastroVision AI**, la meva carta digital per a restaurants, vaig preparar alhora el web, set carrusels per a Instagram i els guions dels anuncis per a Meta. Així, els guions i el web explicaven el mateix.\n\nAmb el teu negoci faria igual. Si un anunci d'ortodòncia porta a la portada de la clínica, la persona ha de tornar a buscar el que ja havia trobat. Cada campanya necessita la seva pàgina.",
+        "en": "When I launched **GastroVision AI**, my digital menu for restaurants, I prepared the website, seven Instagram carousels and the scripts for the Meta ads all together. That way, the scripts and the website said the same thing.\n\nI'd do the same for you. If an ad for braces leads to the clinic's homepage, people have to look all over again for what they'd already found. Each campaign needs its own page."
+      },
+      "enlace": {
+        "es": "Ver el lanzamiento de GastroVision AI",
+        "ca": "Veure el llançament de GastroVision AI",
+        "en": "See how GastroVision AI was launched"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "¿Cuántas páginas necesito?",
+          "ca": "Quantes pàgines necessito?",
+          "en": "How many pages do I need?"
+        },
+        "respuesta": {
+          "es": "Una por cada servicio por el que quieras que te llamen, más inicio, quién eres y contacto. Con tres servicios son seis. Se puede empezar con menos y añadir.",
+          "ca": "Una per cada servei pel qual vulguis que et truquin, més inici, qui ets i contacte. Amb tres serveis en són sis. Es pot començar amb menys i anar-n'hi afegint.",
+          "en": "One for each service you want calls about, plus home, about and contact. Three services means six pages. You can start with fewer and add more."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Qué va antes, la web o los anuncios de Google?",
+          "ca": "Què va abans, el web o els anuncis de Google?",
+          "en": "What comes first, the website or Google ads?"
+        },
+        "respuesta": {
+          "es": "La página a la que llevará el anuncio. Si no convence, pagas por visitas que se van. Cuando funcione, los anuncios sirven para no tener que esperar a que Google te coloque.",
+          "ca": "La pàgina on portarà l'anunci. Si no convenç, pagues per visites que se'n van. Quan funcioni, els anuncis serveixen per no haver d'esperar que Google et col·loqui.",
+          "en": "The page the ad will lead to. If it doesn't convince people, you're paying for visitors who leave. Once it works, ads save you from waiting for Google to rank you."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Soy abogado. ¿Los textos me los escribes tú?",
+          "ca": "Soc advocat. Els textos me'ls escrius tu?",
+          "en": "I'm a lawyer. Will you write the copy for me?"
+        },
+        "respuesta": {
+          "es": "El primer borrador, sí, con lo que me cuentes y en un lenguaje que entienda un cliente. Tú revisas que sea exacto: el derecho lo sabes tú.",
+          "ca": "El primer esborrany, sí, amb el que m'expliquis i en un llenguatge que entengui un client. Tu revises que sigui exacte: el dret el saps tu.",
+          "en": "The first draft, yes, based on what you tell me and in language a client can follow. You check that it's accurate: you're the one who knows the law."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Puedo pedir reseñas a mis clientes?",
+          "ca": "Puc demanar ressenyes als meus clients?",
+          "en": "Can I ask my clients for reviews?"
+        },
+        "respuesta": {
+          "es": "Sí, a todos por igual y sin ofrecer nada a cambio: Google no permite dar descuentos ni regalos por una reseña. Y conviene contestar también a las malas.",
+          "ca": "Sí, a tots per igual i sense oferir res a canvi: Google no permet fer descomptes ni regals per una ressenya. I convé contestar també les dolentes.",
+          "en": "Yes, all of them alike and without offering anything in return: Google doesn't allow discounts or gifts for reviews. And it's worth answering the bad ones too."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Has trabajado con empresas de la provincia?",
+          "ca": "Has treballat amb empreses de la província?",
+          "en": "Have you worked with businesses in the province?"
+        },
+        "respuesta": {
+          "es": "Sí. Para Ribalta i Fills, la constructora de mi familia, en el Alt Urgell, hice la plataforma con la que prepara sus presupuestos. Y en Balaguer fundé con dos socios Pádel Noguera, un club de cinco pistas: ahí estudié el mercado local y preparé la estrategia de redes sociales.",
+          "ca": "Sí. Per a Ribalta i Fills, la constructora de la meva família, a l'Alt Urgell, vaig fer la plataforma amb què prepara els pressupostos. I a Balaguer vaig fundar amb dos socis Pádel Noguera, un club de cinc pistes: hi vaig estudiar el mercat local i vaig preparar l'estratègia de xarxes socials.",
+          "en": "Yes. For Ribalta i Fills, my family's construction company in Alt Urgell, I built the platform it uses to prepare quotes. And in Balaguer, two partners and I founded Pádel Noguera, a club with five courts. I studied the local market and prepared the social media strategy."
+        }
+      }
+    ],
+    "proyectos": [
+      "gastrovision-ai",
+      "padel-noguera"
+    ]
+  },
+  {
+    "id": "diseno-web-osona",
+    "orden": 8,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "osona",
+    "areas": [
+      {
+        "tipo": "AdministrativeArea",
+        "nombre": "Osona"
+      },
+      {
+        "tipo": "City",
+        "nombre": "Vic"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-barcelona",
+      "diseno-web-girona"
+    ],
+    "slug": {
+      "es": "diseno-web/osona",
+      "ca": "disseny-web/osona",
+      "en": "web-design/osona"
+    },
+    "nombre": {
+      "es": "Diseño web en Vic y Osona",
+      "ca": "Disseny web a Vic i Osona",
+      "en": "Web design in Vic and Osona"
+    },
+    "lugar": {
+      "es": "Vic y Osona",
+      "ca": "Vic i Osona",
+      "en": "Vic and Osona"
+    },
+    "resumenCorto": {
+      "es": "Webs para productores, comercios y empresas de Vic y de la comarca.",
+      "ca": "Webs per a productors, comerços i empreses de Vic i de la comarca.",
+      "en": "Websites for producers, shops and companies in Vic and around the county."
+    },
+    "metaTitle": {
+      "es": "Diseño web en Vic y Osona, en persona · Arnau Ribalta",
+      "ca": "Disseny web a Vic i Osona, en persona · Arnau Ribalta",
+      "en": "Web design in Vic and Osona, face to face · Arnau Ribalta"
+    },
+    "descripcion": {
+      "es": "Diseño web en Vic y Osona para productores, comercios y empresas de la comarca. Me muevo entre Oliana y Vic: podemos vernos y empezar por el negocio.",
+      "ca": "Disseny web a Vic i Osona per a productors, comerços i empreses de la comarca. Em moc entre Oliana i Vic: ens podem veure i començar pel negoci.",
+      "en": "Web design in Vic and Osona for producers, shops and companies. I'm based between Oliana and Vic, so we can meet and start by getting to know the business."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Vic y Osona"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Vic i Osona"
+      ],
+      "en": [
+        "Web design",
+        "in Vic and Osona"
+      ]
+    },
+    "entradilla": {
+      "es": "Estudio en la Universitat de Vic y me muevo entre Oliana y Vic. Por eso en Osona podemos empezar en persona. Los textos, el diseño y la programación los hago yo.",
+      "ca": "Estudio a la Universitat de Vic i em moc entre Oliana i Vic. Per això a Osona podem començar en persona. Els textos, el disseny i la programació els faig jo.",
+      "en": "I study at the University of Vic and divide my time between Oliana and Vic. So in Osona we can start in person. I do the copy, the design and the code myself."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "Primero, conocer el negocio",
+          "ca": "Primer, conèixer el negoci",
+          "en": "First, getting to know the business"
+        },
+        "texto": {
+          "es": "Hay cosas que no salen en una llamada: qué pregunta la gente en el mostrador, qué producto se vende solo y cuál hay que explicar, qué lleva haciendo tu familia toda la vida sin pensar que era interesante. Eso es lo que da para una buena web, y sale mejor cara a cara que en un cuestionario.",
+          "ca": "Hi ha coses que no surten en una trucada: què pregunta la gent al taulell, quin producte es ven sol i quin s'ha d'explicar, què ha fet sempre la teva família sense pensar que fos interessant. D'aquí surt un bon web, i tot això s'explica millor cara a cara que en un qüestionari.",
+          "en": "Some things don't come up in a phone call: what people ask at the counter, which product sells itself and which needs explaining, what your family has always done without thinking it was interesting. That's what good websites are made of, and it comes out better face to face than in a questionnaire."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Qué web necesita cada negocio de Osona",
+          "ca": "Quin web necessita cada negoci d'Osona",
+          "en": "The right website for each Osona business"
+        },
+        "texto": {
+          "es": "**La de quien hace un producto.** Embutido, queso, pan, cerveza: aquí cuenta tanto el producto como quien lo hace. La web tiene que enseñar el obrador y decir en qué tiendas están tus productos. Si haces Llonganissa de Vic, explica qué la distingue de cualquier otro embutido.\n\n**La de quien vende en el mercado.** Si tienes un puesto en el mercado de Vic, la web trabaja el resto de la semana: qué llevarás, cómo se encarga y dónde te encuentran cuando la plaza está vacía.\n\n**La de la empresa que vende lejos.** Una industria de Manlleu, de Torelló o de Tona puede tener casi todos los clientes fuera de la comarca. No le hace falta salir cuando buscan «Vic», sino cuando buscan el producto que fabrica, y seguramente también en inglés.",
+          "ca": "**El de qui fa un producte.** Embotit, formatge, pa, cervesa: aquí compta tant el producte com la persona que el fa. El web ha d'ensenyar l'obrador i dir a quines botigues es troben els teus productes. Si fas Llonganissa de Vic, explica què la distingeix de qualsevol altre embotit.\n\n**El de qui ven al mercat.** Si tens parada al mercat de Vic, el web treballa la resta de la setmana: què portaràs, com s'encarrega i on et troben quan la plaça és buida.\n\n**El de l'empresa que ven lluny.** Una indústria de Manlleu, de Torelló o de Tona pot tenir gairebé tots els clients fora de la comarca. No li cal sortir quan busquen «Vic», sinó quan busquen el producte que fabrica, i segurament també en anglès.",
+          "en": "**For someone who makes a product.** Cured sausage, cheese, bread, beer: here people care as much about who makes it as about the product itself. The website should show where it's made and say which shops stock it. If you make Llonganissa de Vic, explain what sets it apart from any other cured sausage.\n\n**For someone who sells at the market.** If you have a stall at the market in Vic, your website works the rest of the week: what you'll be bringing, how to order and where to find you when the square is empty.\n\n**For a company that sells further afield.** A manufacturer in Manlleu, Torelló or Tona may have almost all its customers outside the county. It doesn't need to show up for “Vic”; it needs to show up when someone searches for the product it makes, probably in English too."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Cada curso llega gente nueva",
+          "ca": "Cada curs arriba gent nova",
+          "en": "New people every academic year"
+        },
+        "texto": {
+          "es": "Cuando empieza la universidad, Vic se llena de personas que aún no conocen a nadie y buscan dentista, peluquería, gimnasio o dónde comer al mediodía. No tienen a quién preguntar: lo miran en el móvil. Si tu negocio les puede servir, que encuentren la dirección, el horario y una manera fácil de pedir cita.",
+          "ca": "Quan comença la universitat, Vic s'omple de persones que encara no coneixen ningú i busquen dentista, perruqueria, gimnàs o on dinar. No tenen a qui preguntar: ho miren al mòbil. Si el teu negoci els pot servir, que hi trobin l'adreça, l'horari i una manera fàcil de demanar hora.",
+          "en": "When term starts, Vic fills up with people who don't know anyone yet and are looking for a dentist, a hairdresser, a gym or somewhere to have lunch. They have nobody to ask, so they check their phones. If you have something they need, make sure they can find your address, your opening hours and an easy way to book."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Primera conversación en persona en Vic, si te va bien",
+        "ca": "Primera conversa en persona a Vic, si et va bé",
+        "en": "A first meeting in Vic, if that suits you"
+      },
+      {
+        "es": "Textos en catalán y en castellano, escritos por separado, y en inglés si vendes fuera",
+        "ca": "Textos en català i en castellà, escrits per separat, i en anglès si tens clients a fora",
+        "en": "Copy in Catalan and Spanish, each written separately, and in English if you sell abroad"
+      },
+      {
+        "es": "Una página para cada producto o servicio importante",
+        "ca": "Una pàgina per a cada producte o servei important",
+        "en": "A page for each important product or service"
+      },
+      {
+        "es": "SEO local para Vic y para tu pueblo, si no estás en la capital",
+        "ca": "SEO local per a Vic i per al teu poble, si no ets a la capital",
+        "en": "Local SEO for Vic, and for your own town if you're elsewhere in the county"
+      },
+      {
+        "es": "Analítica con consentimiento de cookies y publicación en tu dominio",
+        "ca": "Analítica amb consentiment de galetes i publicació al teu domini",
+        "en": "Analytics with cookie consent and launch on your own domain"
+      }
+    ],
+    "caso": {
+      "proyecto": "ribalta-obra-ia",
+      "titulo": {
+        "es": "Diseñada con quien la usa: Ribalta i Fills",
+        "ca": "Dissenyada amb qui la fa servir: Ribalta i Fills",
+        "en": "Designed with the people who use it: Ribalta i Fills"
+      },
+      "texto": {
+        "es": "La plataforma que hice para **Ribalta i Fills**, la constructora de mi familia, salió de reuniones con el equipo: qué hacían a mano, qué les quitaba tiempo y qué no querían cambiar. De ahí vino una de las decisiones clave: dejar que el Excel siguiera mandando y que la aplicación lo alimentara.\n\nUna web se hace igual. Si escucho bien al principio, después hay que corregir menos.",
+        "ca": "La plataforma que vaig fer per a **Ribalta i Fills**, la constructora de la meva família, va sortir de reunions amb l'equip: què feien a mà, què els prenia temps i què no volien canviar. D'aquí va venir una de les decisions clau: deixar que l'Excel continués manant i que l'aplicació l'alimentés.\n\nUn web es fa igual. Si escolto bé al principi, després cal corregir menys.",
+        "en": "The platform I built for **Ribalta i Fills**, my family's construction company, came out of meetings with the team: what they did by hand, what ate up their time and what they didn't want to change. That led to one of the key decisions: leaving Excel in charge and having the app feed it.\n\nA website is made the same way. If I listen properly at the start, there's less to correct later."
+      },
+      "enlace": {
+        "es": "Ver cómo diseñé la plataforma de Ribalta",
+        "ca": "Veure com vaig dissenyar la plataforma de Ribalta",
+        "en": "See how I designed the Ribalta platform"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "¿Podemos quedar en Vic?",
+          "ca": "Podem quedar a Vic?",
+          "en": "Can we meet in Vic?"
+        },
+        "respuesta": {
+          "es": "Sí. Escríbeme, dime qué días te van bien y buscamos un rato.",
+          "ca": "Sí. Escriu-me, digue'm quins dies et van bé i busquem una estona.",
+          "en": "Yes. Drop me a line, tell me which days suit you and we'll find a time."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿La hago en catalán o en castellano?",
+          "ca": "L'he de fer en català o en castellà?",
+          "en": "Should it be in Catalan or Spanish?"
+        },
+        "respuesta": {
+          "es": "En Osona yo empezaría por el catalán y añadiría el castellano, con textos escritos para cada uno. El inglés, cuando haya clientes que lo necesiten.",
+          "ca": "A Osona jo començaria pel català i hi afegiria el castellà, amb textos escrits per a cadascun. L'anglès, quan hi hagi clients que el necessitin.",
+          "en": "In Osona I'd start with Catalan and add Spanish, with copy written for each one. English comes in when you have customers who need it."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Tengo una web antigua y no sé quién la lleva. ¿Qué hago?",
+          "ca": "Tinc un web antic i no sé qui el porta. Què faig?",
+          "en": "I have an old website and don't know who runs it. What do I do?"
+        },
+        "respuesta": {
+          "es": "Lo primero es averiguar a nombre de quién está el dominio. Si es tuyo, la web nueva conserva la dirección, y las páginas que cambien de sitio se redirigen para no perder lo que ya tienes en Google.",
+          "ca": "El primer és esbrinar a nom de qui està el domini. Si és teu, el web nou conserva l'adreça, i les pàgines que canviïn de lloc es redirigeixen per no perdre el que ja tens a Google.",
+          "en": "First, find out whose name the domain is in. If it's yours, the new site keeps the address, and any pages that move are redirected so you don't lose what you already have on Google."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "No sé qué contar de mi empresa. ¿Es normal?",
+          "ca": "No sé què explicar de la meva empresa. És normal?",
+          "en": "I don't know what to say about my company. Is that normal?"
+        },
+        "respuesta": {
+          "es": "Muy normal. Desde dentro todo parece obvio. Yo pregunto, tomo notas y te devuelvo un texto; tú corriges lo que no sea exacto.",
+          "ca": "Molt normal. Des de dins tot sembla obvi. Jo pregunto, prenc notes i et torno un text; tu corregeixes el que no sigui exacte.",
+          "en": "Very normal. From the inside everything seems obvious. I ask questions, take notes and send you a draft; you correct anything that isn't accurate."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Me ayudas también con Instagram?",
+          "ca": "M'ajudes també amb l'Instagram?",
+          "en": "Can you help with Instagram too?"
+        },
+        "respuesta": {
+          "es": "Sí, la gestión de redes es otro de mis servicios. Antes conviene decidir qué hace cada cosa: las redes para que se acuerden de ti y la web para cuando alguien busca lo que vendes.",
+          "ca": "Sí, la gestió de xarxes és un altre dels meus serveis. Abans convé decidir què fa cada cosa: les xarxes perquè es recordin de tu i el web per a quan algú busca el que vens.",
+          "en": "Yes, social media management is another of my services. First it's worth deciding what each one is for: social media so people remember you, the website for when someone searches for what you sell."
+        }
+      }
+    ],
+    "proyectos": [
+      "ribalta-obra-ia"
+    ]
+  },
+  {
+    "id": "diseno-web-barcelona",
+    "orden": 9,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "catalunya",
+    "areas": [
+      {
+        "tipo": "City",
+        "nombre": "Barcelona"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-osona",
+      "diseno-web-girona",
+      "diseno-web-tarragona"
+    ],
+    "slug": {
+      "es": "diseno-web/barcelona",
+      "ca": "disseny-web/barcelona",
+      "en": "web-design/barcelona"
+    },
+    "nombre": {
+      "es": "Diseño web en Barcelona",
+      "ca": "Disseny web a Barcelona",
+      "en": "Web design in Barcelona"
+    },
+    "lugar": {
+      "es": "Barcelona",
+      "ca": "Barcelona",
+      "en": "Barcelona"
+    },
+    "resumenCorto": {
+      "es": "Webs para negocios de barrio, profesionales y startups.",
+      "ca": "Webs per a negocis de barri, professionals i startups.",
+      "en": "Websites for neighbourhood businesses, professionals and startups."
+    },
+    "metaTitle": {
+      "es": "Diseño web en Barcelona para negocios de barrio y startups",
+      "ca": "Disseny web a Barcelona per a negocis de barri i startups",
+      "en": "Web design in Barcelona for local businesses and startups"
+    },
+    "descripcion": {
+      "es": "Hago webs para negocios de barrio, profesionales y startups de Barcelona. Las escribo, las diseño y las programo yo: siempre hablas con quien las hace.",
+      "ca": "Faig webs per a negocis de barri, professionals i startups de Barcelona. Els escric, els dissenyo i els programo jo: sempre parles amb qui els fa.",
+      "en": "Websites for neighbourhood businesses, professionals and startups in Barcelona. I write, design and code them, so you always talk to the person doing it."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Barcelona"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Barcelona"
+      ],
+      "en": [
+        "Web design",
+        "in Barcelona"
+      ]
+    },
+    "entradilla": {
+      "es": "Hago webs para negocios de barrio, profesionales y startups de Barcelona. Trabajo solo: hablas siempre conmigo y nadie te va pasando de departamento en departamento. Me muevo entre Oliana y Vic, así que lo hacemos a distancia.",
+      "ca": "Faig webs per a negocis de barri, professionals i startups de Barcelona. Treballo sol: parles sempre amb mi i ningú no et va passant de departament en departament. Em moc entre Oliana i Vic, així que ho fem a distància.",
+      "en": "I build websites for neighbourhood businesses, professionals and startups in Barcelona. It's just me: I do the copy, the design and the code, so you're never passed from one department to the next. I'm based between Oliana and Vic, so we work remotely."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "Primero, tu barrio",
+          "ca": "Primer, el teu barri",
+          "en": "Your neighbourhood first"
+        },
+        "texto": {
+          "es": "Quien necesita un fisio quiere uno cerca de casa o del trabajo. Por eso busca «fisioterapeuta en Gràcia», o deja que el móvil le enseñe los que tiene alrededor. Si tu web solo dice «Barcelona», compites con toda la ciudad cuando te bastaba con el barrio.\n\nEl barrio, la calle y la parada de metro tienen que salir en los textos, y la dirección tiene que ser la misma que en tu ficha de Google. Y si tienes dos locales, cada uno necesita su página, con su equipo, su horario y su teléfono.",
+          "ca": "Qui necessita un fisio en vol un a prop de casa o de la feina. Per això busca «fisioterapeuta a Gràcia», o deixa que el mòbil li ensenyi els que té al voltant. Si el teu web només diu «Barcelona», competeixes amb tota la ciutat quan en tenies prou amb el barri.\n\nEl barri, el carrer i la parada de metro han de sortir als textos, i l'adreça ha de ser la mateixa que a la teva fitxa de Google. I si tens dos locals, cadascun necessita la seva pàgina, amb el seu equip, el seu horari i el seu telèfon.",
+          "en": "Someone who needs a physio wants one near home or work. So they search for “physiotherapist in Gràcia”, or let their phone show them who's around. If your website only says “Barcelona”, you're up against the whole city when the neighbourhood would have been enough.\n\nThe neighbourhood, the street and the metro stop should be in the copy, and the address should be the same as on your Google listing. And if you have two premises, each one needs its own page, with its own team, opening hours and phone number."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Cada negocio pide una cosa",
+          "ca": "Cada negoci demana una cosa",
+          "en": "Every business needs something different"
+        },
+        "texto": {
+          "es": "**Un puesto de mercado.** No hace falta montar una tienda online. Basta una página que diga en qué mercado estás, qué número de puesto tienes, qué vendes y cómo encargarlo por WhatsApp para recogerlo antes del cierre.\n\n**Un comercio en zona turística.** Si en temporada abres domingos y festivos, tiene que verse en la web y en Google, y entenderse también en inglés.\n\n**Un proveedor de ferias.** Catering, montaje de stands, imprenta, traducción: quien expone en Montjuïc o en Gran Via te busca desde otro país y con las fechas cerradas. Una página en inglés que diga qué sirves y con cuánta antelación hay que pedirlo, con un formulario para los días de montaje y desmontaje, le ahorra media docena de correos.\n\n**Un servicio a domicilio.** Reformas, instalaciones, limpieza: di a qué municipios vas (L'Hospitalet, Badalona, Sant Cugat…) y deja que te envíen fotos al pedir presupuesto.",
+          "ca": "**Una parada de mercat.** No cal muntar cap botiga en línia. N'hi ha prou amb una pàgina que digui a quin mercat ets, quin número de parada tens, què hi vens i com encarregar-ho per WhatsApp per passar-ho a buscar abans de tancar.\n\n**Una botiga en zona turística.** Si en temporada obres diumenges i festius, s'ha de veure al web i a Google, i s'ha d'entendre també en anglès.\n\n**Un proveïdor de fires.** Càtering, muntatge d'estands, impremta, traducció: qui exposa a Montjuïc o a Gran Via et busca des d'un altre país i amb les dates ja fixades. Una pàgina en anglès que digui què serveixes i amb quanta antelació s'ha de demanar, amb un formulari per als dies de muntatge i desmuntatge, li estalvia mitja dotzena de correus.\n\n**Un servei a domicili.** Reformes, instal·lacions, neteja: digues a quins municipis vas (l'Hospitalet, Badalona, Sant Cugat…) i deixa que t'enviïn fotos quan et demanin pressupost.",
+          "en": "**A market stall.** You don't need a whole online shop. One page will do: which market you're in, your stall number, what you sell and how to order on WhatsApp and pick it up before closing time.\n\n**A shop in a tourist area.** If you open on Sundays and public holidays in season, it has to show on your website and on Google, in English too.\n\n**A trade-fair supplier.** Catering, stand building, printing, interpreting: people exhibiting at Montjuïc or Gran Via look for you from another country, with their dates already set. A page in English with what you provide, how far ahead to order and a form that asks for set-up and breakdown days saves everyone half a dozen emails.\n\n**A call-out service.** Renovations, installations, cleaning: say which towns you cover (L'Hospitalet, Badalona, Sant Cugat…) and let people send photos when they ask for a quote."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Textos, diseño y programación, todo de la misma persona",
+        "ca": "Textos, disseny i programació, tot de la mateixa persona",
+        "en": "Copy, design and code, all from the same person"
+      },
+      {
+        "es": "SEO local por barrio, además de por ciudad",
+        "ca": "SEO local per barri, no només per ciutat",
+        "en": "Local SEO by neighbourhood, not just by city"
+      },
+      {
+        "es": "Versiones en catalán, castellano e inglés",
+        "ca": "Versions en català, castellà i anglès",
+        "en": "Catalan, Spanish and English versions"
+      },
+      {
+        "es": "Formularios que preguntan lo que necesitas para dar un presupuesto: fechas, medidas, fotos",
+        "ca": "Formularis que pregunten el que necessites per fer un pressupost: dates, mides, fotos",
+        "en": "Forms that ask for what you need to quote: dates, measurements, photos"
+      },
+      {
+        "es": "Tu dirección y tu horario también en los datos que lee Google",
+        "ca": "La teva adreça i el teu horari també a les dades que llegeix Google",
+        "en": "Your address and opening hours in the data Google reads, too"
+      },
+      {
+        "es": "Analítica con consentimiento de cookies",
+        "ca": "Analítica amb consentiment de galetes",
+        "en": "Analytics with cookie consent"
+      }
+    ],
+    "caso": {
+      "proyecto": "gastrovision-ai",
+      "titulo": {
+        "es": "De la idea al lanzamiento en nueve semanas",
+        "ca": "De la idea al llançament en nou setmanes",
+        "en": "From idea to launch in nine weeks"
+      },
+      "texto": {
+        "es": "Cuando montas algo nuevo, la web tiene que explicar en una pantalla qué es y para quién. Lo he vivido con un proyecto mío: diseñé, programé y lancé en nueve semanas **GastroVision AI**, una aplicación de cartas digitales con IA para restaurantes. Hice el producto, la web que lo presenta, los textos y los materiales del lanzamiento.\n\nAhora tengo la comercialización en pausa. En la página del proyecto está todo el recorrido, también lo que haría de otra manera.",
+        "ca": "Quan engegues una cosa nova, el web ha d'explicar en una pantalla què és i per a qui. Ho he viscut amb un projecte meu: vaig dissenyar, programar i llançar en nou setmanes **GastroVision AI**, una aplicació de cartes digitals amb IA per a restaurants. Vaig fer el producte, el web que el presenta, els textos i els materials del llançament.\n\nAra en tinc la comercialització en pausa. A la pàgina del projecte hi ha tot el recorregut, també el que faria d'una altra manera.",
+        "en": "When you're starting something new, your website has to explain what it is and who it's for in a single screen. I've been through it with a project of my own: in nine weeks I designed, coded and launched **GastroVision AI**, a digital menu app for restaurants. I made the product, the website that presents it, the copy and the launch materials.\n\nI've paused sales for now. The project page tells the whole story, including what I'd do differently."
+      },
+      "enlace": {
+        "es": "Ver cómo hice GastroVision AI",
+        "ca": "Veure com vaig fer GastroVision AI",
+        "en": "See how I made GastroVision AI"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "Con tanta competencia, ¿puedo salir en Google?",
+          "ca": "Amb tanta competència, puc sortir a Google?",
+          "en": "With so much competition, can I show up on Google?"
+        },
+        "respuesta": {
+          "es": "Con «dentista Barcelona» es una pelea muy larga. Con «dentista para niños en Sant Andreu» compites con menos gente, y quien lo busca ya sabe lo que quiere. Se empieza por las búsquedas concretas.",
+          "ca": "Amb «dentista Barcelona» és una batalla molt llarga. Amb «dentista per a nens a Sant Andreu» competeixes amb menys gent, i qui ho busca ja sap què vol. Es comença per les cerques concretes.",
+          "en": "For “dentist Barcelona”, it's a very long fight. For “children's dentist in Sant Andreu” you have fewer rivals, and whoever types it knows exactly what they want. You start with the specific searches."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Qué gano trabajando con una sola persona?",
+          "ca": "Què hi guanyo, treballant amb una sola persona?",
+          "en": "What do I gain by hiring a freelance web designer instead of an agency?"
+        },
+        "respuesta": {
+          "es": "Que quien te escucha es quien hace la web, y no se pierde nada por el camino. Si lo que necesitas es un equipo entero trabajando a la vez, te conviene más una agencia.",
+          "ca": "Que qui t'escolta és qui fa el web, i no es perd res pel camí. Si el que necessites és un equip sencer treballant alhora, et convé més una agència.",
+          "en": "The person who listens to you is the one who builds the site, so nothing gets lost on the way. If what you need is a whole team working at once, an agency suits you better."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿En qué idiomas la hago?",
+          "ca": "En quins idiomes l'he de fer?",
+          "en": "I run my business in English. Which languages should the site be in?"
+        },
+        "respuesta": {
+          "es": "Si tus clientes viven en el barrio, en catalán y en castellano. Si además vienen visitantes o gente que acaba de llegar a la ciudad, añade el inglés. Los tres los escribo yo.",
+          "ca": "Si els teus clients viuen al barri, en català i en castellà. Si a més hi venen visitants o gent que acaba d'arribar a la ciutat, afegeix-hi l'anglès. Tots tres els escric jo.",
+          "en": "If your customers live in the neighbourhood, Catalan and Spanish as well as English. I write all three, so you don't have to look for a translator."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Haces también aplicaciones?",
+          "ca": "Fas també aplicacions?",
+          "en": "Do you build apps as well?"
+        },
+        "respuesta": {
+          "es": "Sí. Para GastroVision AI hice el panel, el registro y la prueba gratuita, y para Ribalta i Fills, la constructora de mi familia, desarrollé la plataforma con la que prepara sus presupuestos.",
+          "ca": "Sí. Per a GastroVision AI vaig fer el panell, el registre i la prova gratuïta, i per a Ribalta i Fills, la constructora de la meva família, vaig desenvolupar la plataforma amb què prepara els pressupostos.",
+          "en": "Yes. For GastroVision AI I built the owner's dashboard, the sign-up and the free trial, and for Ribalta i Fills, my family's construction company, I developed the platform it uses to prepare quotes."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Usas inteligencia artificial para hacer las webs?",
+          "ca": "Fas servir intel·ligència artificial per fer els webs?",
+          "en": "Do you use AI to build websites?"
+        },
+        "respuesta": {
+          "es": "Sí, como herramienta: la plataforma de Ribalta i Fills, por ejemplo, la desarrollé con ayuda de IA. Qué se cuenta, a quién y en qué orden lo decido yo.",
+          "ca": "Sí, com a eina: la plataforma de Ribalta i Fills, per exemple, la vaig desenvolupar amb ajuda d'IA. Què s'explica, a qui i en quin ordre ho decideixo jo.",
+          "en": "Yes, as a tool: I developed the Ribalta i Fills platform with AI assistance, for example. What gets said, to whom and in what order is up to me."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Vendrás a Barcelona?",
+          "ca": "Vindràs a Barcelona?",
+          "en": "Will you come to Barcelona?"
+        },
+        "respuesta": {
+          "es": "La ciudad la conozco: hice tres cursos de Empresariales en la Pompeu Fabra. Para una web no suele hacer falta que vaya, pero si prefieres que nos veamos, lo hablamos.",
+          "ca": "La ciutat la conec: hi vaig fer tres cursos d'Empresarials, a la Pompeu Fabra. Per a un web no sol fer falta que vingui, però si t'estimes més que ens vegem, en parlem.",
+          "en": "I know the city: I did three years of Business Studies there, at Pompeu Fabra University. A website doesn't usually need me on site, but if you'd rather meet, let's talk."
+        }
+      }
+    ],
+    "proyectos": [
+      "gastrovision-ai",
+      "ribalta-obra-ia"
+    ]
+  },
+  {
+    "id": "diseno-web-tarragona",
+    "orden": 10,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "catalunya",
+    "areas": [
+      {
+        "tipo": "City",
+        "nombre": "Tarragona"
+      },
+      {
+        "tipo": "City",
+        "nombre": "Reus"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-lleida",
+      "diseno-web-barcelona"
+    ],
+    "slug": {
+      "es": "diseno-web/tarragona",
+      "ca": "disseny-web/tarragona",
+      "en": "web-design/tarragona"
+    },
+    "nombre": {
+      "es": "Diseño web en Tarragona y Reus",
+      "ca": "Disseny web a Tarragona i Reus",
+      "en": "Web design in Tarragona and Reus"
+    },
+    "lugar": {
+      "es": "Tarragona y Reus",
+      "ca": "Tarragona i Reus",
+      "en": "Tarragona and Reus"
+    },
+    "resumenCorto": {
+      "es": "Webs para bodegas, comercios, alojamientos y empresas de servicios.",
+      "ca": "Webs per a cellers, comerços, allotjaments i empreses de serveis.",
+      "en": "Websites for wineries, shops, places to stay and service companies."
+    },
+    "metaTitle": {
+      "es": "Diseño web en Tarragona y Reus: bodegas, tiendas y turismo",
+      "ca": "Disseny web a Tarragona i Reus: cellers, botigues i turisme",
+      "en": "Web design in Tarragona and Reus: wineries, shops, tourism"
+    },
+    "descripcion": {
+      "es": "Diseño web en Tarragona y Reus para bodegas, comercios, alojamientos y empresas. Webs que cambian con la temporada y contestan antes de que te llamen.",
+      "ca": "Disseny web a Tarragona i Reus per a cellers, comerços, allotjaments i empreses. Webs que canvien amb la temporada i contesten abans que et truquin.",
+      "en": "Web design in Tarragona and Reus for wineries, shops, places to stay and companies. Websites that change with the season and answer before people call."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Tarragona y Reus"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Tarragona i Reus"
+      ],
+      "en": [
+        "Web design",
+        "in Tarragona and Reus"
+      ]
+    },
+    "entradilla": {
+      "es": "Hago webs para negocios de Tarragona, de Reus, de la costa y de las comarcas de vino y aceite del interior. Trabajo a distancia, desde Oliana y Vic, y lo primero que te preguntaré es cuál es tu mes fuerte.",
+      "ca": "Faig webs per a negocis de Tarragona, de Reus, de la costa i de les comarques de vi i oli de l'interior. Treballo a distància, des d'Oliana i Vic, i el primer que et preguntaré és quin és el teu mes fort.",
+      "en": "I design, write and code websites for businesses in Tarragona and Reus, along the coast and in the wine and olive oil country inland. I work remotely from Oliana and Vic, and the first thing I'll ask you is which month is your busiest."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "En Tarragona y Reus cada negocio tiene su mes",
+          "ca": "A Tarragona i Reus cada negoci té el seu mes",
+          "en": "In Tarragona and Reus every business has its month"
+        },
+        "texto": {
+          "es": "Las calçotadas llenan los restaurantes en invierno; los apartamentos de Salou y Cambrils se llenan en verano; un molino espera al aceite nuevo. Si la web dice lo mismo en enero que en agosto, medio año habla de lo que no toca. Por eso, antes de diseñar, hacemos un calendario: qué tiene que verse primero en cada época y qué páginas deben seguir siendo útiles cuando se acaba la temporada.",
+          "ca": "Les calçotades omplen els restaurants a l'hivern; els apartaments de Salou i Cambrils s'omplen a l'estiu; un molí espera l'oli nou. Si el web diu el mateix al gener que a l'agost, mig any parla del que no toca. Per això, abans de dissenyar, fem un calendari: què s'ha de veure primer en cada època i quines pàgines han de continuar sent útils quan s'acaba la temporada.",
+          "en": "Calçot season fills restaurants in winter; the apartments in Salou and Cambrils fill up in summer; an olive mill waits for the new oil. If your website says the same thing in January as in August, it spends half the year talking about the wrong thing. So before designing anything we draw up a calendar: what should come first at each time of year, and which pages need to stay useful once the season is over."
+        }
+      },
+      {
+        "titulo": {
+          "es": "La visita a la bodega empieza en el móvil",
+          "ca": "La visita al celler comença al mòbil",
+          "en": "A winery visit starts on a phone"
+        },
+        "texto": {
+          "es": "Quien organiza un día en el Priorat, el Montsant o la Conca de Barberà lo decide en casa. Antes de reservar una cata quiere saber en qué idioma es, cuánto dura, cuánta gente cabe, si puede ir con niños y cómo se llega desde Falset, Reus o Tarragona. Si no lo encuentra, escribe un correo o mira otra bodega.\n\nY quien ha probado el vino en un restaurante busca el nombre de la etiqueta. Si cada vino tiene su página, llega a tu web; si no, a la de una tienda que lo vende.",
+          "ca": "Qui organitza un dia al Priorat, al Montsant o a la Conca de Barberà ho decideix des de casa. Abans de reservar un tast vol saber en quin idioma és, quanta estona dura, quanta gent hi cap, si hi pot anar amb criatures i com s'hi arriba des de Falset, Reus o Tarragona. Si no ho troba, envia un correu o mira un altre celler.\n\nI qui ha tastat el vi en un restaurant busca el nom de l'etiqueta. Si cada vi té la seva pàgina, arriba al teu web; si no, al d'una botiga que el ven.",
+          "en": "People plan a day out in Priorat, Montsant or Conca de Barberà from home. Before booking a tasting they want to know which language it's in, how long it lasts, how big the group can be, whether children can come and how to get there from Falset, Reus or Tarragona. If they can't find out, they send an email or look at another winery.\n\nAnd someone who has tried your wine in a restaurant searches for the name on the label. If each wine has its own page, they reach your website; if not, they land on a shop that sells it."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Qué tiene que contar cada web",
+          "ca": "Què ha d'explicar cada web",
+          "en": "What each website needs to show"
+        },
+        "texto": {
+          "es": "**Una tienda del centro de Reus.** El horario de los días de mercado, qué ha entrado nuevo y la opción de reservar una pieza por WhatsApp antes de acercarse.\n\n**Un alojamiento en la costa.** Las familias preguntan siempre lo mismo: a cuánto está la playa andando, si hay aparcamiento, si tienes cuna, qué día abres. Con eso contestado, pueden reservar contigo sin pasar por un portal.\n\n**Una empresa que trabaja para la industria o el puerto.** Quien te busca es el departamento de compras de una planta. Quiere ver qué trabajos haces, qué certificaciones tienes, hasta dónde te desplazas y a quién se llama en una urgencia.",
+          "ca": "**Una botiga del centre de Reus.** L'horari dels dies de mercat, què ha arribat de nou i l'opció de reservar una peça per WhatsApp abans d'acostar-s'hi.\n\n**Un allotjament a la costa.** Les famílies pregunten sempre el mateix: a quina distància és la platja a peu, si hi ha aparcament, si tens bressol, quin dia obres. Amb això contestat, poden reservar amb tu sense passar per cap portal.\n\n**Una empresa que treballa per a la indústria o el port.** Qui et busca és el departament de compres d'una planta. Vol veure quines feines fas, quines certificacions tens, fins on et desplaces i a qui s'ha de trucar en una urgència.",
+          "en": "**A shop in the centre of Reus.** Market-day opening hours, what's just come in and the option to reserve something on WhatsApp before dropping by.\n\n**A place to stay on the coast.** Families always ask the same things: how far the beach is on foot, whether there's parking, whether you have a cot, when you open. With that answered, they can book with you directly instead of through a booking site.\n\n**A company working for the industrial plants or the port.** The person looking for you is in a plant's purchasing department. They want to see what jobs you do, what certifications you hold, how far you travel and who to call in an emergency."
+        }
+      }
+    ],
+    "proceso": [
+      {
+        "titulo": {
+          "es": "Miramos tu calendario",
+          "ca": "Mirem el teu calendari",
+          "en": "We look at your calendar"
+        },
+        "texto": {
+          "es": "Cuándo abres, cuándo llenas y en qué semanas te gustaría llenar.",
+          "ca": "Quan obres, quan omples i quines setmanes t'agradaria omplir.",
+          "en": "When you open, when you're full and which weeks you'd like to fill."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Apunto las preguntas de siempre",
+          "ca": "Apunto les preguntes de sempre",
+          "en": "I note down the usual questions"
+        },
+        "texto": {
+          "es": "Las que contestas por teléfono una y otra vez. De ahí salen los textos.",
+          "ca": "Les que contestes per telèfon una vegada i una altra. D'aquí surten els textos.",
+          "en": "The ones you answer on the phone over and over. That's where the copy comes from."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Te pido fotos",
+          "ca": "Et demano fotos",
+          "en": "I ask you for photos"
+        },
+        "texto": {
+          "es": "Del local, de las viñas, de la gente que trabaja ahí. Es lo único que no puedo hacer a distancia, y en una web así se nota mucho.",
+          "ca": "Del local, de les vinyes, de la gent que hi treballa. És l'única cosa que no puc fer a distància, i en un web així es nota molt.",
+          "en": "Of the premises, the vineyards, the people who work there. It's the one thing I can't do from a distance, and on a website like this it really shows."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Diseño, programo y publico",
+          "ca": "Dissenyo, programo i publico",
+          "en": "I design, code and launch"
+        },
+        "texto": {
+          "es": "Pruebas la web en tu móvil, hacemos los últimos retoques y sale en tu dominio.",
+          "ca": "Proves el web al mòbil, fem els últims retocs i surt al teu domini.",
+          "en": "You try it on your phone, we make the final adjustments and it goes live on your domain."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Una página para cada visita, vino o servicio que quieras que se encuentre",
+        "ca": "Una pàgina per a cada visita, vi o servei que vulguis que es trobi",
+        "en": "A page for each visit, wine or service you want people to find"
+      },
+      {
+        "es": "Portada preparada para cambiar con la temporada",
+        "ca": "Portada preparada per canviar amb la temporada",
+        "en": "A homepage ready to change with the season"
+      },
+      {
+        "es": "Textos en catalán, castellano e inglés",
+        "ca": "Textos en català, castellà i anglès",
+        "en": "Copy in Catalan, Spanish and English"
+      },
+      {
+        "es": "Reservas por formulario o con el sistema que ya uses",
+        "ca": "Reserves per formulari o amb el sistema que ja facis servir",
+        "en": "Bookings through a form or the system you already use"
+      },
+      {
+        "es": "Mapa e indicaciones para llegar, también si estás entre viñas",
+        "ca": "Mapa i indicacions per arribar-hi, també si ets enmig de les vinyes",
+        "en": "A map and directions, even if you're out among the vines"
+      }
+    ],
+    "caso": {
+      "proyecto": "gastrovision-ai",
+      "titulo": {
+        "es": "Una ficha para cada plato: GastroVision AI",
+        "ca": "Una fitxa per a cada plat: GastroVision AI",
+        "en": "An entry for every dish: GastroVision AI"
+      },
+      "texto": {
+        "es": "Para restaurantes creé **GastroVision AI**, una carta digital en la que cada plato tiene su ficha: foto, descripción, maridaje e historia, en hasta diez idiomas. Un vino o un aceite piden lo mismo.\n\nEn ese proyecto decidí que la historia de cada plato tenía que ser cierta. La IA adornaba, así que reescribí sus instrucciones y rehíce las historias que parecían inventadas. Hoy no lo estoy comercializando, pero puedes abrir la carta de ejemplo desde la página del proyecto.",
+        "ca": "Per a restaurants vaig crear **GastroVision AI**, una carta digital on cada plat té la seva fitxa: foto, descripció, maridatge i història, en fins a deu idiomes. Un vi o un oli demanen el mateix.\n\nEn aquell projecte vaig decidir que la història de cada plat havia de ser certa. La IA hi afegia detalls de collita pròpia, així que vaig reescriure les instruccions i vaig refer les històries que semblaven inventades. Avui no l'estic comercialitzant, però pots obrir la carta d'exemple des de la pàgina del projecte.",
+        "en": "I created **GastroVision AI** for restaurants: a digital menu where every dish has its own entry, with a photo, a description, a pairing and its story, in up to ten languages. A wine or an olive oil calls for the same.\n\nOn that project I decided that every dish's story had to be true. The AI was embellishing, so I rewrote its instructions and redid the stories that sounded made up. I'm not selling it at the moment, but you can open the sample menu from the project page."
+      },
+      "enlace": {
+        "es": "Ver las fichas de GastroVision AI",
+        "ca": "Veure les fitxes de GastroVision AI",
+        "en": "See how GastroVision AI presents a dish"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "¿Se puede reservar una cata desde la web?",
+          "ca": "Es pot reservar un tast des del web?",
+          "en": "Can people book a tasting on the website?"
+        },
+        "respuesta": {
+          "es": "Sí. Puede ser un formulario que pida día, número de personas e idioma, o el sistema de reservas que ya tengas, enlazado desde la página de la visita.",
+          "ca": "Sí. Pot ser un formulari que demani dia, nombre de persones i idioma, o el sistema de reserves que ja tinguis, enllaçat des de la pàgina de la visita.",
+          "en": "Yes. It can be a form that asks for the day, the number of people and the language, or the booking system you already have, linked from the page about the visit."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Y dejar una señal para un grupo?",
+          "ca": "I deixar paga i senyal per a un grup?",
+          "en": "And leave a deposit for a group?"
+        },
+        "respuesta": {
+          "es": "Si tu banco o tu sistema de reservas te da un enlace de cobro, lo pongo justo después de elegir el día. Si no, se puede empezar confirmando por teléfono.",
+          "ca": "Si el banc o el sistema de reserves et dona un enllaç de cobrament, el poso just després de triar el dia. Si no, es pot començar confirmant-ho per telèfon.",
+          "en": "If your bank or your booking system gives you a payment link, I put it right after they choose the day. If not, you can start by confirming over the phone."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Hay que rehacer la web cada temporada?",
+          "ca": "S'ha de refer el web cada temporada?",
+          "en": "Does the website have to be redone every season?"
+        },
+        "respuesta": {
+          "es": "No. Se deja preparado qué sale primero en cada época y se cambia lo justo: fechas, menú de grupo, horario. Quién lo cambiará lo acordamos antes de empezar.",
+          "ca": "No. Es deixa preparat què surt primer en cada època i es canvia el mínim: dates, menú de grup, horari. Qui ho canviarà, ho acordem abans de començar.",
+          "en": "No. We set up what comes first at each time of year and change only what's needed: dates, group menu, opening hours. Before we start, we agree who will make those changes."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "Vendo casi todo a distribuidores. ¿Para qué quiero una web?",
+          "ca": "Ho venc gairebé tot a distribuïdors. Per a què vull un web?",
+          "en": "I sell almost everything through distributors. Why would I want a website?"
+        },
+        "respuesta": {
+          "es": "Para ponérselo fácil a quien vende lo que haces: fichas técnicas para descargar, fotos de buena calidad y los textos también en inglés.",
+          "ca": "Per posar-ho fàcil a qui ven el teu producte: fitxes tècniques per descarregar, fotos de bona qualitat i els textos també en anglès.",
+          "en": "To make life easier for the people who sell your product: technical sheets to download, good-quality photos and the copy in English as well."
+        }
+      }
+    ],
+    "proyectos": [
+      "gastrovision-ai"
+    ]
+  },
+  {
+    "id": "diseno-web-girona",
+    "orden": 11,
+    "visible": true,
+    "servicio": "diseno-web",
+    "zona": "catalunya",
+    "areas": [
+      {
+        "tipo": "City",
+        "nombre": "Girona"
+      },
+      {
+        "tipo": "Place",
+        "nombre": "Costa Brava"
+      }
+    ],
+    "cercanas": [
+      "diseno-web-osona",
+      "diseno-web-barcelona"
+    ],
+    "slug": {
+      "es": "diseno-web/girona",
+      "ca": "disseny-web/girona",
+      "en": "web-design/girona"
+    },
+    "nombre": {
+      "es": "Diseño web en Girona y la Costa Brava",
+      "ca": "Disseny web a Girona i la Costa Brava",
+      "en": "Web design in Girona and the Costa Brava"
+    },
+    "lugar": {
+      "es": "Girona y la Costa Brava",
+      "ca": "Girona i la Costa Brava",
+      "en": "Girona and the Costa Brava"
+    },
+    "resumenCorto": {
+      "es": "Webs en los idiomas de tus clientes, de la costa a la Garrotxa.",
+      "ca": "Webs en els idiomes dels teus clients, de la costa a la Garrotxa.",
+      "en": "Websites in your customers' languages, from the coast to La Garrotxa."
+    },
+    "metaTitle": {
+      "es": "Diseño web en Girona y la Costa Brava, en varios idiomas",
+      "ca": "Disseny web a Girona i la Costa Brava, en diversos idiomes",
+      "en": "Multilingual web design in Girona and the Costa Brava"
+    },
+    "descripcion": {
+      "es": "Diseño web en Girona y la Costa Brava para negocios con clientes de aquí y de fuera: cada idioma, con sus páginas y textos pensados para quien los lee.",
+      "ca": "Disseny web a Girona i la Costa Brava per a negocis amb clients d'aquí i de fora: cada idioma, amb pàgines pròpies i textos pensats per a qui els llegeix.",
+      "en": "Web design in Girona and the Costa Brava for businesses with local and foreign customers. Each language gets its own pages and the copy its readers need."
+    },
+    "titulo": {
+      "es": [
+        "Diseño web",
+        "en Girona y la Costa Brava"
+      ],
+      "ca": [
+        "Disseny web",
+        "a Girona i la Costa Brava"
+      ],
+      "en": [
+        "Web design",
+        "in Girona and the Costa Brava"
+      ]
+    },
+    "entradilla": {
+      "es": "Si parte de tus clientes no habla ni catalán ni castellano, la web tiene que contestarles antes de que pregunten. Diseño, escribo y programo páginas web para negocios de Girona, la Costa Brava, el Empordà y la Garrotxa. Trabajo a distancia, desde Oliana y Vic.",
+      "ca": "Si una part dels teus clients no parla ni català ni castellà, el web els ha de contestar abans que preguntin. Dissenyo, escric i programo pàgines web per a negocis de Girona, la Costa Brava, l'Empordà i la Garrotxa. Treballo a distància, des d'Oliana i Vic.",
+      "en": "If some of your customers speak neither Catalan nor Spanish, your website has to answer them before they ask. I design, write and code websites for businesses in Girona, the Costa Brava, Empordà and La Garrotxa. I work remotely from Oliana and Vic."
+    },
+    "bloques": [
+      {
+        "titulo": {
+          "es": "Traducir es decidir qué explicas",
+          "ca": "Traduir és decidir què expliques",
+          "en": "Translating means deciding what to explain"
+        },
+        "texto": {
+          "es": "A un cliente de Girona no hay que contarle qué es un suquet ni a qué hora cierra la cocina. A quien viene de Francia o de Inglaterra, sí. Cuando una web se limita a cambiar las palabras de idioma, falta justo lo que un vecino da por sabido: a qué hora se cena, qué días son festivos, si hay que reservar. Por eso preparo cada versión pensando en quien la va a leer.",
+          "ca": "A un client de Girona no cal explicar-li què és un suquet ni a quina hora tanca la cuina. A qui ve de França o d'Anglaterra, sí. Quan un web es limita a canviar les paraules d'idioma, hi falta justament el que un veí dona per sabut: a quina hora se sopa, quins dies són festius, si cal reservar. Per això preparo cada versió pensant en qui l'ha de llegir.",
+          "en": "You don't need to tell a customer from Girona that suquet is a fish stew or what time the kitchen closes. Someone visiting from France or England does need to know. When a website simply swaps the words into another language, it leaves out exactly what locals take for granted: when dinner is served, which days are public holidays, whether you need to book. That's why I prepare each version for the people who'll read it."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Dónde se nota",
+          "ca": "On es nota",
+          "en": "Where it makes a difference"
+        },
+        "texto": {
+          "es": "**Cerca de la frontera.** Quien baja de Francia a comprar a Figueres quiere saber si abres un festivo que en su país no lo es, dónde se aparca y hasta qué hora estás.\n\n**Con las bicis.** Los ciclistas que vienen a entrenar a Girona preguntan cosas muy concretas: talla, fechas, dónde dejar la maleta de la bici. Un formulario en inglés que lo pida todo de una vez te ahorra tres correos con cada uno.\n\n**En un taller de La Bisbal.** Para vender cerámica fuera no hace falta traducir la web entera. Pueden bastar tres páginas en francés: qué haces, cómo embalas una pieza para que llegue entera y cuándo se puede visitar el taller.\n\n**En el Barri Vell.** Un restaurante puede tener una página que vuelva cada año para las fiestas de la ciudad, con el horario, el menú y las reservas de esos días.",
+          "ca": "**A prop de la frontera.** Qui baixa de França a comprar a Figueres vol saber si obres un festiu que a casa seva no ho és, on s'aparca i fins a quina hora hi ets.\n\n**Amb les bicis.** Els ciclistes que venen a entrenar a Girona pregunten coses molt concretes: talla, dates, on poden deixar la maleta de la bici. Un formulari en anglès que ho demani tot d'un cop t'estalvia tres correus amb cadascun.\n\n**En un taller de la Bisbal.** Per vendre ceràmica a fora no cal traduir el web sencer. Poden bastar tres pàgines en francès: què fas, com embales una peça perquè arribi sencera i quan es pot visitar el taller.\n\n**Al Barri Vell.** Un restaurant pot tenir una pàgina que torni cada any per a les festes de la ciutat, amb l'horari, el menú i les reserves d'aquells dies.",
+          "en": "**Near the border.** People who drive down from France to shop in Figueres want to know whether you're open on public holidays they don't have back home, where to park and how late you stay open.\n\n**With the bikes.** Cyclists who come to train in Girona ask very specific questions: frame size, dates, where to leave the bike case. A form in English that asks for everything at once saves you both three emails.\n\n**In a workshop in La Bisbal.** You don't need to translate your whole site to sell ceramics abroad. Three pages in French may be enough: what you make, how you pack a piece so it arrives in one piece, and when the workshop can be visited.\n\n**In the Barri Vell.** A restaurant in the old town can have a page that comes back every year for the city's festivals, with the opening hours, menu and bookings for those days."
+        }
+      },
+      {
+        "titulo": {
+          "es": "Y el cliente de casa",
+          "ca": "I el client de casa",
+          "en": "And your local customers"
+        },
+        "texto": {
+          "es": "En invierno, cuando buena parte de la costa baja la persiana, quien te compra es quien vive allí todo el año. Quiere la web en catalán, que vaya al grano y le diga si abres. Que un hotel hable cinco idiomas sirve de poco si el vecino no encuentra el teléfono para reservar una mesa.",
+          "ca": "A l'hivern, quan bona part de la costa abaixa la persiana, qui et compra és qui hi viu tot l'any. Vol el web en català, que vagi per feina i li digui si obres. Que un hotel parli cinc idiomes serveix de poc si el veí no troba el telèfon per reservar taula.",
+          "en": "In winter, when much of the coast pulls down its shutters, your customers are the people who live there all year. They want the site in Catalan, straight to the point, telling them whether you're open. A hotel that speaks five languages isn't much use if the neighbours can't find the number to book a table."
+        }
+      }
+    ],
+    "incluye": [
+      {
+        "es": "Catalán, castellano e inglés escritos por mí, y sitio para añadir más",
+        "ca": "Català, castellà i anglès escrits per mi, i lloc per afegir-n'hi més",
+        "en": "Catalan, Spanish and English written by me, with room for more"
+      },
+      {
+        "es": "Etiquetas de idioma para que Google enseñe a cada persona su versión",
+        "ca": "Etiquetes d'idioma perquè Google ensenyi a cadascú la seva versió",
+        "en": "Language tags so Google shows each person their version"
+      },
+      {
+        "es": "Horarios de temporada y festivos a la vista en todos los idiomas",
+        "ca": "Horaris de temporada i festius a la vista en tots els idiomes",
+        "en": "Seasonal and holiday opening hours in plain view in every language"
+      },
+      {
+        "es": "Páginas para las fiestas y campañas que se repiten cada año, siempre en la misma dirección",
+        "ca": "Pàgines per a les festes i campanyes que es repeteixen cada any, sempre a la mateixa adreça",
+        "en": "Pages for festivals and campaigns that repeat every year, always at the same address"
+      },
+      {
+        "es": "Analítica con consentimiento de cookies, para ver qué idiomas se usan más",
+        "ca": "Analítica amb consentiment de galetes, per veure quins idiomes es fan servir més",
+        "en": "Analytics with cookie consent, to see which languages are used most"
+      }
+    ],
+    "caso": {
+      "proyecto": "gastrovision-ai",
+      "titulo": {
+        "es": "Diez idiomas en una carta, tres en esta web",
+        "ca": "Deu idiomes en una carta, tres en aquest web",
+        "en": "Ten languages on a menu, three on this website"
+      },
+      "texto": {
+        "es": "Los dos ejemplos son míos y resuelven el idioma de manera distinta. En **GastroVision AI**, la carta digital que desarrollé, la IA explica cada plato en el idioma original y después lo traduce: hasta diez idiomas, para textos cortos que cambian a menudo.\n\nEn la web que estás leyendo hay solo tres, porque una web tiene que convencer y ahí cada frase cuenta. Cambia de idioma arriba y compáralos.",
+        "ca": "Tots dos exemples són meus i resolen l'idioma de manera diferent. A **GastroVision AI**, la carta digital que vaig desenvolupar, la IA explica cada plat en l'idioma original i després el tradueix: fins a deu idiomes, per a textos curts que canvien sovint.\n\nAl web que estàs llegint n'hi ha només tres, perquè un web ha de convèncer i aquí cada frase compta. Canvia d'idioma a dalt i compara'ls.",
+        "en": "Both examples are mine, and they deal with language differently. In **GastroVision AI**, the digital menu I developed, the AI explains each dish in the original language and then translates it: up to ten languages, for short texts that change often.\n\nThe website you're reading has only three, because a website has to persuade and every sentence counts. Switch languages at the top and compare them."
+      },
+      "enlace": {
+        "es": "Ver cómo traduce GastroVision AI",
+        "ca": "Veure com tradueix GastroVision AI",
+        "en": "See how GastroVision AI translates a menu"
+      }
+    },
+    "faq": [
+      {
+        "pregunta": {
+          "es": "¿No basta con un traductor automático?",
+          "ca": "No n'hi ha prou amb un traductor automàtic?",
+          "en": "Isn't an automatic translator enough?"
+        },
+        "respuesta": {
+          "es": "Un botón de traducir ayuda a quien ya ha entrado en tu web, pero no crea páginas que Google pueda enseñar en francés o en inglés. Para que te encuentren en otro idioma, lo seguro es tener páginas en ese idioma.",
+          "ca": "Un botó de traduir ajuda qui ja ha entrat al teu web, però no crea pàgines que Google pugui ensenyar en francès o en anglès. Perquè et trobin en un altre idioma, el més segur és tenir pàgines en aquell idioma.",
+          "en": "A translate button helps people who are already on your website, but it doesn't create pages Google can show in French or English. To be found in another language, the reliable way is to have pages in that language."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿En cuántos idiomas la hago?",
+          "ca": "En quants idiomes l'he de fer?",
+          "en": "How many languages should I have?"
+        },
+        "respuesta": {
+          "es": "En los que puedas contestar. Una página en alemán pierde la gracia si después nadie entiende el correo que llega.",
+          "ca": "En els que puguis contestar. Una pàgina en alemany perd la gràcia si després ningú no entén el correu que arriba.",
+          "en": "As many as you can reply in. A page in German loses its point if nobody understands the email that comes in afterwards."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Puedo empezar con dos y añadir otro más adelante?",
+          "ca": "Puc començar amb dos i afegir-ne un altre més endavant?",
+          "en": "Can I start with two and add another later?"
+        },
+        "respuesta": {
+          "es": "Sí, y suele ser lo más sensato. Los correos que recibes y las visitas de la web te dirán cuál es el tercero.",
+          "ca": "Sí, i sol ser el més assenyat. Els correus que rebis i les visites del web et diran quin és el tercer.",
+          "en": "Yes, and it's usually the sensible thing to do. The emails you get and the visits to the site will tell you which one comes third."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Quién escribe los idiomas que tú no dominas?",
+          "ca": "Qui escriu els idiomes que tu no domines?",
+          "en": "Who writes the copy in languages you don't speak?"
+        },
+        "respuesta": {
+          "es": "Un traductor o alguien de tu equipo. Yo le paso los textos con una nota de qué quiere decir cada parte y dónde va, para que no traduzca a ciegas.",
+          "ca": "Un traductor o algú del teu equip. Jo li passo els textos amb una nota de què vol dir cada part i on va, perquè no tradueixi a cegues.",
+          "en": "A translator or someone on your team. I give them the copy with a note on what each part means and where it goes, so they aren't translating blind."
+        }
+      },
+      {
+        "pregunta": {
+          "es": "¿Y si todos mis clientes son de aquí?",
+          "ca": "I si tots els meus clients són d'aquí?",
+          "en": "What if all my customers are local?"
+        },
+        "respuesta": {
+          "es": "Entonces, catalán y castellano, y el esfuerzo a otra cosa: buenas fotos, una página por servicio y la ficha de Google al día.",
+          "ca": "Doncs català i castellà, i l'esforç en una altra cosa: bones fotos, una pàgina per servei i la fitxa de Google al dia.",
+          "en": "Then Catalan and Spanish will do, and your effort is better spent elsewhere: good photos, a page for each service and an up-to-date Google listing."
+        }
+      }
+    ],
+    "proyectos": [
+      "gastrovision-ai"
+    ]
+  }
+]

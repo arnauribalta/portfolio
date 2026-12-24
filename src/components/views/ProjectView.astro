@@ -11,7 +11,7 @@ import NeuralGraph from "../NeuralGraph.astro";
 import Carousel from "../Carousel.astro";
 import Icon from "../Icon.astro";
 import ContactCta from "../ContactCta.astro";
-import { getProjects, getServicesForProject, projectName, site, type Project } from "../../lib/content";
+import { getLandings, getProjects, getServicesForProject, projectName, site, type Project } from "../../lib/content";
 import { getAsset } from "../../lib/images";
 import { alternatesFor, routePath, sectionHref, t, tMaybe, type Lang } from "../../lib/i18n";
 import { PERSON_ID, absUrl, breadcrumbNode, homeCrumb } from "../../lib/schema";
@@ -79,8 +79,13 @@ const ogImage = cover
     }
   : undefined;
 
-// Servicios que usan este proyecto como caso (enlaces internos) y datos estructurados
-const relatedServices = getServicesForProject(project.slug);
+// Servicios que citan este proyecto y páginas de servicio + lugar que lo explican como caso
+const relatedServices = [
+  ...getServicesForProject(project.slug).map((page) => ({ page, name: "service" as const })),
+  ...getLandings()
+    .filter((page) => page.caso?.proyecto === project.slug)
+    .map((page) => ({ page, name: "landing" as const })),
+];
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
@@ -298,9 +303,9 @@ const jsonLd = {
           <nav class="related" aria-label={t(site.services.relatedTitle, lang)}>
             <p class="label">{t(site.services.relatedTitle, lang)}</p>
             <ul role="list">
-              {relatedServices.map((service) => (
+              {relatedServices.map(({ page, name }) => (
                 <li>
-                  <a href={routePath({ name: "service", id: service.id }, lang)}>{t(service.nombre, lang)}</a>
+                  <a href={routePath({ name, id: page.id }, lang)}>{t(page.nombre, lang)}</a>
                 </li>
               ))}
             </ul>

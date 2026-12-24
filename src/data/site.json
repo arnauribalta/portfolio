@@ -584,6 +584,26 @@
       "ca": "Zones on treballo",
       "en": "Areas I work in"
     },
+    "landingsTitle": {
+      "es": "Este servicio en tu zona",
+      "ca": "Aquest servei a la teva zona",
+      "en": "This service in your area"
+    },
+    "relatedPagesTitle": {
+      "es": "Páginas relacionadas",
+      "ca": "Pàgines relacionades",
+      "en": "Related pages"
+    },
+    "processTitle": {
+      "es": "Cómo trabajo",
+      "ca": "Com treballo",
+      "en": "How I work"
+    },
+    "faqTitle": {
+      "es": "Preguntas frecuentes",
+      "ca": "Preguntes freqüents",
+      "en": "Frequently asked questions"
+    },
     "labels": {
       "service": {
         "es": "Servicio",
@@ -600,6 +620,11 @@
       "es": "Qué incluye",
       "ca": "Què inclou",
       "en": "What's included"
+    },
+    "landingIncludesTitle": {
+      "es": "Qué puede incluir",
+      "ca": "Què pot incloure",
+      "en": "What it can include"
     },
     "servicesTitle": {
       "es": "Servicios",

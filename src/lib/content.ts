@@ -8,6 +8,7 @@ import projectsJson from "../data/projects.json";
 import educationJson from "../data/education.json";
 import skillsJson from "../data/skills.json";
 import servicesJson from "../data/services.json";
+import landingsJson from "../data/landings.json";
 
 // ───────────── Esquemas
 
@@ -85,13 +86,19 @@ const SiteSchema = z.strictObject({
     ),
   }),
   projects: z.strictObject({ intro: L, cta: L }),
-  // Sección «Servicios» de la portada y textos fijos de las páginas de servicio y de zona
+  // Sección «Servicios» de la portada y textos fijos de las páginas de servicio, de zona y de lugar
   services: z.strictObject({
     intro: L,
     cta: L,
     zonesTitle: L,
+    // landingsTitle: páginas por lugar de un servicio; relatedPagesTitle: enlaces de una página por lugar
+    landingsTitle: L,
+    relatedPagesTitle: L,
+    processTitle: L,
+    faqTitle: L,
     labels: z.strictObject({ service: L, zone: L }),
     includesTitle: L,
+    landingIncludesTitle: L,
     servicesTitle: L,
     projectsTitle: L,
     relatedTitle: L,
@@ -223,14 +230,16 @@ const SkillsSchema = z.strictObject({
   idiomas: z.array(z.strictObject({ idioma: L, nivel: L })),
 });
 
-const LSlug = z.strictObject({ es: Slug, ca: Slug, en: Slug });
-/** Página de servicio o de zona. Las zonas llevan `area` (datos estructurados) y no usan `incluye`. */
+/** Lugar de los datos estructurados (`areaServed`). */
+const Area = z.strictObject({ tipo: z.enum(["AdministrativeArea", "City", "Country", "Place"]), nombre: z.string().min(1) });
+/** Página de servicio o de zona. Las zonas llevan `area` y no usan `incluye`. En los textos, una línea en
+    blanco separa párrafos. `caso` es el proyecto que se explica en la página. */
 const ServicePageSchema = z.strictObject({
   id: Slug,
   orden: z.number(),
   visible: z.boolean(),
-  area: z.strictObject({ tipo: z.enum(["AdministrativeArea", "Country"]), nombre: z.string().min(1) }).optional(),
-  slug: LSlug,
+  area: Area.optional(),
+  slug: z.strictObject({ es: Slug, ca: Slug, en: Slug }),
   nombre: L,
   resumenCorto: L,
   metaTitle: L,
@@ -238,10 +247,25 @@ const ServicePageSchema = z.strictObject({
   titulo: LTitle,
   entradilla: L,
   bloques: z.array(z.strictObject({ titulo: L, texto: L })),
+  proceso: z.array(z.strictObject({ titulo: L, texto: L })).min(1).optional(),
   incluye: z.array(L),
+  caso: z.strictObject({ proyecto: Slug, titulo: L, texto: L, enlace: L }).optional(),
+  faq: z.array(z.strictObject({ pregunta: L, respuesta: L })).min(1).optional(),
   proyectos: z.array(Slug),
 });
 const ServicesSchema = z.strictObject({ servicios: z.array(ServicePageSchema), zonas: z.array(ServicePageSchema) });
+
+const RoutePath = z.string().regex(/^[a-z0-9-]+(?:\/[a-z0-9-]+)*$/, "debe ir en kebab-case, sin barra inicial ni final");
+/** Página de servicio + lugar: `slug` es la ruta después de /servicios/ y `lugar`, su miga de pan. La
+    enlazan su `servicio` y su `zona`, y ella enlaza las páginas `cercanas` (por id). */
+const LandingSchema = ServicePageSchema.omit({ area: true, slug: true }).extend({
+  slug: z.strictObject({ es: RoutePath, ca: RoutePath, en: RoutePath }),
+  servicio: Slug,
+  zona: Slug,
+  areas: z.array(Area).min(1),
+  lugar: L,
+  cercanas: z.array(Slug),
+});
 
 // ───────────── Validación
 
@@ -281,6 +305,7 @@ export const education = load(EducationSchema, educationJson, "education.json");
 export const skills = load(SkillsSchema, skillsJson, "skills.json");
 
 const servicePages = load(ServicesSchema, servicesJson, "services.json");
+const landings = load(z.array(LandingSchema), landingsJson, "landings.json");
 
 const slugs = projects.map((p) => p.slug);
 const duplicated = slugs.filter((slug, i) => slugs.indexOf(slug) !== i);
@@ -288,18 +313,37 @@ if (duplicated.length) {
   throw new Error(`src/data/projects.json: slug repetido (${duplicated.join(", ")})`);
 }
 
-for (const page of [...servicePages.servicios, ...servicePages.zonas]) {
-  const unknown = page.proyectos.filter((slug) => !slugs.includes(slug));
-  if (unknown.length) {
-    throw new Error(`src/data/services.json: "${page.id}" enlaza proyectos que no existen (${unknown.join(", ")})`);
-  }
+for (const page of [...servicePages.servicios, ...servicePages.zonas, ...landings]) {
+  const unknown = [...page.proyectos, ...(page.caso ? [page.caso.proyecto] : [])].filter((slug) => !slugs.includes(slug));
+  if (unknown.length) throw new Error(`src/data: "${page.id}" enlaza proyectos que no existen (${unknown.join(", ")})`);
 }
+
+for (const [file, pages] of [
+  ["services.json", servicePages.servicios],
+  ["services.json", servicePages.zonas],
+  ["landings.json", landings],
+] as const) {
+  const ids = pages.map((page) => page.id);
+  const repeated = ids.filter((id, i) => ids.indexOf(id) !== i);
+  if (repeated.length) throw new Error(`src/data/${file}: id repetido (${repeated.join(", ")})`);
+}
+
+landings.forEach((page) => {
+  const fail = (problem: string) => {
+    throw new Error(`src/data/landings.json: "${page.id}" ${problem}`);
+  };
+  const exists = servicePages.servicios.some((s) => s.id === page.servicio) && servicePages.zonas.some((z) => z.id === page.zona);
+  if (!exists) fail("necesita un servicio y una zona que existan");
+  const unknown = page.cercanas.filter((id) => id === page.id || !landings.some((p) => p.id === id));
+  if (unknown.length) fail(`tiene en "cercanas" páginas que no existen o a sí misma (${unknown.join(", ")})`);
+});
 
 // ───────────── Tipos y helpers
 
 export type Site = z.infer<typeof SiteSchema>;
 export type Project = z.infer<typeof ProjectSchema>;
 export type ServicePage = z.infer<typeof ServicePageSchema>;
+export type LandingPage = z.infer<typeof LandingSchema>;
 export type ExperienceEntry = z.infer<typeof ExperienceSchema>[number];
 export type ImageRefData = z.infer<typeof ImageRef>;
 
@@ -324,7 +368,13 @@ export function getZones(): ServicePage[] {
   return servicePages.zonas.filter((z) => z.visible).sort(byOrder);
 }
 
-/** Servicios que citan un proyecto como caso. */
+/** Páginas de servicio + lugar visibles, por `orden`. Si se oculta su servicio, se ocultan con él. */
+export function getLandings(): LandingPage[] {
+  const services = getServices().map((s) => s.id);
+  return landings.filter((p) => p.visible && services.includes(p.servicio)).sort(byOrder);
+}
+
+/** Servicios que citan un proyecto (campo `proyectos`). */
 export function getServicesForProject(slug: string): ServicePage[] {
   return getServices().filter((s) => s.proyectos.includes(slug));
 }

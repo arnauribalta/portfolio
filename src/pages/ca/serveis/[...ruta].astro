@@ -1,0 +1,13 @@
+---
+// Páginas de servicio + lugar (src/data/landings.json)
+import type { GetStaticPaths } from "astro";
+import ServiceView from "../../../components/views/ServiceView.astro";
+import { getLandings, type LandingPage } from "../../../lib/content";
+
+export const getStaticPaths = (() =>
+  getLandings().map((page) => ({ params: { ruta: page.slug.ca }, props: { page } }))) satisfies GetStaticPaths;
+
+const { page } = Astro.props as { page: LandingPage };
+---
+
+<ServiceView lang="ca" kind="landing" page={page} />

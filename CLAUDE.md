@@ -22,6 +22,7 @@ Web personal que hace de CV: arnauribaltamarot.com. Astro estático, trilingüe 
 | `/proyectos/<slug>/` | `/ca/projectes/<slug>/` | `/en/projects/<slug>/` |
 | `/privacidad/` | `/ca/privacitat/` | `/en/privacy/` |
 | `/servicios/<slug>/` | `/ca/serveis/<slug>/` | `/en/services/<slug>/` |
+| `/servicios/<servicio>/<lugar>/` | `/ca/serveis/<servei>/<lloc>/` | `/en/services/<service>/<place>/` |
 | `/zonas/<slug>/` | `/ca/zones/<slug>/` | `/en/areas/<slug>/` |
 
 Las equivalencias están en `src/lib/i18n.ts`. Los textos legales están en las propias páginas de privacidad.
@@ -35,8 +36,11 @@ Las equivalencias están en `src/lib/i18n.ts`. Los textos legales están en las 
 ## Servicios y zonas (SEO local)
 - Las páginas de servicio y de zona viven en `src/data/services.json` (`servicios` y `zonas`). Cada una tiene un `id` fijo y un `slug` por idioma; `metaTitle`, `descripcion` y `titulo` (H1) llevan el servicio y la zona que se quiere posicionar.
 - `proyectos` enlaza los casos reales: la página del servicio los muestra y cada proyecto enlaza de vuelta a sus servicios.
-- Las zonas llevan `area`, que alimenta `areaServed` en los datos estructurados de la home (`businessNode`, en `src/lib/schema.ts`).
-- No crees una página por cada combinación servicio × zona ni inventes clientes o casos en una zona: solo lo que ya consta en los proyectos y la trayectoria.
+- Las zonas llevan `area`, que alimenta `areaServed` en los datos estructurados de la home (`businessNode`, en `src/lib/schema.ts`). Su `metaTitle` apunta a «marketing digital + lugar», para no competir con las páginas de «diseño web + lugar».
+- Las páginas de servicio + lugar viven en `src/data/landings.json`: `slug` es la ruta después de `/servicios/`; `servicio` y `zona` deciden desde qué páginas se enlazan; `areas` son los lugares de sus datos estructurados, y `cercanas`, las páginas vecinas que enlaza. Si se oculta el servicio, se ocultan con él. En la página de su zona sustituyen a la tarjeta del servicio general si una de sus `areas` es la misma que la de la zona (mismo `tipo` y `nombre`). Cada proyecto enlaza las páginas de lugar que lo explican en `caso`.
+- La página general del servicio (`/servicios/diseno-web/`) es la de toda Cataluña: no crees otra.
+- No generes una por cada combinación servicio × zona. Cada una necesita la aprobación de Arnau y texto propio (500-800 palabras) sobre las necesidades de ese lugar; si acaba diciendo lo mismo que el servicio o la zona, no se publica.
+- No inventes clientes o casos en una zona: solo lo que ya consta en los proyectos y la trayectoria. Del lugar, geografía y lo que necesitan sus negocios; días de mercado, ferias, leyes o cifras, solo si los da Arnau.
 
 ## Fechas del sitemap
 - El `<lastmod>` de cada página sale de `src/data/lastmod.json`, que guarda la huella de su contenido y el día en que cambió. Lo actualiza `npm run build` en local (`src/lib/lastmod.ts`): súbelo en el mismo commit que el cambio y no lo edites a mano.

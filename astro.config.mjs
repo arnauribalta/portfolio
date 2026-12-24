@@ -8,6 +8,7 @@ const lastmodDates = new Map();
 
 export default defineConfig({
   site: SITE,
+  prerenderConflictBehavior: "error", // dos páginas con la misma ruta detienen el build
   i18n: {
     defaultLocale: "es",
     locales: ["es", "ca", "en"],

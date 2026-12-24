@@ -1,11 +1,11 @@
 {
   "/": {
     "fecha": "2026-12-24",
-    "huella": "76fb571e44f4833b"
+    "huella": "c248e1563dfeb673"
   },
   "/ca/": {
     "fecha": "2026-12-24",
-    "huella": "7286d26802d2af0c"
+    "huella": "a8e6b64ee6087bab"
   },
   "/ca/privacitat/": {
     "fecha": "2026-11-02",
@@ -13,19 +13,19 @@
   },
   "/ca/projectes/ao2-solutions/": {
     "fecha": "2026-12-24",
-    "huella": "b44698d497116bd4"
+    "huella": "dd833e8aa8b53678"
   },
   "/ca/projectes/gastrovision-ai/": {
     "fecha": "2026-12-24",
-    "huella": "456b2c06492755fb"
+    "huella": "478df4b234c61952"
   },
   "/ca/projectes/padel-noguera/": {
     "fecha": "2026-12-24",
-    "huella": "2d424f88b6565361"
+    "huella": "80471401debf1a5d"
   },
   "/ca/projectes/ribalta-obra-ia/": {
     "fecha": "2026-12-24",
-    "huella": "a875e08c02091417"
+    "huella": "f79477d29966922f"
   },
   "/ca/projectes/segundo-cerebro/": {
     "fecha": "2026-12-24",
@@ -33,19 +33,63 @@
   },
   "/ca/serveis/automatitzacio-ia/": {
     "fecha": "2026-12-24",
-    "huella": "a98a04c8b12c4efa"
+    "huella": "ab6e6ade943089ca"
   },
   "/ca/serveis/disseny-web/": {
     "fecha": "2026-12-24",
-    "huella": "75980858ac7165a9"
+    "huella": "6a70cd7390d68de6"
+  },
+  "/ca/serveis/disseny-web/andorra/": {
+    "fecha": "2026-12-24",
+    "huella": "a6f059ad2d3244cc"
+  },
+  "/ca/serveis/disseny-web/barcelona/": {
+    "fecha": "2026-12-24",
+    "huella": "5a2cc3aaa67b3d38"
+  },
+  "/ca/serveis/disseny-web/cerdanya/": {
+    "fecha": "2026-12-24",
+    "huella": "98b02cb57cdb7818"
+  },
+  "/ca/serveis/disseny-web/girona/": {
+    "fecha": "2026-12-24",
+    "huella": "274f272e7fad0419"
+  },
+  "/ca/serveis/disseny-web/la-seu-urgell/": {
+    "fecha": "2026-12-24",
+    "huella": "2a9564d7a28bbdb1"
+  },
+  "/ca/serveis/disseny-web/lleida/": {
+    "fecha": "2026-12-24",
+    "huella": "6581902f7e9a4527"
+  },
+  "/ca/serveis/disseny-web/noguera/": {
+    "fecha": "2026-12-24",
+    "huella": "418cdd84caa31e69"
+  },
+  "/ca/serveis/disseny-web/osona/": {
+    "fecha": "2026-12-24",
+    "huella": "80372fa5828f1f27"
+  },
+  "/ca/serveis/disseny-web/segarra/": {
+    "fecha": "2026-12-24",
+    "huella": "645d5f0a9130c1cb"
+  },
+  "/ca/serveis/disseny-web/solsones/": {
+    "fecha": "2026-12-24",
+    "huella": "9f33f80d071a7806"
+  },
+  "/ca/serveis/disseny-web/tarragona/": {
+    "fecha": "2026-12-24",
+    "huella": "6360b15d3883d615"
   },
   "/ca/serveis/publicitat-online/": {
     "fecha": "2026-12-24",
-    "huella": "54d627d2b0e33e1d"
+    "huella": "b5e4721e0dc9fe9e"
   },
   "/ca/serveis/xarxes-socials/": {
     "fecha": "2026-12-24",
-    "huella": "dc560c022ab2a45e"
+    "huella": "2bece8710be5edc3"
   },
   "/ca/sobre-mi/": {
     "fecha": "2026-12-24",
@@ -53,31 +97,31 @@
   },
   "/ca/zones/alt-urgell/": {
     "fecha": "2026-12-24",
-    "huella": "99471155d97b77a6"
+    "huella": "69fc918ac37fd086"
   },
   "/ca/zones/andorra/": {
     "fecha": "2026-12-24",
-    "huella": "2bc432cedc9c0b35"
+    "huella": "99eebac339344e3f"
   },
   "/ca/zones/catalunya/": {
     "fecha": "2026-12-24",
-    "huella": "dab3581ad224d071"
+    "huella": "34a131ae9e2c89d6"
   },
   "/ca/zones/cerdanya/": {
     "fecha": "2026-12-24",
-    "huella": "5852289b3762da42"
+    "huella": "131b67e331895577"
   },
   "/ca/zones/lleida/": {
     "fecha": "2026-12-24",
-    "huella": "54d4203035833d97"
+    "huella": "a0df3553cb30aa55"
   },
   "/ca/zones/osona/": {
     "fecha": "2026-12-24",
-    "huella": "b351c95e2073ff52"
+    "huella": "da0fb17de6026113"
   },
   "/en/": {
     "fecha": "2026-12-24",
-    "huella": "1f346d119092f4d9"
+    "huella": "732053ad42ffd939"
   },
   "/en/about/": {
     "fecha": "2026-12-24",
@@ -85,27 +129,27 @@
   },
   "/en/areas/alt-urgell/": {
     "fecha": "2026-12-24",
-    "huella": "22fee03a761b2824"
+    "huella": "f865e80c96eb73e7"
   },
   "/en/areas/andorra/": {
     "fecha": "2026-12-24",
-    "huella": "00553f6f1d6bb5f0"
+    "huella": "2980dd8bc3a73104"
   },
   "/en/areas/catalonia/": {
     "fecha": "2026-12-24",
-    "huella": "5ae6803ea1f13ed2"
+    "huella": "730348e0a5b2ff72"
   },
   "/en/areas/cerdanya/": {
     "fecha": "2026-12-24",
-    "huella": "7e8c4464f1b5db8e"
+    "huella": "7caa0dd0f82fc639"
   },
   "/en/areas/lleida/": {
     "fecha": "2026-12-24",
-    "huella": "1c087536ddbccad2"
+    "huella": "04942fa5c4d85c6f"
   },
   "/en/areas/osona/": {
     "fecha": "2026-12-24",
-    "huella": "d635446acc72d714"
+    "huella": "d6d54dfda9a76aa9"
   },
   "/en/privacy/": {
     "fecha": "2026-11-02",
@@ -113,19 +157,19 @@
   },
   "/en/projects/ao2-solutions/": {
     "fecha": "2026-12-24",
-    "huella": "d8db5e23adbbdbef"
+    "huella": "4345549211fb2037"
   },
   "/en/projects/gastrovision-ai/": {
     "fecha": "2026-12-24",
-    "huella": "ccebda8a8fe2a789"
+    "huella": "e88e36653cb76369"
   },
   "/en/projects/padel-noguera/": {
     "fecha": "2026-12-24",
-    "huella": "cea944996b4120d5"
+    "huella": "951c2cb9af88b290"
   },
   "/en/projects/ribalta-obra-ia/": {
     "fecha": "2026-12-24",
-    "huella": "ba5542e1069288e5"
+    "huella": "b7d577d53a911ff4"
   },
   "/en/projects/segundo-cerebro/": {
     "fecha": "2026-12-24",
@@ -133,19 +177,63 @@
   },
   "/en/services/ai-automation/": {
     "fecha": "2026-12-24",
-    "huella": "9e27c4d15c2ef8f8"
+    "huella": "89aac4f97c395eaf"
   },
   "/en/services/online-advertising/": {
     "fecha": "2026-12-24",
-    "huella": "134421ca0d2a2389"
+    "huella": "d751589ccad24bff"
   },
   "/en/services/social-media/": {
     "fecha": "2026-12-24",
-    "huella": "439ca359059d9614"
+    "huella": "25d8ebd45e7dabc7"
   },
   "/en/services/web-design/": {
     "fecha": "2026-12-24",
-    "huella": "8edf7b25f5219e94"
+    "huella": "6f80261c5335332f"
+  },
+  "/en/services/web-design/andorra/": {
+    "fecha": "2026-12-24",
+    "huella": "2f24e49d3793daa1"
+  },
+  "/en/services/web-design/barcelona/": {
+    "fecha": "2026-12-24",
+    "huella": "15257408f442d430"
+  },
+  "/en/services/web-design/cerdanya/": {
+    "fecha": "2026-12-24",
+    "huella": "81da04c400ede116"
+  },
+  "/en/services/web-design/girona/": {
+    "fecha": "2026-12-24",
+    "huella": "0c602f3b1581aded"
+  },
+  "/en/services/web-design/la-seu-urgell/": {
+    "fecha": "2026-12-24",
+    "huella": "39955c390d172289"
+  },
+  "/en/services/web-design/lleida/": {
+    "fecha": "2026-12-24",
+    "huella": "84a9329a3cd7ab87"
+  },
+  "/en/services/web-design/noguera/": {
+    "fecha": "2026-12-24",
+    "huella": "61990459efcb6b0a"
+  },
+  "/en/services/web-design/osona/": {
+    "fecha": "2026-12-24",
+    "huella": "b223d8ecadabbb65"
+  },
+  "/en/services/web-design/segarra/": {
+    "fecha": "2026-12-24",
+    "huella": "85a41bc07b0e8e15"
+  },
+  "/en/services/web-design/solsones/": {
+    "fecha": "2026-12-24",
+    "huella": "d658470efbb138ac"
+  },
+  "/en/services/web-design/tarragona/": {
+    "fecha": "2026-12-24",
+    "huella": "75808634311cb304"
   },
   "/privacidad/": {
     "fecha": "2026-11-02",
@@ -153,19 +241,19 @@
   },
   "/proyectos/ao2-solutions/": {
     "fecha": "2026-12-24",
-    "huella": "ef5cfeec383b14d3"
+    "huella": "722395d611590590"
   },
   "/proyectos/gastrovision-ai/": {
     "fecha": "2026-12-24",
-    "huella": "25d6145b1f6b314a"
+    "huella": "f203d34a7ca67a42"
   },
   "/proyectos/padel-noguera/": {
     "fecha": "2026-12-24",
-    "huella": "0f03bd81aba9a449"
+    "huella": "4ff98e8fbd003bcd"
   },
   "/proyectos/ribalta-obra-ia/": {
     "fecha": "2026-12-24",
-    "huella": "79492c15dad34b37"
+    "huella": "9ce62278c7c7f8e8"
   },
   "/proyectos/segundo-cerebro/": {
     "fecha": "2026-12-24",
@@ -173,19 +261,63 @@
   },
   "/servicios/automatizacion-ia/": {
     "fecha": "2026-12-24",
-    "huella": "dd3e30e486657adf"
+    "huella": "7d7f957d56f1ad8a"
   },
   "/servicios/diseno-web/": {
     "fecha": "2026-12-24",
-    "huella": "47bb19eda2a24420"
+    "huella": "11c54729ba8ad317"
+  },
+  "/servicios/diseno-web/andorra/": {
+    "fecha": "2026-12-24",
+    "huella": "3c7d760f778960f7"
+  },
+  "/servicios/diseno-web/barcelona/": {
+    "fecha": "2026-12-24",
+    "huella": "8c5f37f4b0f5176e"
+  },
+  "/servicios/diseno-web/cerdanya/": {
+    "fecha": "2026-12-24",
+    "huella": "fbe60fbe322b0d45"
+  },
+  "/servicios/diseno-web/girona/": {
+    "fecha": "2026-12-24",
+    "huella": "afdfcf6e6b78f834"
+  },
+  "/servicios/diseno-web/la-seu-urgell/": {
+    "fecha": "2026-12-24",
+    "huella": "4fbe4e3bbeb2d20f"
+  },
+  "/servicios/diseno-web/lleida/": {
+    "fecha": "2026-12-24",
+    "huella": "cf526422cb049c4a"
+  },
+  "/servicios/diseno-web/noguera/": {
+    "fecha": "2026-12-24",
+    "huella": "4eeb9641880fbb03"
+  },
+  "/servicios/diseno-web/osona/": {
+    "fecha": "2026-12-24",
+    "huella": "9e71662eb7fb6f77"
+  },
+  "/servicios/diseno-web/segarra/": {
+    "fecha": "2026-12-24",
+    "huella": "bc42130c82152dc5"
+  },
+  "/servicios/diseno-web/solsones/": {
+    "fecha": "2026-12-24",
+    "huella": "67268ed8953898aa"
+  },
+  "/servicios/diseno-web/tarragona/": {
+    "fecha": "2026-12-24",
+    "huella": "f612f15934a59466"
   },
   "/servicios/publicidad-online/": {
     "fecha": "2026-12-24",
-    "huella": "faa478503952ca5b"
+    "huella": "c9275a64bde95311"
   },
   "/servicios/redes-sociales/": {
     "fecha": "2026-12-24",
-    "huella": "ed669720a6f1d8fa"
+    "huella": "40ab90cb573bfb2f"
   },
   "/sobre-mi/": {
     "fecha": "2026-12-24",
@@ -193,26 +325,26 @@
   },
   "/zonas/alt-urgell/": {
     "fecha": "2026-12-24",
-    "huella": "8bf1372967680411"
+    "huella": "a54a236d9bd9e06e"
   },
   "/zonas/andorra/": {
     "fecha": "2026-12-24",
-    "huella": "5c2c2604484d3120"
+    "huella": "7673e5cf765f0ed9"
   },
   "/zonas/cataluna/": {
     "fecha": "2026-12-24",
-    "huella": "787f65318d7acae8"
+    "huella": "e35bd0a58c79597f"
   },
   "/zonas/cerdanya/": {
     "fecha": "2026-12-24",
-    "huella": "0710043b4abe296f"
+    "huella": "91e88287e2cd8114"
   },
   "/zonas/lleida/": {
     "fecha": "2026-12-24",
-    "huella": "5a5e42e0c710daf7"
+    "huella": "ef4385cbd7a8cc97"
   },
   "/zonas/osona/": {
     "fecha": "2026-12-24",
-    "huella": "ab6a1bdef8400f93"
+    "huella": "90198114fe00f660"
   }
 }

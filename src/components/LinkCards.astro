@@ -1,0 +1,58 @@
+---
+// Tarjetas que llevan a otras páginas de la web (servicios, zonas, lugares o proyectos).
+import TwoTone from "./TwoTone.astro";
+
+interface Props {
+  cards: { href: string; title: string[]; text: string }[];
+}
+
+const { cards } = Astro.props;
+---
+
+<ul class="cards" role="list">
+  {
+    cards.map((card) => (
+      <li>
+        <a class="tile card" href={card.href}>
+          <span class="card__title"><TwoTone parts={card.title} /></span>
+          <span class="card__text">{card.text}</span>
+        </a>
+      </li>
+    ))
+  }
+</ul>
+
+<style>
+  .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 16px;
+  }
+
+  .card {
+    display: grid;
+    align-content: start;
+    gap: 10px;
+    height: 100%;
+    padding: 24px;
+  }
+
+  .card__title {
+    font-family: var(--font-display);
+    font-weight: 700;
+    font-size: 22px;
+    line-height: 1.25;
+  }
+
+  .card__text {
+    font-size: 14px;
+    line-height: 1.6;
+    color: var(--c-body);
+  }
+
+  @media (max-width: 767px) {
+    .cards {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

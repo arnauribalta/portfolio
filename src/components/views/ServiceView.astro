@@ -1,63 +1,121 @@
 ---
-// Página de servicio o de zona. Los textos vienen de src/data/services.json.
-// Un servicio enlaza las zonas; una zona enlaza los servicios. Ambas enlazan sus proyectos.
+// Página de servicio, de zona o de servicio + lugar. Los textos vienen de src/data/services.json y
+// src/data/landings.json. Las tres se enlazan entre sí y con los proyectos que citan.
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import SiteHeader from "../SiteHeader.astro";
 import Footer from "../Footer.astro";
 import TwoTone from "../TwoTone.astro";
 import Icon from "../Icon.astro";
+import Breadcrumbs from "../Breadcrumbs.astro";
+import LinkCards from "../LinkCards.astro";
 import ContactCta from "../ContactCta.astro";
-import { getProject, getSection, getServices, getZones, site, type ServicePage } from "../../lib/content";
+import {
+  getLandings,
+  getProject,
+  getSection,
+  getServices,
+  getZones,
+  site,
+  type LandingPage,
+  type ServicePage,
+} from "../../lib/content";
 import { alternatesFor, routePath, sectionHref, t, type Lang } from "../../lib/i18n";
 import { md } from "../../lib/md";
 import { BUSINESS_ID, absUrl, breadcrumbNode, homeCrumb } from "../../lib/schema";
 
-interface Props {
-  lang: Lang;
-  page: ServicePage;
-  kind: "service" | "zone";
-}
+type Props = { lang: Lang } & ({ kind: "service" | "zone"; page: ServicePage } | { kind: "landing"; page: LandingPage });
 
-const { lang, page, kind } = Astro.props;
+const { lang, kind, page } = Astro.props;
+const landing = kind === "landing" ? page : undefined;
 const sv = site.services;
+const { phone } = site.person;
 const route = { name: kind, id: page.id } as const;
 const alternates = alternatesFor(route);
-const path = routePath(route, lang);
-// Se vuelve a la sección de la portada que lista estas páginas
-const back = getSection(kind === "zone" ? "zonas" : "servicios");
+const path = alternates[lang];
 
 const services = getServices();
 const zones = getZones();
-const otherZones = zones.filter((zone) => kind === "service" || zone.id !== page.id);
-const projects = page.proyectos.map((slug) => getProject(slug)).filter((p) => p !== undefined);
-const business = { "@id": BUSINESS_ID };
-const areaOf = (zone: ServicePage) => (zone.area ? { "@type": zone.area.tipo, name: zone.area.nombre } : undefined);
+const landings = getLandings();
+const otherZones = landing ? [] : zones.filter((zone) => zone.id !== page.id);
+const caseProject = getProject(page.caso?.proyecto);
+const projects = page.proyectos
+  .filter((slug) => slug !== caseProject?.slug)
+  .map((slug) => getProject(slug))
+  .filter((p) => p !== undefined);
 
+const pageCard = (
+  name: "service" | "zone" | "landing",
+  target: ServicePage | LandingPage,
+  title = [t(target.nombre, lang)],
+) => ({ href: routePath({ name, id: target.id }, lang), title, text: t(target.resumenCorto, lang) });
+// Un servicio enlaza sus páginas por lugar. Una zona enlaza los servicios (la página del lugar sustituye a la
+// general si habla de la misma zona) y los demás lugares que incluye. Una página de servicio + lugar enlaza
+// su zona, los lugares cercanos y el servicio general; la zona y el servicio, con el texto de su H1.
+const parent = services.find((service) => service.id === landing?.servicio);
+const zoneLandings = landings.filter((l) => kind === "zone" && l.zona === page.id);
+const isWholeZone = (l: LandingPage) =>
+  kind === "zone" && l.areas.some(({ tipo, nombre }) => tipo === page.area?.tipo && nombre === page.area.nombre);
+const locals = services.map((service) => zoneLandings.find((l) => l.servicio === service.id && isWholeZone(l)));
+const related = landing
+  ? {
+      title: sv.relatedPagesTitle,
+      cards: [
+        ...zones.filter((zone) => zone.id === landing.zona).map((zone) => pageCard("zone", zone, t(zone.titulo, lang))),
+        ...landings.filter((l) => landing.cercanas.includes(l.id)).map((l) => pageCard("landing", l)),
+        ...(parent ? [pageCard("service", parent, t(parent.titulo, lang))] : []),
+      ],
+    }
+  : kind === "zone"
+    ? {
+        title: sv.servicesTitle,
+        cards: [
+          ...services.map((service, i) => {
+            const local = locals[i];
+            return local ? pageCard("landing", local) : pageCard("service", service);
+          }),
+          ...zoneLandings.filter((l) => !locals.includes(l)).map((l) => pageCard("landing", l)),
+        ],
+      }
+    : { title: sv.landingsTitle, cards: landings.filter((l) => l.servicio === page.id).map((l) => pageCard("landing", l)) };
+
+const crumbs = [
+  homeCrumb(lang),
+  ...(parent ? [{ name: t(parent.nombre, lang), path: routePath({ name: "service", id: parent.id }, lang) }] : []),
+  { name: t(landing?.lugar ?? page.nombre, lang), path },
+];
+// Se vuelve a la sección de la portada que lista estas páginas
+const back = getSection(kind === "zone" ? "zonas" : "servicios");
+
+const areaNode = ({ tipo, nombre }: LandingPage["areas"][number]) => ({ "@type": tipo, name: nombre });
+const provider = { "@id": BUSINESS_ID };
 const jsonLd = {
   "@context": "https://schema.org",
   "@graph": [
-    kind === "service"
+    kind === "zone"
       ? {
-          "@type": "Service",
-          name: t(page.nombre, lang),
-          serviceType: t(page.nombre, lang),
-          description: t(page.descripcion, lang),
-          url: absUrl(path),
-          provider: business,
-          areaServed: zones.map(areaOf).filter(Boolean),
-        }
-      : {
           "@type": "WebPage",
           name: t(page.metaTitle, lang),
           description: t(page.descripcion, lang),
           url: absUrl(path),
           inLanguage: lang,
-          about: business,
-          ...(areaOf(page) ? { spatialCoverage: areaOf(page) } : {}),
+          about: provider,
+          ...(page.area ? { spatialCoverage: areaNode(page.area) } : {}),
+        }
+      : {
+          "@type": "Service",
+          name: t(page.nombre, lang),
+          serviceType: t((parent ?? page).nombre, lang),
+          description: t(page.descripcion, lang),
+          url: absUrl(path),
+          provider,
+          areaServed: (landing?.areas ?? zones.flatMap((zone) => zone.area ?? [])).map(areaNode),
         },
-    breadcrumbNode([homeCrumb(lang), { name: t(page.nombre, lang), path }]),
+    breadcrumbNode(crumbs),
   ],
 };
+
+/** Párrafos separados por una línea en blanco. */
+const paragraphs = (text: string) => text.split("\n\n").map(md);
 ---
 
 <BaseLayout
@@ -71,16 +129,32 @@ const jsonLd = {
   <SiteHeader lang={lang} onHome={false} alternates={alternates} />
   <main id="main" class="spage">
     <div class="container">
-      <a class="back" href={sectionHref(back.id, lang, false)}>
-        <Icon name="arrow-left" size={16} />
-        {t(back.dot, lang)}
-      </a>
+      {
+        landing ? (
+          <Breadcrumbs lang={lang} crumbs={crumbs} />
+        ) : (
+          <a class="back" href={sectionHref(back.id, lang, false)}>
+            <Icon name="arrow-left" size={16} />
+            {t(back.dot, lang)}
+          </a>
+        )
+      }
 
       <header class="shead">
-        <p class="label">{t(sv.labels[kind], lang)}</p>
+        {kind !== "landing" && <p class="label">{t(sv.labels[kind], lang)}</p>}
         <h1 class="shead__title"><TwoTone parts={t(page.titulo, lang)} /></h1>
         <p class="lead shead__lead">{t(page.entradilla, lang)}</p>
-        <a class="btn-cta shead__cta" href={sectionHref("contacto", lang, false)}>{t(sv.ctaButton, lang)}</a>
+        <div class="shead__actions">
+          <a class="btn-cta shead__cta" href={sectionHref("contacto", lang, false)}>{t(sv.ctaButton, lang)}</a>
+          {
+            landing && phone.visible && (
+              <a class="shead__tel" href={phone.href}>
+                <Icon name="phone" size={16} />
+                {phone.value}
+              </a>
+            )
+          }
+        </div>
       </header>
 
       <div class="sbody">
@@ -88,15 +162,31 @@ const jsonLd = {
           page.bloques.map((block) => (
             <section class="sblock">
               <h2>{t(block.titulo, lang)}</h2>
-              <p set:html={md(t(block.texto, lang))} />
+              {paragraphs(t(block.texto, lang)).map((p) => <p set:html={p} />)}
             </section>
           ))
         }
 
         {
+          page.proceso && (
+            <section class="sblock">
+              <h2>{t(sv.processTitle, lang)}</h2>
+              <ol class="steps" role="list">
+                {page.proceso.map((step) => (
+                  <li>
+                    <h3>{t(step.titulo, lang)}</h3>
+                    <p>{t(step.texto, lang)}</p>
+                  </li>
+                ))}
+              </ol>
+            </section>
+          )
+        }
+
+        {
           page.incluye.length > 0 && (
             <section class="sblock">
-              <h2>{t(sv.includesTitle, lang)}</h2>
+              <h2>{t(landing ? sv.landingIncludesTitle : sv.includesTitle, lang)}</h2>
               <ul class="bullets" role="list">
                 {page.incluye.map((item) => <li>{t(item, lang)}</li>)}
               </ul>
@@ -105,19 +195,38 @@ const jsonLd = {
         }
 
         {
-          kind === "zone" && services.length > 0 && (
+          page.caso && caseProject && (
             <section class="sblock">
-              <h2>{t(sv.servicesTitle, lang)}</h2>
-              <ul class="cards" role="list">
-                {services.map((service) => (
-                  <li>
-                    <a class="tile card" href={routePath({ name: "service", id: service.id }, lang)}>
-                      <span class="card__title">{t(service.nombre, lang)}</span>
-                      <span class="card__text">{t(service.resumenCorto, lang)}</span>
-                    </a>
-                  </li>
+              <h2>{t(page.caso.titulo, lang)}</h2>
+              {paragraphs(t(page.caso.texto, lang)).map((p) => <p set:html={p} />)}
+              <a class="btn-cta sblock__cta" href={routePath({ name: "project", slug: caseProject.slug }, lang)}>
+                {t(page.caso.enlace, lang)}
+              </a>
+            </section>
+          )
+        }
+
+        {
+          page.faq && (
+            <section class="sblock">
+              <h2>{t(sv.faqTitle, lang)}</h2>
+              <div class="faq">
+                {page.faq.map((item) => (
+                  <div>
+                    <h3>{t(item.pregunta, lang)}</h3>
+                    <p>{t(item.respuesta, lang)}</p>
+                  </div>
                 ))}
-              </ul>
+              </div>
+            </section>
+          )
+        }
+
+        {
+          related.cards.length > 0 && (
+            <section class="sblock">
+              <h2>{t(related.title, lang)}</h2>
+              <LinkCards cards={related.cards} />
             </section>
           )
         }
@@ -126,16 +235,13 @@ const jsonLd = {
           projects.length > 0 && (
             <section class="sblock">
               <h2>{t(sv.projectsTitle, lang)}</h2>
-              <ul class="cards" role="list">
-                {projects.map((project) => (
-                  <li>
-                    <a class="tile card" href={routePath({ name: "project", slug: project.slug }, lang)}>
-                      <span class="card__title"><TwoTone parts={t(project.titulo, lang)} /></span>
-                      <span class="card__text">{t(project.resumenCorto, lang)}</span>
-                    </a>
-                  </li>
-                ))}
-              </ul>
+              <LinkCards
+                cards={projects.map((project) => ({
+                  href: routePath({ name: "project", slug: project.slug }, lang),
+                  title: t(project.titulo, lang),
+                  text: t(project.resumenCorto, lang),
+                }))}
+              />
             </section>
           )
         }
@@ -200,10 +306,30 @@ const jsonLd = {
     margin-top: 20px;
   }
 
+  .shead__actions {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 12px 28px;
+    margin-top: 32px;
+  }
+
   .shead__cta {
     min-height: 48px;
-    margin-top: 32px;
     padding-inline: 36px;
+  }
+
+  .shead__tel {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 44px;
+    color: var(--text-body);
+    text-underline-offset: 4px;
+  }
+
+  .shead__tel:hover {
+    color: var(--text-strong);
   }
 
   .sbody {
@@ -221,9 +347,25 @@ const jsonLd = {
     color: var(--text-title);
   }
 
+  .sblock h3 {
+    font-size: 19px;
+    line-height: 1.35;
+  }
+
   .sblock > p {
     font-size: 16px;
     line-height: 1.75;
+  }
+
+  .sblock > p + p {
+    margin-top: 16px;
+  }
+
+  .sblock__cta {
+    min-height: 48px;
+    margin-top: 28px;
+    text-align: center;
+    white-space: normal; /* los textos largos no caben en una línea en el móvil */
   }
 
   .bullets {
@@ -247,32 +389,38 @@ const jsonLd = {
     background: var(--text-title-dim);
   }
 
-  .cards {
+  .steps,
+  .faq {
     display: grid;
-    grid-template-columns: repeat(2, minmax(0, 1fr));
-    gap: 16px;
+    gap: 24px;
   }
 
-  .card {
-    display: grid;
-    align-content: start;
-    gap: 10px;
-    height: 100%;
-    padding: 24px;
+  .steps {
+    counter-reset: step;
   }
 
-  .card__title {
+  .steps li {
+    counter-increment: step;
+    position: relative;
+    padding-left: 48px;
+  }
+
+  .steps li::before {
+    content: counter(step, decimal-leading-zero);
+    position: absolute;
+    left: 0;
+    top: 0;
     font-family: var(--font-display);
     font-weight: 700;
-    font-size: 22px;
-    line-height: 1.25;
-    color: var(--c-title);
+    font-size: 20px;
+    line-height: 1.3;
+    color: var(--text-title-dim);
   }
 
-  .card__text {
-    font-size: 14px;
-    line-height: 1.6;
-    color: var(--c-body);
+  .steps p,
+  .faq p {
+    margin-top: 6px;
+    line-height: 1.7;
   }
 
   .zlinks {
@@ -305,10 +453,6 @@ const jsonLd = {
       gap: 44px;
       margin-top: 48px;
       padding-top: 40px;
-    }
-
-    .cards {
-      grid-template-columns: 1fr;
     }
   }
 </style>

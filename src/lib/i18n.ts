@@ -1,4 +1,5 @@
 // Idiomas, rutas equivalentes entre idiomas y helpers de traducción.
+import landingsJson from "../data/landings.json";
 import servicesJson from "../data/services.json";
 
 export const LANGS = ["es", "ca", "en"] as const;
@@ -19,6 +20,7 @@ const SEGMENT = {
   privacy: { es: "privacidad", ca: "privacitat", en: "privacy" },
   service: { es: "servicios", ca: "serveis", en: "services" },
   zone: { es: "zonas", ca: "zones", en: "areas" },
+  landing: { es: "servicios", ca: "serveis", en: "services" },
 } as const;
 
 export type Route =
@@ -27,18 +29,21 @@ export type Route =
   | { name: "project"; slug: string }
   | { name: "privacy" }
   | { name: "service"; id: string }
-  | { name: "zone"; id: string };
+  | { name: "zone"; id: string }
+  | { name: "landing"; id: string };
 
-// Las páginas de servicio y de zona tienen un slug por idioma (src/data/services.json)
-type PageSlugs = { id: string; slug: Record<Lang, string> }[];
-const PAGES: Record<"service" | "zone", PageSlugs> = {
+// Las páginas de servicio y de zona (src/data/services.json) y las de servicio + lugar
+// (src/data/landings.json) tienen un slug por idioma
+type PageKind = "service" | "zone" | "landing";
+const PAGES: Record<PageKind, { id: string; slug: Record<Lang, string> }[]> = {
   service: servicesJson.servicios,
   zone: servicesJson.zonas,
+  landing: landingsJson,
 };
 
-function pageSlug(kind: "service" | "zone", id: string, lang: Lang): string {
+function pageSlug(kind: PageKind, id: string, lang: Lang): string {
   const page = PAGES[kind].find((p) => p.id === id);
-  if (!page) throw new Error(`src/data/services.json: no existe "${id}"`);
+  if (!page) throw new Error(`src/data: no existe la página "${id}" (${kind})`);
   return page.slug[lang];
 }
 
@@ -55,6 +60,7 @@ export function routePath(route: Route, lang: Lang): string {
       return `${base}/${SEGMENT[route.name][lang]}/`;
     case "service":
     case "zone":
+    case "landing":
       return `${base}/${SEGMENT[route.name][lang]}/${pageSlug(route.name, route.id, lang)}/`;
   }
 }
@@ -71,11 +77,11 @@ export function parsePath(path: string): { lang: Lang; route: Route } | null {
   if (parts.length === 2 && parts[0] === SEGMENT.project[lang]) {
     return { lang, route: { name: "project", slug: parts[1] } };
   }
-  for (const kind of ["service", "zone"] as const) {
-    if (parts.length === 2 && parts[0] === SEGMENT[kind][lang]) {
-      const page = PAGES[kind].find((p) => p.slug[lang] === parts[1]);
-      if (page) return { lang, route: { name: kind, id: page.id } };
-    }
+  const slug = parts.slice(1).join("/");
+  for (const kind of ["service", "zone", "landing"] as const) {
+    if (parts[0] !== SEGMENT[kind][lang]) continue;
+    const page = PAGES[kind].find((p) => p.slug[lang] === slug);
+    if (page) return { lang, route: { name: kind, id: page.id } };
   }
   return null;
 }
