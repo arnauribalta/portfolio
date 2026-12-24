@@ -110,8 +110,9 @@ html {
   }
 }
 
-/* Snap suave, solo en la home y en escritorio */
-@media (min-width: 1024px) and (prefers-reduced-motion: no-preference) {
+/* Snap suave, solo en la home y en escritorio. En ventanas bajas no: dejaría bajo la cabecera el campo del
+   formulario que se está rellenando */
+@media (min-width: 1024px) and (min-height: 720px) and (prefers-reduced-motion: no-preference) {
   html.is-home {
     scroll-snap-type: y proximity;
   }
@@ -160,6 +161,15 @@ textarea {
 
 a {
   color: inherit;
+}
+
+/* Al moverse con el teclado, la cabecera fija no tapa el elemento enfocado */
+a,
+button,
+input,
+select,
+textarea {
+  scroll-margin-top: calc(var(--header-h) + 32px);
 }
 
 h1,
@@ -344,7 +354,7 @@ ol[role="list"] {
   color: var(--text-strong);
 }
 
-/* Tiles que se invierten al pasar el ratón (proyectos, competencias) */
+/* Tiles que se invierten al pasar el ratón (servicios, proyectos, zonas, competencias y tarjetas de enlace) */
 .tile {
   display: block;
   border-radius: var(--r-card);

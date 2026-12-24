@@ -1,7 +1,7 @@
 // Datos estructurados (schema.org) que comparten varias páginas. La persona y el negocio tienen un
 // @id fijo: cualquier página puede enlazarlos y todas hablan de la misma entidad.
 import { getImage } from "astro:assets";
-import { getSection, getServices, getZones, site } from "./content";
+import { getSection, getServices, getZones, site, skills } from "./content";
 import { getAsset } from "./images";
 import { LANGS, routePath, t, type Lang } from "./i18n";
 
@@ -31,7 +31,8 @@ export function websiteNode() {
   return { "@type": "WebSite", "@id": `${siteUrl}/#website`, name: person.fullName, url: absUrl("/") };
 }
 
-export async function personNode(lang: Lang) {
+/** `full`: también estudios y competencias, que solo se leen en la página «Sobre mí». */
+export async function personNode(lang: Lang, full = false) {
   const portrait = getAsset(site.hero.portrait.src);
   const image = portrait && (await getImage({ src: portrait, width: Math.min(800, portrait.width), format: "webp" }));
   return {
@@ -43,17 +44,21 @@ export async function personNode(lang: Lang) {
     ...contactPoint,
     address,
     knowsLanguage: [...LANGS],
-    alumniOf: person.alumniOf.map((name) => ({ "@type": "CollegeOrUniversity", name })),
     sameAs: person.links.filter((l) => l.visible && /^https?:/.test(l.url)).map((l) => l.url),
-    knowsAbout: person.knowsAbout,
     ...(image ? { image: absUrl(image.src) } : {}),
+    ...(full
+      ? {
+          alumniOf: person.alumniOf.map((name) => ({ "@type": "CollegeOrUniversity", name })),
+          knowsAbout: skills.grupos.flatMap(({ items }) => items.map((item) => t(item, lang))),
+        }
+      : {}),
   };
 }
 
 /** La actividad como negocio local: zonas donde trabaja y catálogo de servicios. */
 export function businessNode(lang: Lang) {
   return {
-    "@type": "ProfessionalService",
+    "@type": "LocalBusiness",
     "@id": BUSINESS_ID,
     name: person.fullName,
     url: absUrl(routePath({ name: "home" }, lang)),

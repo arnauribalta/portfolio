@@ -6,6 +6,7 @@ import "@fontsource/montserrat/500-italic.css";
 import "@fontsource/montserrat/600.css";
 import "../styles/global.css";
 import playfairLatin700 from "@fontsource/playfair-display/files/playfair-display-latin-700-normal.woff2?url";
+import montserratLatin500 from "@fontsource/montserrat/files/montserrat-latin-500-normal.woff2?url";
 import CookieBanner from "../components/CookieBanner.astro";
 import { hasAnalytics, site } from "../lib/content";
 import { LANGS, LANG_META, t, type Lang } from "../lib/i18n";
@@ -106,7 +107,9 @@ const jsonLdText = jsonLd ? JSON.stringify(jsonLd).replace(/</g, "\\u003c") : un
     {alternates && LANGS.map((l) => <link rel="alternate" hreflang={l} href={abs(alternates[l])} />)}
     {alternates && <link rel="alternate" hreflang="x-default" href={abs(alternates.es)} />}
 
+    {/* Las letras del título y del texto: si llegan tarde, el contenido salta al cambiar de fuente */}
     <link rel="preload" href={playfairLatin700} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={montserratLatin500} as="font" type="font/woff2" crossorigin />
     <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="theme-color" content="#101010" />

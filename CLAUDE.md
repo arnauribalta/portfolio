@@ -30,7 +30,7 @@ Las equivalencias están en `src/lib/i18n.ts`. Los textos legales están en las 
 - La portada es comercial: Hero, Servicios, Proyectos, Sobre mí (resumen), Zonas y Contacto. El H1 es el nombre de Arnau (lo quiere así): lo que se quiere posicionar va en `meta.title` y `meta.description`, nunca como texto oculto, que Google penaliza. Los metadatos y los datos estructurados solo dicen lo que también se ve en la web (las excepciones son el cargo, `jobTitle`, y el código postal).
 - La trayectoria, las competencias, la formación y los casos académicos están en la página «Sobre mí» (`AboutView.astro`). Los enlaces antiguos (`/#trayectoria`…) redirigen allí con un script de `HomeView.astro`.
 - Si cambias el orden o las secciones, actualiza a la vez `nav.items` y `sections` en `site.json`, los `ids` de `DotNav` en cada vista, los fondos por sección de `global.css` y el enlace «Desliza» de `Hero.astro`, que lleva a la segunda sección.
-- Los datos estructurados comunes (`Person` en `/#person`, `ProfessionalService` en `/#negocio` y las migas de pan) están en `src/lib/schema.ts`: enlázalos por su `@id` y no los dupliques.
+- Los datos estructurados comunes (`Person` en `/#person`, `LocalBusiness` en `/#negocio` y las migas de pan) están en `src/lib/schema.ts`: enlázalos por su `@id` y no los dupliques.
 
 ## Servicios y zonas (SEO local)
 - Las páginas de servicio y de zona viven en `src/data/services.json` (`servicios` y `zonas`). Cada una tiene un `id` fijo y un `slug` por idioma; `metaTitle`, `descripcion` y `titulo` (H1) llevan el servicio y la zona que se quiere posicionar.

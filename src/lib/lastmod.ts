@@ -15,7 +15,8 @@ const PUBLISHED = "origin/main";
 
 type Entries = Record<string, { fecha: string; huella: string }>;
 
-/** Huella del contenido: título, descripción y, dentro de <main>, los textos, los enlaces y las imágenes. */
+/** Huella del contenido: título, descripción, datos estructurados y, dentro de <main>, los textos, los
+    enlaces y las imágenes. */
 export function fingerprint(html: string): string {
   const pick = (pattern: RegExp) => pattern.exec(html)?.[1] ?? "";
   // De una imagen cuentan el nombre y la huella del archivo original, no el tamaño que genera el build. En
@@ -26,7 +27,8 @@ export function fingerprint(html: string): string {
   const main = pick(/<main\b[^>]*>([\s\S]*)<\/main>/)
     .replace(/<(script|style|svg)\b[\s\S]*?<\/\1>/g, "")
     .replace(/<[^>]*>/g, (tag) => ` ${attributes(tag).join(" ")} `);
-  const content = [pick(/<title>([\s\S]*?)<\/title>/), pick(/<meta name="description" content="([^"]*)"/), main];
+  const data = pick(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/).replace(/\/_astro\/[^"]+/g, original);
+  const content = [pick(/<title>([\s\S]*?)<\/title>/), pick(/<meta name="description" content="([^"]*)"/), data, main];
   return createHash("sha256").update(content.join("\n").replace(/\s+/g, " ").trim()).digest("hex").slice(0, 16);
 }
 
@@ -43,7 +45,9 @@ export function lastmod(dates: Map<string, string>): AstroIntegration {
         const file = new URL(FILE, root);
         const saved: Entries = existsSync(file) ? JSON.parse(readFileSync(file, "utf8")) : {};
         const readOnly = Boolean(process.env.CI || process.env.VERCEL);
-        const published = readOnly ? {} : publishedEntries(root);
+        // En local manda lo publicado: la fecha de una página que ha cambiado es la del último build antes
+        // de publicarla y, si se deshace el cambio, recupera la que tenía
+        const reference = (readOnly ? undefined : publishedEntries(root)) ?? saved;
         const today = new Intl.DateTimeFormat("sv-SE", { timeZone: "Europe/Madrid" }).format(new Date());
 
         const entries: Entries = {};
@@ -52,9 +56,8 @@ export function lastmod(dates: Map<string, string>): AstroIntegration {
           const page = new URL(`.${path}index.html`, dir);
           if (!existsSync(page)) continue; // 404.html, que no va en el sitemap
           const huella = fingerprint(readFileSync(page, "utf8"));
-          // Primero lo publicado: si se deshace un cambio, la página recupera su fecha
-          const known = [published[path], saved[path]].find((entry) => entry?.huella === huella);
-          if (known) entries[path] = known;
+          const known = reference[path];
+          if (known?.huella === huella) entries[path] = known;
           else {
             changed.push(path);
             if (!readOnly) entries[path] = { fecha: today, huella };
@@ -74,12 +77,12 @@ export function lastmod(dates: Map<string, string>): AstroIntegration {
   };
 }
 
-/** Las fechas de la web publicada; vacío sin git o si la rama publicada aún no tiene el archivo. */
-function publishedEntries(root: URL): Entries {
+/** Las fechas de la web publicada; nada sin git o si la rama publicada aún no tiene el archivo. */
+function publishedEntries(root: URL): Entries | undefined {
   try {
     const args = ["show", `${PUBLISHED}:${FILE}`];
     return JSON.parse(execFileSync("git", args, { cwd: fileURLToPath(root), encoding: "utf8", stdio: ["ignore", "pipe", "ignore"] }));
   } catch {
-    return {};
+    return undefined;
   }
 }

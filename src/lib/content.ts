@@ -47,7 +47,6 @@ const SiteSchema = z.strictObject({
       z.strictObject({ id: z.string(), label: z.string(), url: z.string(), visible: z.boolean() }),
     ),
     alumniOf: z.array(z.string()),
-    knowsAbout: z.array(z.string()),
   }),
   nav: z.strictObject({
     // page: lleva a una página propia; sin ella, a la sección `id` de la portada

@@ -180,6 +180,13 @@ const items = nav.items.map((item) => {
     }
   }
 
+  /* En pantallas de 320 px, el nombre y el botón «Menú» no caben a 20 px */
+  @media (max-width: 359px) {
+    .logo {
+      font-size: 18px;
+    }
+  }
+
   /* Capa del menú móvil */
   .menu {
     width: 100%;

@@ -34,7 +34,7 @@ const jsonLd = {
       inLanguage: lang,
       mainEntity: { "@id": PERSON_ID },
     },
-    await personNode(lang),
+    await personNode(lang, true),
     breadcrumbNode(crumbs),
   ],
 };
