@@ -4,14 +4,14 @@
     "gtm": "GTM-KC9FQSZ9",
     "ga4": "G-5HSWEVTZ7F",
     "title": {
-      "es": "Diseño web, IA y marketing en el Pirineo · Arnau Ribalta",
-      "ca": "Disseny web, IA i màrqueting al Pirineu · Arnau Ribalta",
-      "en": "Web design, AI and marketing in the Pyrenees · Arnau Ribalta"
+      "es": "Diseño web, IA y marketing en Cataluña · Arnau Ribalta",
+      "ca": "Disseny web, IA i màrqueting a Catalunya · Arnau Ribalta",
+      "en": "Web design, AI and marketing in Catalonia · Arnau Ribalta"
     },
     "description": {
-      "es": "Webs, automatizaciones con IA, redes y anuncios para empresas del Alt Urgell, la Cerdanya, Lleida y Andorra. Pide presupuesto.",
-      "ca": "Webs, automatitzacions amb IA, xarxes i anuncis per a empreses de l'Alt Urgell, la Cerdanya, Lleida i Andorra. Demana pressupost.",
-      "en": "Websites, AI automation, social media and ads for businesses in Alt Urgell, Cerdanya, Lleida and Andorra. Request a quote."
+      "es": "Webs, automatizaciones con IA, redes sociales y anuncios para empresas de toda Cataluña y Andorra. Trabajo entre Oliana y Vic. Pide presupuesto.",
+      "ca": "Webs, automatitzacions amb IA, xarxes socials i anuncis per a empreses de tot Catalunya i Andorra. Treballo entre Oliana i Vic. Demana pressupost.",
+      "en": "Websites, AI automation, social media and ads for businesses across Catalonia and Andorra. Based between Oliana and Vic. Ask for a quote."
     },
     "ogImage": {
       "es": "/og/og-es.png",
@@ -31,9 +31,9 @@
       "en": "Digital marketing and applied AI consultant"
     },
     "businessDescription": {
-      "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para empresas del Pirineo, Lleida y Andorra.",
-      "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a empreses del Pirineu, Lleida i Andorra.",
-      "en": "Web design, AI automation, social media and ads for businesses in the Pyrenees, Lleida and Andorra."
+      "es": "Diseño web, automatizaciones con IA, redes sociales y anuncios para empresas de toda Cataluña y Andorra.",
+      "ca": "Disseny web, automatitzacions amb IA, xarxes socials i anuncis per a empreses de tot Catalunya i Andorra.",
+      "en": "Web design, AI automation, social media and ads for businesses across Catalonia and Andorra."
     },
     "location": {
       "es": "Oliana, Lleida",
@@ -337,24 +337,10 @@
     }
   ],
   "hero": {
-    "title": {
-      "es": [
-        "Diseño web, IA y marketing",
-        "para empresas del Pirineo y Lleida"
-      ],
-      "ca": [
-        "Disseny web, IA i màrqueting",
-        "per a empreses del Pirineu i Lleida"
-      ],
-      "en": [
-        "Web design, AI and marketing",
-        "for businesses in the Pyrenees and Lleida"
-      ]
-    },
     "subtitle": {
-      "es": "Alt Urgell • Cerdanya • Lleida • Andorra",
-      "ca": "Alt Urgell • Cerdanya • Lleida • Andorra",
-      "en": "Alt Urgell • Cerdanya • Lleida • Andorra"
+      "es": "Webs • IA aplicada • Marketing digital",
+      "ca": "Webs • IA aplicada • Màrqueting digital",
+      "en": "Websites • Applied AI • Digital marketing"
     },
     "status": {
       "visible": true,
@@ -596,9 +582,9 @@
   },
   "services": {
     "intro": {
-      "es": "Trabajo desde Oliana para empresas del Alt Urgell, la Cerdanya, Lleida y Andorra. Cada servicio tiene su página, con casos reales.",
-      "ca": "Treballo des d'Oliana per a empreses de l'Alt Urgell, la Cerdanya, Lleida i Andorra. Cada servei té la seva pàgina, amb casos reals.",
-      "en": "I work from Oliana for businesses in Alt Urgell, La Cerdanya, Lleida and Andorra. Each service has its own page, with real cases."
+      "es": "Trabajo entre Oliana y Vic para empresas de toda Cataluña y Andorra. Cada servicio tiene su página, con casos reales.",
+      "ca": "Treballo entre Oliana i Vic per a empreses de tot Catalunya i Andorra. Cada servei té la seva pàgina, amb casos reals.",
+      "en": "Based between Oliana and Vic, I work for businesses across Catalonia and Andorra. Each service has its own page, with real projects."
     },
     "cta": {
       "es": "Ver servicio",

@@ -62,7 +62,6 @@ const SiteSchema = z.strictObject({
   }),
   sections: z.array(z.strictObject({ id: z.string(), dot: L, title: LTitle.optional() })),
   hero: z.strictObject({
-    title: LTitle,
     subtitle: L,
     status: z.strictObject({ visible: z.boolean(), text: L }),
     scrollHint: L,
