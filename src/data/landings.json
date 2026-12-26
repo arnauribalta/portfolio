@@ -1163,7 +1163,7 @@
   {
     "id": "diseno-web-segarra",
     "orden": 6,
-    "visible": true,
+    "visible": false,
     "servicio": "diseno-web",
     "zona": "lleida",
     "areas": [
@@ -1382,7 +1382,7 @@
   {
     "id": "diseno-web-lleida",
     "orden": 7,
-    "visible": true,
+    "visible": false,
     "servicio": "diseno-web",
     "zona": "lleida",
     "areas": [
@@ -1821,7 +1821,7 @@
   {
     "id": "diseno-web-barcelona",
     "orden": 9,
-    "visible": true,
+    "visible": false,
     "servicio": "diseno-web",
     "zona": "catalunya",
     "areas": [
@@ -2042,7 +2042,7 @@
   {
     "id": "diseno-web-tarragona",
     "orden": 10,
-    "visible": true,
+    "visible": false,
     "servicio": "diseno-web",
     "zona": "catalunya",
     "areas": [
@@ -2298,7 +2298,7 @@
   {
     "id": "diseno-web-girona",
     "orden": 11,
-    "visible": true,
+    "visible": false,
     "servicio": "diseno-web",
     "zona": "catalunya",
     "areas": [
